@@ -1,4 +1,4 @@
-import {sentenceGapGuidance} from './sentence_gap_guidance.mjs?v=grammar-gap-guidance-1';
+import {sentenceGapGuidance} from './sentence_gap_guidance.mjs?v=grammar-gap-guidance-2';
 import {physicalComparativeMeaning} from './physical_comparatives.mjs?v=ordinary-comparatives-1';
 import {sentenceReadiness} from './sentence_readiness.mjs?v=ordinary-requirements-1';
 import {storedStoryAdjectives} from './story_saved_adjectives.mjs?v=ordinary-comparatives-1';

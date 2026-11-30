@@ -13,10 +13,15 @@ export function sentenceGapGuidance(result){
  };
  const scope=index=>{clear(index,'function_word');rows[index].unscored_scope=true;};
  const quantity=words[0],head=words[1]==='the'?2:1;
+ const nounMeaning=rows[head]?.matches.some(m=>m.part_of_speech==='noun');
  if((quantities.has(quantity)||/^(?:0|[1-9][0-9]*)$/.test(quantity))&&rows[head+1]&&
-    !hasPredicateMeaning(rows[head])&&!/(?:ed|ing)$/.test(words[head])&&
+    (nounMeaning||!hasPredicateMeaning(rows[head]))&&!/(?:ed|ing)$/.test(words[head])&&
     (/s$/.test(words[head])||irregularPlurals.has(words[head])||quantity==='one')){
-  scope(0);clear(head,'phonemic_label');
+  scope(0);
+  // Keep approved noun senses and the user's available dictionary choices.
+  // Only remove the false request to define an unfamiliar noun as a verb.
+  if(nounMeaning)rows[head]={...rows[head],semantic_kind:null};
+  else clear(head,'phonemic_label');
   const verb=head+1;
   if(rows[verb].status==='phonemic_label'&&!auxiliaries.has(words[verb]))clear(verb,'unresolved_semantic','verb');
   reasons.push('“'+words.slice(0,head+1).join(' ')+'” needs '+(quantity==='both'?'pair':'quantity')+' grammar. The noun does not need a new verb definition. This quantity has not been added to a whole-sentence score.');
