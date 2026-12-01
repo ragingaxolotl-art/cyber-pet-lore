@@ -1,0 +1,1463 @@
+{
+  "source_revision": "cfafbc96611db7e9688ee879833b2a6855f68e89",
+  "cases": [
+    {
+      "text": "The gate is wide. [0]",
+      "options": {
+        "interpretation": "width_standard",
+        "standard": {
+          "kind": "contextual",
+          "dimension": "physical_width"
+        }
+      },
+      "melody_sha256": "7f1f6d1289a51eb1411d7474f4c078ba8a068aa1d055abd472323599115425ee",
+      "chords_sha256": "99bd4011ff3832ffa38b9185c7084c2d5138cea00bdcc3cc73b0d8b5183052b0",
+      "meaning": {
+        "profile": "EZCONTEXTUAL-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "bearer": {
+          "kind": "phonemic",
+          "reference_mode": "definite_nominal",
+          "phonemes": [
+            "G",
+            "AE",
+            "T"
+          ],
+          "instance_code": null
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "dimension": "physical_width",
+        "relation": "greater_than",
+        "standard": {
+          "kind": "contextual",
+          "norm": "wide",
+          "scope": "local_context"
+        },
+        "limitations": [
+          "No numeric threshold, measurement or equality between separate contextual norms is inferred.",
+          "Opposite adjectives may use different standards.",
+          "The selected physical dimension does not establish a perceptual or metaphorical reading.",
+          "Strict MIDI only; reference sounds do not uniquely identify spelling or external referents."
+        ]
+      }
+    },
+    {
+      "text": "The gate is wide. [1]",
+      "options": {
+        "interpretation": "width_standard",
+        "standard": {
+          "kind": "contextual",
+          "dimension": "physical_width"
+        }
+      },
+      "melody_sha256": "fa56b609c2494abd006307d18534604c678417faa45a38279f612418f2ddc5d9",
+      "chords_sha256": "361bfffb16fec88e142f45f088219c32a737fed0471e2f70c6df85f405609774",
+      "meaning": {
+        "profile": "EZCONTEXTUAL-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "bearer": {
+          "kind": "phonemic",
+          "reference_mode": "definite_nominal",
+          "phonemes": [
+            "G",
+            "AE",
+            "T"
+          ],
+          "instance_code": null
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "dimension": "physical_width",
+        "relation": "greater_than",
+        "standard": {
+          "kind": "contextual",
+          "norm": "wide",
+          "scope": "local_context"
+        },
+        "limitations": [
+          "No numeric threshold, measurement or equality between separate contextual norms is inferred.",
+          "Opposite adjectives may use different standards.",
+          "The selected physical dimension does not establish a perceptual or metaphorical reading.",
+          "Strict MIDI only; reference sounds do not uniquely identify spelling or external referents."
+        ]
+      }
+    },
+    {
+      "text": "The gate is wide. [2]",
+      "options": {
+        "interpretation": "width_standard",
+        "standard": {
+          "kind": "contextual",
+          "dimension": "physical_width"
+        }
+      },
+      "melody_sha256": "19941cd7542df1a96f98cf680362f4978467cc219fe3fd414076ed177eb15d50",
+      "chords_sha256": "f41b38227789e1010165935b3c80a2e75c817fc3cf7279bd22d941ce2999c12b",
+      "meaning": {
+        "profile": "EZCONTEXTUAL-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "bearer": {
+          "kind": "phonemic",
+          "reference_mode": "definite_nominal",
+          "phonemes": [
+            "G",
+            "AE",
+            "T"
+          ],
+          "instance_code": null
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "dimension": "physical_width",
+        "relation": "greater_than",
+        "standard": {
+          "kind": "contextual",
+          "norm": "wide",
+          "scope": "local_context"
+        },
+        "limitations": [
+          "No numeric threshold, measurement or equality between separate contextual norms is inferred.",
+          "Opposite adjectives may use different standards.",
+          "The selected physical dimension does not establish a perceptual or metaphorical reading.",
+          "Strict MIDI only; reference sounds do not uniquely identify spelling or external referents."
+        ]
+      }
+    },
+    {
+      "text": "The hatch is narrow. [0]",
+      "options": {
+        "interpretation": "width_standard",
+        "standard": {
+          "kind": "contextual",
+          "dimension": "physical_width"
+        }
+      },
+      "melody_sha256": "f3f34c8054e5c7f664a1f781fd0f1486079fc8fd30d84c9433a3468ebfba8236",
+      "chords_sha256": "fae1ab86955187196234b6a3ed8fca889b4d7b800f3bcb84e685b773faa7483e",
+      "meaning": {
+        "profile": "EZCONTEXTUAL-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "bearer": {
+          "kind": "phonemic",
+          "reference_mode": "definite_nominal",
+          "phonemes": [
+            "HH",
+            "AE",
+            "CH"
+          ],
+          "instance_code": null
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "dimension": "physical_width",
+        "relation": "less_than",
+        "standard": {
+          "kind": "contextual",
+          "norm": "narrow",
+          "scope": "local_context"
+        },
+        "limitations": [
+          "No numeric threshold, measurement or equality between separate contextual norms is inferred.",
+          "Opposite adjectives may use different standards.",
+          "The selected physical dimension does not establish a perceptual or metaphorical reading.",
+          "Strict MIDI only; reference sounds do not uniquely identify spelling or external referents."
+        ]
+      }
+    },
+    {
+      "text": "The hatch is narrow. [1]",
+      "options": {
+        "interpretation": "width_standard",
+        "standard": {
+          "kind": "contextual",
+          "dimension": "physical_width"
+        }
+      },
+      "melody_sha256": "a85f6ec5457d13e872e467bc55ca199a0fde569454b6a0c9c376cf230580a565",
+      "chords_sha256": "54f9011806cca05159346468a32e200e13be291b9d9257cd1ea267986ad92e9f",
+      "meaning": {
+        "profile": "EZCONTEXTUAL-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "bearer": {
+          "kind": "phonemic",
+          "reference_mode": "definite_nominal",
+          "phonemes": [
+            "HH",
+            "AE",
+            "CH"
+          ],
+          "instance_code": null
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "dimension": "physical_width",
+        "relation": "less_than",
+        "standard": {
+          "kind": "contextual",
+          "norm": "narrow",
+          "scope": "local_context"
+        },
+        "limitations": [
+          "No numeric threshold, measurement or equality between separate contextual norms is inferred.",
+          "Opposite adjectives may use different standards.",
+          "The selected physical dimension does not establish a perceptual or metaphorical reading.",
+          "Strict MIDI only; reference sounds do not uniquely identify spelling or external referents."
+        ]
+      }
+    },
+    {
+      "text": "The hatch is narrow. [2]",
+      "options": {
+        "interpretation": "width_standard",
+        "standard": {
+          "kind": "contextual",
+          "dimension": "physical_width"
+        }
+      },
+      "melody_sha256": "2624659f763f51fad82511f5fec530361c316d252b889b0fb7b59bf1df219728",
+      "chords_sha256": "6c1d96cef12fc4de2bac2d330dd7b34ae0180e3146fc9597e945cf66cc0c6f4f",
+      "meaning": {
+        "profile": "EZCONTEXTUAL-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "bearer": {
+          "kind": "phonemic",
+          "reference_mode": "definite_nominal",
+          "phonemes": [
+            "HH",
+            "AE",
+            "CH"
+          ],
+          "instance_code": null
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "dimension": "physical_width",
+        "relation": "less_than",
+        "standard": {
+          "kind": "contextual",
+          "norm": "narrow",
+          "scope": "local_context"
+        },
+        "limitations": [
+          "No numeric threshold, measurement or equality between separate contextual norms is inferred.",
+          "Opposite adjectives may use different standards.",
+          "The selected physical dimension does not establish a perceptual or metaphorical reading.",
+          "Strict MIDI only; reference sounds do not uniquely identify spelling or external referents."
+        ]
+      }
+    },
+    {
+      "text": "The cup is hotter than the plate. [0]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "08cd694e699b4131b5de7e431759cf4a6df5a9105761fb39e560725964bb65a6",
+      "chords_sha256": "de6ac30d20154e4a4dacabef1635fbc3db0413d15f7b8e336d13fcfa44fccc39",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is hotter than the plate. [1]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "44d45dbc33fb427cc7949ca0d827fb0756013e536aba24c462c25751618c9401",
+      "chords_sha256": "4668d728745137ebabde9278c43372bcb68ab1e21a7e7cd2a58e4ae82710d69e",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is hotter than the plate. [2]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "c74290c3ad9216b769339a581ba612e8dd0edccf037ff6633e4422ef2e52fef5",
+      "chords_sha256": "56ad65ade1284139c26f59d9e838e2b30aac12343a267f0a9883929363352116",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is colder than the plate. [0]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "7b3fb7dac0f927e60b8103d50dfadde6ac232a5364b2ffa7614b7e02a8f46bfa",
+      "chords_sha256": "cfbfb2b86ce5d33cb8fb6ce003b2f33c0804c2e01d1a441c3c146db9e2e3e96e",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is colder than the plate. [1]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "3e3e13ed023ee90414dc06e35d854a735927cc2c3d700a31b1a0a0e8ae9b916f",
+      "chords_sha256": "f2e89432968f1e59edc05a69dda71738e8491c98756a4e4cce4fa7ba1f5e680f",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is colder than the plate. [2]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "4227d74a2dcd17e8136b88c33d9799280a1d35044cb1277d9e4208a7806dc749",
+      "chords_sha256": "b8903f36beb1c2c310410abd8b7567293dbeab84448907d1b839987d94e70998",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is heavier than the plate. [0]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "4893d28f07de33f6c09ea50607bd833b34acc9c0b8a82d54ca1607d9ee205503",
+      "chords_sha256": "695c1b7c584ccdcf5db9b8dee86dc067ead0126f4a5d13dec35b7a981760393c",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is heavier than the plate. [1]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "93e36b5096cdaf3d414988e89183149c4c78711d812f4245fe5896b554e17fc3",
+      "chords_sha256": "f0599ab4bca7a8da054edf708f02349acec6636380160d4189a450bb048d375c",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is heavier than the plate. [2]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "1250bd04c8188fb2403a549b8424b353c389efd0fae4bff851d088e95ef659db",
+      "chords_sha256": "d24db1d511fdf43efc5546a46963360ecb18ecc36015417ece4c594c52fbc71a",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is lighter than the plate. [0]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "6e2ee657900aa3bb1974cec033894789f548fc540cfd30eb362a0b8424e159cd",
+      "chords_sha256": "a125e741cab0a747250468d210f2ad4f9246ee011f2802feaa0406a2af0fdfaf",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is lighter than the plate. [1]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "5c142be31193897c0b1ed7eff7846e895007afb8040f8ea97bb7825bfe2a8841",
+      "chords_sha256": "e5f35de018836749737254e03985c3e216104571610a75337ee4bf11bb2b75b3",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is lighter than the plate. [2]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "4c9d5217e804ed481075e0a03f7e8283c10173bff9757501a344d3878585b7c7",
+      "chords_sha256": "67e64d235343b2aeda96a35bd121fa6da6d195611db255af43d6b644688538b7",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is brighter than the plate. [0]",
+      "options": {
+        "interpretation": "luminance_comparison"
+      },
+      "melody_sha256": "d88254b49602a005dde88ac1a20e019cc1f6c3abd01c2b6da345f54cc387f233",
+      "chords_sha256": "8bfa548b4bbf8c1df43999459c1662f3e11b880e173a4078ad700812f02d4062",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "luminance",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is brighter than the plate. [1]",
+      "options": {
+        "interpretation": "luminance_comparison"
+      },
+      "melody_sha256": "01437d7b37bf17ebc55aa46b97b71d8d765fe60a44f220e119881ecac3d68665",
+      "chords_sha256": "2af7d9477b6bf8e32e8b5ccda30574db33990eea4d50148b1bc411d9721d3fdb",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "luminance",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is brighter than the plate. [2]",
+      "options": {
+        "interpretation": "luminance_comparison"
+      },
+      "melody_sha256": "7b148761b297711bb53294bd5213da7a83f1ed5a9d9ad867a1816942bcbff4bb",
+      "chords_sha256": "d3525c873385f6720194f2475e990f71d0b2e67b6d38c3ce72f0bbff707b7805",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "luminance",
+        "relation": "greater_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is dimmer than the plate. [0]",
+      "options": {
+        "interpretation": "luminance_comparison"
+      },
+      "melody_sha256": "d45e8186e58b5af4a7fd61544e275759c0cd96c6f285803cee063b264b440204",
+      "chords_sha256": "ef34c0b07da108944369d3149180fac39d7cf7e406eee507b19666352cfa53fd",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "luminance",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is dimmer than the plate. [1]",
+      "options": {
+        "interpretation": "luminance_comparison"
+      },
+      "melody_sha256": "ca5da864deae1bfcef5871e4794e6ddb80a40752d53a7c091cecb9c918c816de",
+      "chords_sha256": "78b143dac5821d5cb9c49b777a01f479e4faa00d9791696b9e9de6eb7d3acf7a",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "luminance",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup is dimmer than the plate. [2]",
+      "options": {
+        "interpretation": "luminance_comparison"
+      },
+      "melody_sha256": "1c4e3d667944feb2f8e3fcbf2b0806bba6b9e7b8680a5a3090f36677d3e9f02c",
+      "chords_sha256": "b4089725b01406af2f22695d2e115769f4eece7d24ff2e85d53383cbdf4f9440",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "luminance",
+        "relation": "less_than",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup has the same mass as the plate. [0]",
+      "options": {},
+      "melody_sha256": "4f1a7a9d88b1b972753e35f08fb884650540880d3ed9e54620f175bccc2b55ce",
+      "chords_sha256": "7982f4575e6a97d9ae5d99d8d65b1a186613c420810bbcdab08a64a698ef9507",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "equal",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup has the same mass as the plate. [1]",
+      "options": {},
+      "melody_sha256": "97f61bacfedbd32062be0a5ab55d2c2db1e24633e83e9b3678f94148b57bed20",
+      "chords_sha256": "ef1de1568f82d601d0613ee423d77c515de82b5070d8f73553be9a12085a11d4",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "equal",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup has the same mass as the plate. [2]",
+      "options": {},
+      "melody_sha256": "9e7d09d5be6bd0ca06edc8264eecb597482412f234e7093f2a2b71042dbee2b9",
+      "chords_sha256": "8ab2f2231c448c2553866f0560bb48f85bb571b2a98e2555849a2d5e31d5b1b6",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "equal",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup has a different temperature from the plate. [0]",
+      "options": {},
+      "melody_sha256": "1f7c0b0d07c488e0b81fa20ce177a1f4d5b10943779581414a0e1ce0594396ec",
+      "chords_sha256": "b49466116861f53520ae3b7269af0a3e8bb55142f559b057a06167154c6b314a",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "not_equal",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup has a different temperature from the plate. [1]",
+      "options": {},
+      "melody_sha256": "f1744881c776b4f473c2dc34c45bc97505b7f411f4ac1c6441a62c5b3a02ddab",
+      "chords_sha256": "84dc73cc61899c3914558880a34e473761e0054d3d735234456bb781abe8cf35",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "not_equal",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup has a different temperature from the plate. [2]",
+      "options": {},
+      "melody_sha256": "73f4eb2fbd31adad2fdfd45a5fa4efd5ca876bbee39f2cb8e9164195bfcc6c44",
+      "chords_sha256": "316e80b92f58b6e1ab308ed933bbe8d9b881d4250aed3c6965148e33ea0bb699",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "not_equal",
+        "scopes": [],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup was not heavier than the plate. [0]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "6cf5b25db26fc25706066dc31d5e7a84e4356a16a4ebe65532898a97b68831ae",
+      "chords_sha256": "d5529b7ff43c440bb0c725f558ac220b59ac2f3c7cf41d829b400318cbb18180",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "greater_than",
+        "scopes": [
+          {
+            "operator": "time",
+            "relation": "before_speech"
+          },
+          {
+            "operator": "negation"
+          }
+        ],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup was not heavier than the plate. [1]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "cf19ffdfeaa0ab4640e03b077a6c63fef9e4b6147c082b353bc5011cbe2f4608",
+      "chords_sha256": "2bc6f43b9a37c64e9dc77fca315cd1f08182f0a42cea7e2b71e6b5f74bd9420f",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "greater_than",
+        "scopes": [
+          {
+            "operator": "time",
+            "relation": "before_speech"
+          },
+          {
+            "operator": "negation"
+          }
+        ],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "The cup was not heavier than the plate. [2]",
+      "options": {
+        "interpretation": "mass_comparison"
+      },
+      "melody_sha256": "7c5c05a254a2329ee3768a41baff050c577cde97b4675cec5fcc8afdaffcd6d2",
+      "chords_sha256": "ea0d58f3715aa9ee96db48e02ba54daac1d150979336aa3f5eb849778bcdd048",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "mass",
+        "relation": "greater_than",
+        "scopes": [
+          {
+            "operator": "time",
+            "relation": "before_speech"
+          },
+          {
+            "operator": "negation"
+          }
+        ],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "It is possible that the cup is not colder than the plate. [0]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "af504c46896afb6c014c20b3796507beb6c133cbb28efdae67ce1f0ad3e6f5d6",
+      "chords_sha256": "f0295ce9310a3f41a2abaf7cab870c6d5898ce1c40e3e3810e40f48ae6dcc6dd",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "less_than",
+        "scopes": [
+          {
+            "operator": "modality",
+            "mode": "possible"
+          },
+          {
+            "operator": "negation"
+          }
+        ],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 0,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "It is possible that the cup is not colder than the plate. [1]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "a27955ac192508fa683eae4836b24e53e716a46f117fa131edfa59a0e2b9d49c",
+      "chords_sha256": "164d3a21c65fe1d329df03325acbcfdd359cd566668da2df1c6c8e3c722dda1b",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "less_than",
+        "scopes": [
+          {
+            "operator": "modality",
+            "mode": "possible"
+          },
+          {
+            "operator": "negation"
+          }
+        ],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 1,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    },
+    {
+      "text": "It is possible that the cup is not colder than the plate. [2]",
+      "options": {
+        "interpretation": "temperature_comparison"
+      },
+      "melody_sha256": "be9e882c6bb14c92a975a628ffd49477b886ab2d4e9cc58cd1828612629a122b",
+      "chords_sha256": "6c8aaceb37a296b3bf88a2b1474554a80a300364954667a1afee720d9a569340",
+      "meaning": {
+        "profile": "EZPROPERTYCOMPARE-1",
+        "dimension": "thermodynamic_temperature",
+        "relation": "less_than",
+        "scopes": [
+          {
+            "operator": "modality",
+            "mode": "possible"
+          },
+          {
+            "operator": "negation"
+          }
+        ],
+        "participants": {
+          "bearer": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "K",
+              "UH",
+              "P"
+            ]
+          },
+          "comparison_standard": {
+            "kind": "phonemic",
+            "reference_mode": "definite_nominal",
+            "phonemes": [
+              "P",
+              "L",
+              "AE",
+              "T"
+            ]
+          }
+        },
+        "material_root": "MAT:010",
+        "runtime_state": 2,
+        "speech_act": "assertion",
+        "reference_resolution": "Phonemes recover audible labels, not original spelling or external referent identity."
+      }
+    }
+  ]
+}

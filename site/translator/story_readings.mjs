@@ -6,10 +6,10 @@ import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirement
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
 import {requirementVerb,requirementMeaning} from './story_requirements.mjs?v=ordinary-requirements-1';
 import {continuingStateVerb,continuingStateMeaning} from './continuing_states.mjs?v=continuing-states-1';
-import {validStorySlots} from './story_saved_adjectives.mjs?v=fear-conditions-1';
+import {validStorySlots} from './story_saved_adjectives.mjs?v=width-comparison-1';
 import {isPassageHead} from './passage_nouns.mjs';
-import {knownValueReading} from './known_value.mjs?v=counted-stories-1';
-import {faultCategoryReading} from './fault_correction.mjs?v=fear-conditions-1';
+import {knownValueReading} from './known_value.mjs?v=width-comparison-1';
+import {faultCategoryReading} from './fault_correction.mjs?v=width-comparison-1';
 import {routeNounLabel} from './nominals.mjs?v=partial-word-flow-1';
 import {expandNegativeContractions} from './contractions.mjs';
 import {clauseSyntax, dictionaryClausePlan, dictionaryRoles} from './dictionary_clauses.mjs?v=fear-conditions-1';

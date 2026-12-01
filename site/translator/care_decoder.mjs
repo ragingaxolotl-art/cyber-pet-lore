@@ -1,4 +1,4 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=fear-conditions-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=width-comparison-1';
 
 // Reads the care relation, its argument structure and scopes from MIDI alone.
 export function decodeCareMidi(bytes,atoms){

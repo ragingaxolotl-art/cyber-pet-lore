@@ -1,7 +1,7 @@
-import {canonicalDigest,sha256} from './engine.mjs?v=fear-conditions-1';
-import {validateKnowledgeAcquisition} from './knowledge_acquisition.mjs?v=fear-conditions-1';
-import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=fear-conditions-1';
-import {midiFromKnowledgeAcquisition} from './knowledge_acquisition_music.mjs?v=fear-conditions-1';
+import {canonicalDigest,sha256} from './engine.mjs?v=width-comparison-1';
+import {validateKnowledgeAcquisition} from './knowledge_acquisition.mjs?v=width-comparison-1';
+import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=width-comparison-1';
+import {midiFromKnowledgeAcquisition} from './knowledge_acquisition_music.mjs?v=width-comparison-1';
 // Regenerate the result performance from meaning and shared authority. Bundles
 // never accept a caller-supplied event list as the authoritative performance.
 export async function renderAcquisitionResult(document,authority,{allowDraft=false}={}){

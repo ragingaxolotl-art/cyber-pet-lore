@@ -1,6 +1,6 @@
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=fear-conditions-1';
-import {contextualContentReference} from './contextual_content.mjs?v=fear-conditions-1';
-import {grammarMarker} from './scheduler.mjs?v=partial-word-flow-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=width-comparison-1';
+import {contextualContentReference} from './contextual_content.mjs?v=width-comparison-1';
+import {grammarMarker} from './scheduler.mjs?v=width-comparison-1';
 import {informationFrame} from './information_passage_frames.mjs?v=field-repairs-1';
 
 const roleNode=(node,role)=>({nodes:[node,{node_id:'clause',kind:'clause'}],
