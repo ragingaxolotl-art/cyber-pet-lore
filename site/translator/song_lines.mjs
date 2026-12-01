@@ -1,13 +1,13 @@
-import {storyReading} from './story_readings.mjs?v=continuing-states-1';
-import {scoreStory} from './story_music.mjs?v=continuing-states-1';
-import {dictionaryClausePlan} from './dictionary_clauses.mjs?v=information-storage-1';
-import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=ordinary-comparatives-1';
-import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=ordinary-comparatives-1';
-import {notesFromMidi} from './performance_codec.mjs?v=ordinary-comparatives-1';
+import {storyReading} from './story_readings.mjs?v=fear-conditions-1';
+import {scoreStory} from './story_music.mjs?v=fear-conditions-1';
+import {dictionaryClausePlan} from './dictionary_clauses.mjs?v=fear-conditions-1';
+import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=fear-conditions-1';
+import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=fear-conditions-1';
+import {notesFromMidi} from './performance_codec.mjs?v=fear-conditions-1';
 import {composeNamedSentence,parseNamedSentence,parseSentenceConjunction,composeSentenceConjunction,
-  parseSentenceSequence,composeSentenceSequence,parseSentenceConditional,composeSentenceConditional} from './sentences.mjs?v=ordinary-comparatives-1';
-import {faultCorrectionPlan,composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=ordinary-comparatives-1';
-import {informationPassagePlan,composeInformationPassage} from './information_passage.mjs?v=ordinary-comparatives-1';
+  parseSentenceSequence,composeSentenceSequence,parseSentenceConditional,composeSentenceConditional} from './sentences.mjs?v=fear-conditions-1';
+import {faultCorrectionPlan,composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=fear-conditions-1';
+import {informationPassagePlan,composeInformationPassage} from './information_passage.mjs?v=fear-conditions-1';
 
 export function songMidi(lines) {
   if (!lines.length) throw Error('Add a translated line to your song first.');

@@ -1,5 +1,5 @@
 import {storyWords} from './story_words.mjs?v=information-storage-1';
-import {FELT_CONDITIONS} from './felt_conditions.mjs';
+import {FELT_CONDITIONS} from './felt_conditions.mjs?v=fear-conditions-1';
 import {isPassageHead} from './passage_nouns.mjs';
 
 const ids=new Map(storyWords.map(w=>[w.word,w.id]));
