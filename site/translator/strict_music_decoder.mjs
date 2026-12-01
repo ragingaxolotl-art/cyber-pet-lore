@@ -1,4 +1,4 @@
-import {informationPassageFrames} from './information_passage_frames.mjs?v=field-repairs-1';
+import {informationPassageFrames} from './information_passage_frames.mjs?v=contextual-pairs-1';
 import {desiredAvailabilityFrames} from './desired_availability_frames.mjs';
 import {custodyOpportunityFrames} from './custody_opportunity_frames.mjs';
 import {desiredOwnershipFrames} from './desired_ownership_frames.mjs';
@@ -16,7 +16,7 @@ import {contextualContentMusicFrames} from './contextual_content_frames.mjs';
 import {acquisitionMusicFrames} from './acquisition_music_frames.mjs';
 import {questionContentMusicFrames} from './question_music_frames.mjs';
 import {quantifiedMusicFrames} from './quantified_music.mjs';
-import {notesFromMidi} from './performance_codec.mjs?v=anger-conditions-1';
+import {notesFromMidi} from './performance_codec.mjs?v=contextual-pairs-1';
 import {PHONEMES} from './names.mjs';
 import {ROLE_ORDER} from './roles.mjs';
 // This inverse receives MIDI and a shared atom dictionary, never source IR,

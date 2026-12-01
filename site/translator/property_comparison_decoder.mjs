@@ -1,4 +1,4 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
 
 // Keep the byte-only API used by older integrations. These two paths are the
 // existing material roots; callers may instead pass the complete public index.

@@ -1,8 +1,8 @@
 import {localParticipantGroups} from './local_participant_groups.mjs';
-import {composeLocalCompoundSentence} from './local_compound_sentence.mjs?v=anger-conditions-1';
-import {expandLocalCompound} from './local_compound_expansion.mjs?v=anger-conditions-1';
-import {contextualContentReference} from './contextual_content.mjs?v=anger-conditions-1';
-import {localCompoundMusic} from './local_compound_music.mjs?v=anger-conditions-1';
+import {composeLocalCompoundSentence} from './local_compound_sentence.mjs?v=contextual-pairs-1';
+import {expandLocalCompound} from './local_compound_expansion.mjs?v=contextual-pairs-1';
+import {contextualContentReference} from './contextual_content.mjs?v=contextual-pairs-1';
+import {localCompoundMusic} from './local_compound_music.mjs?v=contextual-pairs-1';
 export async function mountLocalCompoundControls(container,id,registry,authority,{document=globalThis.document,download,player,onError=()=>{}}={}){
  const make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;};
  const expansion=await expandLocalCompound(id,registry,authority),fields=[];

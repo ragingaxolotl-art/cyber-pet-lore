@@ -1,7 +1,7 @@
-import {informationMusic} from './information_music.mjs?v=anger-conditions-1';
-import {contextualContentReference} from './contextual_content.mjs?v=anger-conditions-1';
-import {midiFromScheduledEvents} from './engine.mjs?v=anger-conditions-1';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
+import {informationMusic} from './information_music.mjs?v=contextual-pairs-1';
+import {contextualContentReference} from './contextual_content.mjs?v=contextual-pairs-1';
+import {midiFromScheduledEvents} from './engine.mjs?v=contextual-pairs-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
 
 const programClass = 'CMP:2f350e7d8e5dfba4a802d82d';
 const actor = '(I|[Ww]e|[Yy]ou|[A-Z][a-z]+)';

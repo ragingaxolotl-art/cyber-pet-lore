@@ -10,7 +10,7 @@ function inspect(text){
  const result=sentenceGapGuidance(original);assert.equal(JSON.stringify(original),before,'Do not mutate the lexical analysis');
  return result;
 }
-for(const text of ['Both workers waited.','Both the workers waited.','Three workers waited.','3 workers waited.','Two children waited.','One worker waited.']){
+for(const text of ['Both workers saved the file.','Both the workers saved the file.','Three workers waited.','3 workers waited.','Two children waited.','One worker waited.']){
  const r=inspect(text),noun=r.term_coverage.find(v=>['workers','worker','children'].includes(v.term));
  assert(r.sentence_gap,text);assert.equal(noun.status,'phonemic_label');assert.equal(noun.semantic_kind,null);
  assert(r.term_coverage[0].unscored_scope);assert.equal(r.decision.auto_resolution_allowed,false);

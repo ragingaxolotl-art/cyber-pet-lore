@@ -1,8 +1,8 @@
 import {speakerGroupReference} from './references.mjs?v=clauses-1';
-import {canonicalDigest} from './engine.mjs?v=anger-conditions-1';
+import {canonicalDigest} from './engine.mjs?v=contextual-pairs-1';
 import {localParticipantGroups} from './local_participant_groups.mjs';
-import {expandLocalCompound} from './local_compound_expansion.mjs?v=anger-conditions-1';
-import {createContextualContent} from './contextual_content.mjs?v=anger-conditions-1';
+import {expandLocalCompound} from './local_compound_expansion.mjs?v=contextual-pairs-1';
+import {createContextualContent} from './contextual_content.mjs?v=contextual-pairs-1';
 const key=r=>JSON.stringify([r.path,r.slot_path??null,r.role]);
 // Bind occurrences, not role names globally. Definitions remain immutable.
 export async function bindLocalCompound(id,registry,authority,bindings){

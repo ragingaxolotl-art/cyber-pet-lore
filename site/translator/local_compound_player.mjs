@@ -1,4 +1,4 @@
-import {notesFromMidi} from './performance_codec.mjs?v=anger-conditions-1';
+import {notesFromMidi} from './performance_codec.mjs?v=contextual-pairs-1';
 import {scheduleVoiceTone,voiceProfile} from './voices.mjs';
 
 function openAudioContext() {

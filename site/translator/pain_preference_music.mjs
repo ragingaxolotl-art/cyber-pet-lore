@@ -1,10 +1,10 @@
-import {validatePainPreference} from './pain_preference.mjs?v=anger-conditions-1';
+import {validatePainPreference} from './pain_preference.mjs?v=contextual-pairs-1';
 import {painPreferenceEvent} from './pain_preference_frames.mjs';
-import {painComparisonMusicEvents,readPainComparisonTree} from './pain_comparison_music.mjs?v=anger-conditions-1';
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=anger-conditions-1';
+import {painComparisonMusicEvents,readPainComparisonTree} from './pain_comparison_music.mjs?v=contextual-pairs-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=contextual-pairs-1';
 import {grammarMarker} from './scheduler.mjs?v=width-comparison-1';
-import {midiFromScheduledEvents} from './engine.mjs?v=anger-conditions-1';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
+import {midiFromScheduledEvents} from './engine.mjs?v=contextual-pairs-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
 export async function midiFromPainPreference(document,authority,{allowDraft=false,anchor=60}={}){
  const d=await validatePainPreference(document,{allowDraft}),mark=name=>grammarMarker({performance:{anchor_midi:anchor}},'pain-preference',name);
  let events=[painPreferenceEvent(d.runtime_state,'open',anchor)];

@@ -1,4 +1,4 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
 
 // Learned lexical conventions interpreted from performed MIDI, not source IR.
 const profiles={

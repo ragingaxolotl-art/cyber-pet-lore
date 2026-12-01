@@ -2,16 +2,17 @@ import {ANGER_CONDITIONS,CAUSED_ANGER} from './anger_conditions.mjs?v=anger-cond
 import {causedFeelingById} from './caused_felt_conditions.mjs?v=anger-conditions-1';
 import {FEAR_CONDITIONS,CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
 import {countedStorySubject,countedStoryChoice} from './story_cardinality.mjs?v=counted-stories-1';
+import {contextualPairSubject} from './story_contextual_pairs.mjs?v=contextual-pairs-1';
 import {reducedTemporalClause,reducedTemporalMeaning} from './reduced_temporal.mjs?v=reduced-temporal-1';
 import {passiveClause} from './story_passives.mjs?v=anger-conditions-1';
 import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirements-1';
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
 import {requirementVerb,requirementMeaning} from './story_requirements.mjs?v=ordinary-requirements-1';
 import {continuingStateVerb,continuingStateMeaning} from './continuing_states.mjs?v=continuing-states-1';
-import {validStorySlots} from './story_saved_adjectives.mjs?v=anger-conditions-1';
+import {validStorySlots} from './story_saved_adjectives.mjs?v=contextual-pairs-1';
 import {isPassageHead} from './passage_nouns.mjs';
-import {knownValueReading} from './known_value.mjs?v=anger-conditions-1';
-import {faultCategoryReading} from './fault_correction.mjs?v=anger-conditions-1';
+import {knownValueReading} from './known_value.mjs?v=contextual-pairs-1';
+import {faultCategoryReading} from './fault_correction.mjs?v=contextual-pairs-1';
 import {routeNounLabel} from './nominals.mjs?v=partial-word-flow-1';
 import {expandNegativeContractions} from './contractions.mjs';
 import {clauseSyntax, dictionaryClausePlan, dictionaryRoles} from './dictionary_clauses.mjs?v=anger-conditions-1';
@@ -301,7 +302,7 @@ function predicate(verb, subject, object, authority, runtime, preferences,comman
     sense:r.sense, specific:false}));
 }
 
-function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false,continuingStates=false,reducedTemporals=false,cardinalityWords=false) {
+function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false,continuingStates=false,reducedTemporals=false,cardinalityWords=false,pairWords=false) {
   const qualityAt=(tokens,offset)=>propertyAt(tokens,offset,adjectives);
   const parseNoun=(tokens,offset,options)=>nounPhrase(tokens,offset,options,qualityAt);
   const parseObject=tokens=>splitObject(tokens,parseNoun);
@@ -326,7 +327,7 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       if(sentences.length!==1)return null;
       const aux=/^(do|does|did|am|are|is|was|were|might|can|will|must) (.+)$/i.exec(body);
       if(!aux||folded(aux[1])==='must'&&!requirementWords)return null;
-      const tokens=tokensOf(aux[2]),quantified=quantifierWords?ordinaryQuantifiedSubject(tokens,parseNoun):null;
+      const tokens=tokensOf(aux[2]),quantified=(quantifierWords?ordinaryQuantifiedSubject(tokens,parseNoun):null)||(pairWords?contextualPairSubject(tokens,parseNoun):null);
       if(quantified?.unsupported)return quantified;
       const subject=quantified?.subject||parseNoun(tokens,0,{guessName:true});
       if(!subject)return null;
@@ -357,7 +358,7 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
           reason:'This shortened clause uses a personally selected verb meaning. Keep that meaning and name its participant explicitly; this shared-participant construction is not supported for it yet.'};
         tokens=reduced.tokens;
       }
-      const quantified=(quantifierWords?ordinaryQuantifiedSubject(tokens,parseNoun):null)||(cardinalityWords?countedStorySubject(tokens,parseNoun):null);
+      const quantified=(quantifierWords?ordinaryQuantifiedSubject(tokens,parseNoun):null)||(cardinalityWords?countedStorySubject(tokens,parseNoun):null)||(pairWords?contextualPairSubject(tokens,parseNoun):null);
       if(quantified?.unsupported)return quantified;
       if(quantified&&(parts.length!==1||sentences.length!==1))return {unsupported:true,
         reason:'This quantified subject currently needs one clause in one message. A later action or pronoun needs its own explicit quantity and reference scope.'};
@@ -422,16 +423,19 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       if(when)readings=readings.map(r=>({...r,scopes:[when,...r.scopes]}));
       if(recipient)readings=readings.filter(r=>r.root==='CRE:110');
       if(!readings.length)return null;
-      if(quantified?.countedStory){
+      if(quantified?.countedStory||quantified?.contextualPair){
         const matchesForm=form=>form&&(folded(verb)===form||folded(verb).endsWith(' '+form));
         const forms=new Set(shapes.filter(row=>[row[0],row[1],row[2],row[5]].some(matchesForm)).flatMap(row=>[row[0],row[1],row[2],row[5]]).filter(Boolean));
         if(preferences.some(p=>p.forms?.some(form=>forms.has(folded(form))||matchesForm(folded(form)))&&
             !readings.some(r=>r.root===(p.root||p.target))))return {unsupported:true,
-          reason:'This counted sentence uses a personally selected predicate meaning. Its counted binding is not supported yet; the selected meaning has not been replaced.'};
+          reason:'This quantified sentence uses a personally selected predicate meaning. Its member binding is not supported yet; the selected meaning has not been replaced.'};
       }
       if(quantified?.countedStory&&(act!=='assertion'||object||state||passive||recipient||placement||
           readings.some(r=>r.roles.length!==1||!r.specific||Object.values(feltProperties).includes(r.root))))return {unsupported:true,
         reason:'This counted construction currently needs one reviewed unary predicate and one class of members. Additional roles, nested feeling bindings and personal predicates need more binding grammar.'};
+      if(quantified?.contextualPair&&(!['assertion','question'].includes(act)||object||state||passive||recipient||placement||
+          readings.some(r=>r.roles.length!==1||!r.specific)))return {unsupported:true,
+        reason:'This contextual pair currently needs one reviewed predicate applying separately to each member. Additional roles, maintained conditions and personal predicates need more binding grammar.'};
       // A modal or negative governing a coordinated verb phrase needs a group scope.
       if(inherited && clauses.at(-1).readings.some(r=>r.scopes.some(s=>s!=='time_before_speech')))return null;
       if (link) {
@@ -458,7 +462,8 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
     prepare(input,authority,preferences,adjectives,true,true)||prepare(input,authority,preferences,adjectives,true,true,true)||
     prepare(input,authority,preferences,adjectives,true,true,true,true)||
     prepare(input,authority,preferences,adjectives,true,true,true,true,true)||
-    prepare(input,authority,preferences,adjectives,true,true,true,true,true,true);
+    prepare(input,authority,preferences,adjectives,true,true,true,true,true,true)||
+    prepare(input,authority,preferences,adjectives,true,true,true,true,true,true,true);
   if(!grammar)return null;
   if(grammar.unsupported)return grammar;
   const entities=[],events=[],notes=[],described=[];
@@ -522,7 +527,7 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
       return null;
     }
     described.push(new Set(np.qualities||[]));
-    entities.push({reference,referenceKind:np.referenceKind,domain:np.domain,label:np.guessedName?np.reference:np.text,head:np.head,plural:!!np.plural||reference==='we',category,owner});return entities.length-1;
+    entities.push({reference,referenceKind:np.referenceKind,domain:np.domain,label:np.guessedName?np.reference:np.text,head:np.head,plural:!!np.plural||reference==='we',category,owner,...(np.contextualPair?{contextualPair:true}:{})});return entities.length-1;
   }
   function passageSense(entity,word,key,root){
     if(root==='DAT:000'){
@@ -805,6 +810,7 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
     lastSubject=sub;
     events.push({predicate:reading.root,arguments:args,scopes:reading.scopes,quantifier:cardinality.quantifier,negated_quantifier:quantified.negatedQuantifier,...(condition?{condition}:{})});
     if(c.countedStory)notes.push('The count applies to members of the contextual noun class satisfying this scoped predicate. It is separate from the runtime state and does not count repeated performances.');
+    if(c.subject.contextualPair)notes.push('Both identifies a particular pair of two distinct members. The sentence concerns that pair and leaves other members of the class open. The pair is assumed even under a negative or a question.');
     if(c.inherited)notes.push('The next action has the same subject (“'+entities[sub].label+'”).');
     if(c.q&&!c.ordinaryQuantifier)notes.push(quantified.negatedQuantifier?'At least one member did not perform this action. Zero performers is possible.':
       c.q==='none'?'Zero members performed this action.':c.q==='few'?'A small, unspecified number of members performed this action.':'Every member performed this action.');
