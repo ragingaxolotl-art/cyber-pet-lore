@@ -1,0 +1,2528 @@
+{
+  "revision": "5922d7f4b42363fd9c7807af4068da7b1df45ee5",
+  "cases": [
+    {
+      "text": "Nora stays happy. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "97bb2f31dff8bcc5143c69e52ee06dc8143209aae0e0c62b0bb7610bd876cf24",
+      "chords_sha256": "848db210d0c2b624577af9b26e291d77a5f936737ac370115abfabd77ff82ba5",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora remained happy. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "12aef52e52a230d8d2d89d9fa10f6172d512cbd1af20e7ccdf2b686e2f62f93f",
+      "chords_sha256": "b202918203e1963686baf43640902887ef9f34f5b9370f667c09e11effe94f18",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora will stay happy. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "674e0b5b7bd19fe12c00384464cf815042fb5fe2af1543a126c36236e7f6f032",
+      "chords_sha256": "a95f68c57bcc48a90363d0a46b3d692b76864c09683c43ec9bdda342ea06771a",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_after_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora can remain hungry. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "379975f3faabbbf2830c882be4d797204243b1eba21e4f02fc4bcadbf534b1a2",
+      "chords_sha256": "44fdb330ca5af9777797a29627d4dc443f5d02f35bf380192c797102ac0dd2bb",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "ability"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:748be1f0ce7ceb2963716292"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora does not stay sad. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "9ff7a3ee810bbbcf17118875d38229314cea9fbca63ec065e50c446924718c8c",
+      "chords_sha256": "04e20d11c6d938f792d2d1d2179bfee83d678551be15a8719c0117b6f9cdfe66",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d54499d2989fa97349e8e23d"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The file stayed stored. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "73ee6a81a3ca85ddba8c6789891711d084d0cf3050a238c7766988c779519e1c",
+      "chords_sha256": "26a6be073af61e7c8d3be61080357311200cc77e4a0827b32bd30ec6891a6278",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "F",
+                "IH",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "DAT:000"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The hatch remains closed. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "d007763f0639d41add2d27f13b7b26c98f0aea057fc435aeee6b66a1196ecf41",
+      "chords_sha256": "0898b1860a31cd7416422a761d90bfff0999fd7ebc9b249d95e82fffdccd6be0",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "HH",
+                "AE",
+                "CH"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box stays full. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "127af269f21675c733dcbc2eb7d49118797d339694efb3198b1adacebb664180",
+      "chords_sha256": "ea7acac21e3380aee6195af679e90b59e5b71610a4a5f2b43647d05882d98651",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d03beca450a29869aa6fd980"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Did Nora remain tired? [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "883a0233da62cbdd2066e598dabce0fd8d75506027ed9e61df65ed9344603d2f",
+      "chords_sha256": "f9d70754644674593a7c41b111853222aa2dacedc9010c4606f8376ef46a7a70",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "question"
+      }
+    },
+    {
+      "text": "Nora needs to remain happy. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "7e6c316b796654d8fdf848d38e9cafc021e89b76ac7698aed26db8198568abe8",
+      "chords_sha256": "0d31fa652ab5282b6a2003f548680f0d598447799140140fe3f5cd7cde7f0970",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora must remain happy. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "33cc55080ecc862b25582465e577e293e549d28cb2bcebcab64c36b0f517eba8",
+      "chords_sha256": "d9e9df95942690fed1fa74a626c98c5ab3338c9736c96a40b2bdc7d8730247a9",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child remains tired. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "51874ef0b3ad3b31e03cf6e5f5ef8beba2a0c116686b97cfd55db5274df05950",
+      "chords_sha256": "23b4eb5c2b989f2749e571c541d95f08545491248e6c2619dc4328f116bed70a",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora remained sad. They stayed tired. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "1581ae24f9e5d576290bff33f0abc58c2bf049a466bfbedcc7dbd639042d0e97",
+      "chords_sha256": "4ec9a4e6f841c577a436542c676da21f490c5df0ef50f8bf92ef0a0ec4bdef79",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d54499d2989fa97349e8e23d"
+          },
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box remains heavy. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical",
+        "condition0": "physical"
+      },
+      "melody_sha256": "2a55591abaf7c19e422f56ab924e947dc3d4f52d62e38f13d39b0e40f9b9d2a0",
+      "chords_sha256": "b00fec9f75dc5a148e028ba1600ebb457323ad04c46957e5e23215adb757557b",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "heavy"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box remains narrow. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical",
+        "condition0": "physical"
+      },
+      "melody_sha256": "3314cb023a2ace03c9b4e8b2701594f92a21a95812b88b363777bc728bf21ebe",
+      "chords_sha256": "ad98f5d5cbb3183758c73585f524e5c5c7291db9097f992ab7f5fef03fa40853",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "narrow"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "\"Still\" remained happy. [0]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "25b949923140ce00e540f26fd8279df7df01d3112df605780d004aa51bc3d80c",
+      "chords_sha256": "0076ebd319c28bda841d10c0d1ed10d40e9729e82d3c85a2d3c672f07ed3e19d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "S",
+                "T",
+                "IH",
+                "L",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora stays happy. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "83c631ffe88f1779359c8b07af7b39690910965d3c6837b8b661e7090eaff8bc",
+      "chords_sha256": "cd3c394e03c145f8540d663e0284e7bbcffbd8196c508d091a839cfac0a047ba",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora remained happy. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "18dca31e58217bbca71e888be2bfff98fb12455f394264e67c888489003c646d",
+      "chords_sha256": "b5c128c9a71759d0a65ac167d731bce344b2c6b6379f931686d5d1fac67719b3",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora will stay happy. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "1f8d533a9c6b6f09ca7dc052f5ec32776ecfd50a5565a6e8e9c5aacf34fa096f",
+      "chords_sha256": "2af5bee3a031b069b4092f46986951073b6652f800887ee26b742979ec3f1113",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_after_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora can remain hungry. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "c59ceac5cfde8e17b01999e30584d1c6c8c51961c59698c73a4a8c337bfe0ca8",
+      "chords_sha256": "2541cbfede205a4bc2b29e586c0b61b241e00c7935ab739a56d98d59822ce43a",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "ability"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:748be1f0ce7ceb2963716292"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora does not stay sad. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "1cfc32fcbdf5bab8566cd11fa876a6533cdd1160c403164af80f4b77728c5b14",
+      "chords_sha256": "34213642f340b0c18765e73d0b54d2018e4eff601e16561adbc0e344ce7a60fd",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d54499d2989fa97349e8e23d"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The file stayed stored. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "ddc35484c399fc2f2d7f03804aa79962b37c631d37e161e2964514cbaf6f7b4a",
+      "chords_sha256": "82613b5583d21f15b5ce46ee9e26d9e31efc59486f051d1f99e6acda5232e48d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "F",
+                "IH",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "DAT:000"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The hatch remains closed. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "52667de680a6dbe0df313f2adb714a32723d489032a630e53f56680a2f506574",
+      "chords_sha256": "4286dec20b1e48afdc0636eaca0ae100b4a86ec75b047aa65c492861bf1639cc",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "HH",
+                "AE",
+                "CH"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box stays full. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "362a429b721621409187ff9cf88d63a0d50638c9e880d2455f55866876091c48",
+      "chords_sha256": "bd901adf2d2e967b28efd2431d651e7557a22b34bffc2bb9882674c1960ed9e1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d03beca450a29869aa6fd980"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Did Nora remain tired? [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "f26049733a9e2d634490efa90fdc68bb7aef3c49faa99479a9cca6c1bb585f86",
+      "chords_sha256": "61ede2319415029ca7dd1afcb86cf140dfe7dbd61527dd33be9057dc8c63af78",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "question"
+      }
+    },
+    {
+      "text": "Nora needs to remain happy. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "bf0511a4e45e2d0faccc8950c18c099b7579483b16faacba9281d4c86a5f27cf",
+      "chords_sha256": "b5b2c26959318a6ecf1d560eed21b69bf48dfa527e737582a162a453d465e042",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora must remain happy. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "dfcc523dab9fee757cd15329a2aa297b5ab0aee146b2bf2515e3f07aed9cf7a0",
+      "chords_sha256": "ad79641aeea3b47e16e6f0d56370f82d234e28f15a0d23354f68ffa3531a893c",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child remains tired. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "5f2f2b49a749db350c1a379fe989504dc93794eafa8ef0a96229ca8b976539a5",
+      "chords_sha256": "797c6f0296e8bb24ce8181f3ad8308c33961f77ee6e44b012b653d639471d327",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora remained sad. They stayed tired. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "fec85b2160cfe85d9c2cc996d0209141d2d2809b023f0e8e124aa085cdc9f21e",
+      "chords_sha256": "3ca144b15decacafa0e5a4d667eaf7848721dddfd73a6339997de982a7292429",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d54499d2989fa97349e8e23d"
+          },
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box remains heavy. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical",
+        "condition0": "physical"
+      },
+      "melody_sha256": "43e4d136651507b6e7a790d132b40eb8d9678a06b3768b85e92b3015709515cb",
+      "chords_sha256": "b7fff41b3a86bd228492914e9736ecb8adbc6a84566a435ba064a04ca7f914c0",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "heavy"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box remains narrow. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical",
+        "condition0": "physical"
+      },
+      "melody_sha256": "ce4257177007f25c48a2025090dfd839f157b02aefd4f074e9e9b04e7bd7f32b",
+      "chords_sha256": "872bf9a40fbeaf27fcddb0ed87081c9dbff0ce1e5e32f9c23d6ed7a3d44c65df",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "narrow"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "\"Still\" remained happy. [1]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "07a671e0c4b1cc60ff9d7ae91a1bccd3bfe2c7866430ec5dff0a96b3a22793e3",
+      "chords_sha256": "d570c1eb9d6eba8e78661bac22c71fe443be48504821546885391cc8c6143295",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "S",
+                "T",
+                "IH",
+                "L",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora stays happy. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "8d729b6ed28864500a4c7d0f40b457ff56322ef8f8ff5ecb5a456851fc2d7ffe",
+      "chords_sha256": "98df2d8f7f00dac755c2be06b539e3e6a8acfdeb174f1eb577d045cbce51a31d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora remained happy. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "316b5ad1b9cc37cdd2640ec1e8f3099de156d53feaeac00069a8665c3d78eaaf",
+      "chords_sha256": "ae4a800693cac577db8bc689de4f78b5e8f74a56e5762137aa3e507493a0ae1d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora will stay happy. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "bfc58daad6543390e5812017147bfe673bddb44b5a99a56e9dcae1607e5eb56f",
+      "chords_sha256": "7463fb60bd20ca4f9a31ffef58fc56eb343a9742eb4e88e829e7a3930c7ca6c9",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_after_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora can remain hungry. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "a61fde33308d2a74aeb69c7968def866a41598b547d98cd82a2f3b4fc50dbd2d",
+      "chords_sha256": "23aab5cd605f259d8ed1396aa8a5a8c74053c65b4b120620bdd070d17398ee91",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "ability"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:748be1f0ce7ceb2963716292"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora does not stay sad. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "21fd6899f224966023bcaca6ff0e31343883dc9552273521b489ec7f0696bb2b",
+      "chords_sha256": "b35e1193596e9869a1b9fbbe6e65bc385fafc271d0f17f73161813b99d961518",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d54499d2989fa97349e8e23d"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The file stayed stored. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "8ef86a0035b991eb49e6f8c03d7a0ffada471c72dbe399e56023f81a2d2a1bb7",
+      "chords_sha256": "08553045e4f8be53c56a2750e60b2ca255c01d93ac55d6cc6aefcabf516b7c1a",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "F",
+                "IH",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "DAT:000"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The hatch remains closed. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "64a60480cd15916a919731a61b57db198dfff7133ff047ca6e9b3f254532cd27",
+      "chords_sha256": "3be6f212146df798d9c5c35143b9a338b2512f77c56a7eaaba14a288ab1a9f42",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "HH",
+                "AE",
+                "CH"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box stays full. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "fa11da2fb7d95edf73871c69a30661d8fb410fb0f5e765043494b0f563e66b3b",
+      "chords_sha256": "831a6c43fa8ade00ec42d8eea50ed6a7f3cb1bd5583e92a8468ef893ddcd1117",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d03beca450a29869aa6fd980"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Did Nora remain tired? [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "fbaa8c3aafc0d20f4d5459566a93123d16086fccb4c94e269c63b6397fad7128",
+      "chords_sha256": "006b5f60737793e879128a74eb98817e217d4a5507684394ec9662b7bb256b74",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "question"
+      }
+    },
+    {
+      "text": "Nora needs to remain happy. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "f04c44a27665e1a05c8fdb87d28ceb64b5227ee770a50ff5dc14c6ed91ece445",
+      "chords_sha256": "786ffd0073d46a7748fa3dd9d57f806dcec26ce32dd9b0d4ea15e6d5f7f787c4",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora must remain happy. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "391ec3b28f25dcc89679f2370232972214e67a549aec6a7c29517a0afc717a5c",
+      "chords_sha256": "a63c322b93366a62a03594ebc5a9577f2414d98629f1ad70a4538a8516c3066e",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child remains tired. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "b056190277e40748af9ec9bc6203a839ca5fe7ca2cbb64ff6393b653555359ad",
+      "chords_sha256": "164b194a9680a399b65d0f0e488b7a791f0a1b491c7f6aa987a6900b9b54682d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora remained sad. They stayed tired. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "86f8b3969153e4dbc40aa22343e9ecd420bc91d0be75647fee21020e85e8e093",
+      "chords_sha256": "ab4f8aa449a8ce44b217ecd5d43e5399eac956021ea61a0d327f8c6175d2269e",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:d54499d2989fa97349e8e23d"
+          },
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:3c13b9c619d95f1c40ea5da5"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box remains heavy. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical",
+        "condition0": "physical"
+      },
+      "melody_sha256": "229689005e0f7ba2ee28c459337fe813acc134a3f993e471fd9d886ce66347e4",
+      "chords_sha256": "e9f82f987b4373ea7c5b428e14224e5bc7f27e93cfba6b3169fd44a9c6a74128",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "heavy"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The box remains narrow. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical",
+        "condition0": "physical"
+      },
+      "melody_sha256": "7b23894e12334fc70f2deb70fe4f68faf88ccc10f782357563a230ccc474c16b",
+      "chords_sha256": "ae80af53e4017335fd742e5d112b8fe2e71e694220bc85031e5b6f08194a02c9",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "B",
+                "AA",
+                "K",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "narrow"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "\"Still\" remained happy. [2]",
+      "answers": {
+        "requirement0": "obligated",
+        "state0heavy": "physical",
+        "state0narrow": "physical"
+      },
+      "melody_sha256": "bef42805e9f4eabcfda9abb8243b8828a6c78b8c23e2a8147bb7b50fe0f36354",
+      "chords_sha256": "b2a2f42901e5686d76fee83440c2b129e5302e78fa0996bfb5e490d997e3d6ae",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "S",
+                "T",
+                "IH",
+                "L",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c58b38d03fab27880ac3e1f0"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    }
+  ]
+}
