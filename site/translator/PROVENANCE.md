@@ -1,6 +1,6 @@
 # DBA translator in Lore
 
-Vendored browser release from https://github.com/ragingaxolotl-art/era-zero-translator at `e8048d5f6dfdf4f050162a91ef63313d1f4c3846`.
+Vendored browser release from https://github.com/ragingaxolotl-art/era-zero-translator at `96e797453776f75197cdfa895779d49ec17860c0`.
 The dictionary, story composer and music decoder match the upstream release. Lore integration adds navigation and shared proposal persistence in app.js, index.html, styles.css, and lore-concepts.mjs; song_editor.mjs also preserves the selected arrangement on this device. Preserve these integration changes when updating the upstream release. No personal proposals or saves are included.
 
 November 22: preserves future/ability/negation scopes, independently decodes the approved love reading, distinguishes composed from verified score meanings, and repairs the small-screen definition flow. Canonical vocabulary and music profiles are unchanged. Broader English coverage and general recorded-audio recovery remain unfinished.
@@ -51,4 +51,8 @@ November 23 ordinary quantifiers: every/each, no, and not every common-noun subj
 
 Quantified indefinite items remain unresolved until shared-versus-per-member binding can be represented. This includes indefinite objects, destinations, alternatives and user-supplied referents; the existing named/definite-item reading is preserved.
 
-November 23 grammar-gap guidance: unavailable simple quantity, degree and continuation sentences explain their missing grammar without inventing verb/adjective definitions for grammatical words or nouns. Genuine unknown predicates remain unresolved. No new whole-sentence meaning or music is asserted. This integration is under validation and is not yet published.
+November 23 grammar-gap guidance: unavailable simple quantity, degree and continuation sentences explain their missing grammar without inventing verb/adjective definitions for grammatical words or nouns. Genuine unknown predicates remain unresolved. No new whole-sentence meaning or music is asserted. This guidance is published and verified on both live translator sites.
+
+November 30 retained-memory reading: remember distinguishes keeping a mental representation (the exact existing MIN:010 meaning) from the existing retrieval transition. Both keep explicit participants, scopes and runtime. No earlier root, compound or sound changes; one English sense is added. The wider translator remains incomplete.
+
+December 1 retained-memory evidence: the source passes 293 clean regression checks and eight release gates. Lore passes 325 tests. Each local site passes 27 viewport cases and 18 independently decoded MIDI exports; all export hashes match. Earlier 607 senses, 324 roots and 124 compounds remain intact. Publication and live verification of this memory update are pending.

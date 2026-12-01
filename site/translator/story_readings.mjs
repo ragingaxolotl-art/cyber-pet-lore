@@ -697,9 +697,15 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
     }
     if(reading.root===id('recall')){
       const key='retrieval'+index;
-      if(!answers[key])return {question:{key,prompt:'Does “'+reading.word+'” mean bringing a previously latent representation back to mind?',options:[
-        {value:'retrieval',label:'Bring it back to mind'},{value:'other',label:'Another meaning'}]}};
-      if(answers[key]!=='retrieval')return null;
+      const remembering=reading.word==='remember';
+      if(!answers[key])return {question:{key,prompt:remembering?'What does “remember” mean here?':'Does “'+reading.word+'” mean bringing a previously latent representation back to mind?',options:[
+        {value:'retrieval',label:'Bring it back to mind'},
+        ...(remembering?[{value:'retained',label:'Keep a mental representation across occasions'}]:[]),
+        {value:'other',label:'Another meaning'}]}};
+      if(remembering&&answers[key]==='retained'){
+        reading={...reading,root:'MIN:010'};
+        notes.push('This reading retains a mental representation across cognitive episodes. It does not assert recalling it now, knowing that it is true, or simply storing a file.');
+      }else if(answers[key]!=='retrieval')return null;
     }
     const bearer=args.find(a=>a.role==='bearer');
     if(bearer){
