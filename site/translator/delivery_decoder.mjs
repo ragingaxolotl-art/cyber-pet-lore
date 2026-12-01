@@ -1,4 +1,4 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=width-comparison-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
 
 // Independent bounded semantic projection; only performed MIDI and root sounds.
 export function decodeCustodyDeliveryMidi(bytes,atoms){

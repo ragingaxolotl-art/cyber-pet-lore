@@ -1,4 +1,4 @@
-import {contextsForWords,adjectiveGapAt} from './word_coverage_context.mjs?v=fear-conditions-1';
+import {contextsForWords,adjectiveMeaningAt} from './word_coverage_context.mjs?v=anger-conditions-1';
 import {isAttributiveProperty} from './nominals.mjs?v=partial-word-flow-1';
 const STOPWORDS=new Set('a an the to of in on at for from with am is are was were be being been do does did i you he she it we they this that these those my your his her its our their please now just may might maybe could can would will shall should perhaps possibly probably'.split(' '));
 const DIRECT=new Set(['atom','compound']);
@@ -216,8 +216,9 @@ function termCoverage(normalized,data,ranked,allSenses,raw=normalized){
       });
     });
     const matches=matchingSenses.map(sense=>{const ranking=rankBySense.get(sense.sense_id);return{sense_id:sense.sense_id,lemma:sense.lemma,sense_key:sense.sense_key,route:sense.route,target_id:sense.target_id,semantic_class_target_id:sense.semantic_class_target_id,definition:sense.definition,generalization:sense.generalization||null,fidelity:sense.fidelity||'indexed',plain_mapping:Boolean(sense.plain_mapping),part_of_speech:sense.part_of_speech||null,noun_label_allowed:Boolean(sense.noun_label_allowed),score:ranking?.score??0,match_type:ranking?.match_type??'word_match'}}).sort((a,b)=>{const exactA=a.lemma===word?1:0,exactB=b.lemma===word?1:0;return b.score-a.score||exactB-exactA||a.lemma.localeCompare(b.lemma)||a.sense_id.localeCompare(b.sense_id)});
-    const adjectiveGap=quoted.has(tokenIndex)?null:adjectiveGapAt(words,tokenIndex,matches);
-    if(adjectiveGap){matches.splice(matches.indexOf(adjectiveGap),1);matches.unshift(adjectiveGap);}
+    const adjectiveMeaning=quoted.has(tokenIndex)?null:adjectiveMeaningAt(words,tokenIndex,matches);
+    const adjectiveGap=adjectiveMeaning?.route==='gap'?adjectiveMeaning:null;
+    if(adjectiveMeaning){matches.splice(matches.indexOf(adjectiveMeaning),1);matches.unshift(adjectiveMeaning);}
     const authoritative=matches.some(match=>!match.plain_mapping)?matches.filter(match=>!match.plain_mapping):matches;
     const direct=authoritative.filter(match=>DIRECT.has(match.route));
     const gaps=authoritative.filter(match=>match.route==='gap');
@@ -242,6 +243,14 @@ export function analyzeEnglish(raw,data,{limit=Number.POSITIVE_INFINITY}={}){
   const allSenses=[...data.senses,...(data.game_story_senses||[]),...(data.local_senses||[]),...plainMappedSenses(data)].filter(contextsForWords(normalized,data.senses)),candidateSenses=allSenses.filter(sense=>sense.route!=='label');
   const ranked=candidateSenses.map(sense=>scoreSense(sense,normalized,inputTokens)).filter(Boolean).sort((a,b)=>Number(b.reviewed_label_match)-Number(a.reviewed_label_match)||b.score-a.score||b.specificity-a.specificity||a.sense_id.localeCompare(b.sense_id)).slice(0,limit);
   const coverage=termCoverage(normalized,data,ranked,allSenses,text);
+  // A defined adjective in this occurrence should lead its older broad gap.
+  // Keep that gap as an alternative, and retain the normal ambiguity checks.
+  if(ranked[0]?.route==='gap'){
+    const gap=ranked[0],term=coverage.find(item=>item.semantic_kind==='descriptor'&&
+      item.matches.some(match=>match.sense_id===gap.sense_id)&&DIRECT.has(item.matches[0]?.route));
+    const index=term?ranked.findIndex(candidate=>candidate.sense_id===term.matches[0].sense_id):-1;
+    if(index>0)ranked.unshift(ranked.splice(index,1)[0]);
+  }
   const unresolvedSemantic=coverage.some(item=>item.status==='unresolved_semantic');
   if(!ranked.length)return{status:'ok',input:raw,normalized_input:normalized,speech_act_proposal:intent.speechAct,explicit_runtime_state:intent.runtime,runtime_inference:intent.runtimeSource,candidates:[],candidate_count:0,term_coverage:coverage,decision:{auto_resolution_allowed:false,requires_clarification:true,reasons:[unresolvedSemantic?'unresolved_semantic_content':'phonemic_labels_only'],competing_sense_ids:[]}};
   ranked.forEach(candidate=>{candidate.required_roles=candidate.target_id?data.required_roles[candidate.target_id]||[]:[]});
