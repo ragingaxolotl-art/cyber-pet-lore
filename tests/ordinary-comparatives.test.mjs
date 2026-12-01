@@ -28,7 +28,7 @@ test('a comparative can share a whole song line with an existing state',async()=
  assert.deepEqual(decodeSupportedMeaningMidi(expandChordMidi(compactChordMidi(bytes,authority.atoms),authority.atoms),authority.atoms),meaning);
 });
 test('new structural adjective routes have concise discovery labels and bounded grammar',()=>{
- assert.equal(authority.atoms.length,324);assert.equal(authority.compounds.length,124);
+ assert.equal(authority.atoms.length,324);assert.equal(authority.compounds.length,126);
  for(const word of ['hotter','colder','heavier','lighter']){
   const sense=authority.senses.find(s=>s.lemma===word&&s.part_of_speech==='adjective');assert(sense);
   assert.equal(sense.route,'semantic_ir');assert.equal(sense.target_id,undefined);assert.notEqual(everydayMeaning(authority,sense),sense.definition);

@@ -1,16 +1,17 @@
-import {passiveClause} from './story_passives.mjs?v=explicit-agent-passives-1';
+import {FEAR_CONDITIONS,CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
+import {passiveClause} from './story_passives.mjs?v=fear-conditions-1';
 import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirements-1';
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
 import {requirementVerb,requirementMeaning} from './story_requirements.mjs?v=ordinary-requirements-1';
 import {continuingStateVerb,continuingStateMeaning} from './continuing_states.mjs?v=continuing-states-1';
-import {validStorySlots} from './story_saved_adjectives.mjs?v=ordinary-comparatives-1';
+import {validStorySlots} from './story_saved_adjectives.mjs?v=fear-conditions-1';
 import {isPassageHead} from './passage_nouns.mjs';
-import {knownValueReading} from './known_value.mjs?v=ordinary-requirements-1';
-import {faultCategoryReading} from './fault_correction.mjs?v=ordinary-comparatives-1';
+import {knownValueReading} from './known_value.mjs?v=fear-conditions-1';
+import {faultCategoryReading} from './fault_correction.mjs?v=fear-conditions-1';
 import {routeNounLabel} from './nominals.mjs?v=partial-word-flow-1';
 import {expandNegativeContractions} from './contractions.mjs';
-import {clauseSyntax, dictionaryClausePlan, dictionaryRoles} from './dictionary_clauses.mjs?v=information-storage-1';
-import {properties,feltProperties,isMaterialTarget,isPhysicalContainer,isPhysicalPlace,physicalActionLabels} from './story_qualities.mjs?v=information-storage-1';
+import {clauseSyntax, dictionaryClausePlan, dictionaryRoles} from './dictionary_clauses.mjs?v=fear-conditions-1';
+import {properties,feltProperties,isMaterialTarget,isPhysicalContainer,isPhysicalPlace,physicalActionLabels} from './story_qualities.mjs?v=fear-conditions-1';
 import {storyWords} from './story_words.mjs?v=information-storage-1';
 import {ERASURE,isStoredInformationTarget,erasurePropertyNeedsPhase} from './information_operations.mjs?v=information-storage-1';
 import {containerAction,containerPropertyNeedsPhase} from './container_actions.mjs?v=information-storage-1';
@@ -20,6 +21,8 @@ import {closingAction,isPhysicalClosure,closingPropertyNeedsPhase} from './physi
 const words = new Map(storyWords.map(word => [word.word, word]));
 const id = word => words.get(word).id;
 const shapes = [
+  ['frighten','frightens','frightened',['cause','experiencer'],CAUSED_FEAR.predicate,'frightening'],
+  ['scare','scares','scared',['cause','experiencer'],CAUSED_FEAR.predicate,'scaring'],
   ['stay','stays','stayed',['bearer'],null,'staying'],
   ['remain','remains','remained',['bearer'],'stay','remaining'],
   ['keep','keeps','kept',['cause','bearer'],null,'keeping'],
@@ -257,7 +260,7 @@ function predicate(verb, subject, object, authority, runtime, preferences,comman
   const tail = object ? folded(syntax.tail).slice(0,-' the gate'.length) : folded(syntax.tail);
   // Existing standalone feeling sentences keep their earlier composer. Reuse
   // the same bound meanings when need/requirement scope was previously missing.
-  if(syntax.being&&!object&&syntax.scopes.includes('modality_necessary')&&Object.hasOwn(feltProperties,tail))
+  if(syntax.being&&!object&&(syntax.scopes.includes('modality_necessary')||FEAR_CONDITIONS.some(f=>f.pattern===tail))&&Object.hasOwn(feltProperties,tail))
     return [{root:feltProperties[tail],word:tail,roles:['experiencer'],scopes:syntax.scopes,specific:true}];
   if(syntax.being && !object && properties.has(tail) && !Object.hasOwn(feltProperties,tail) && !['available','curious','resumed'].includes(tail))return [{root:properties.get(tail),word:tail,roles:['bearer'],scopes:syntax.scopes,specific:words.has(tail)||passageQualities.has(properties.get(tail))||tail==='stored'}];
   const readings = [];
@@ -759,6 +762,10 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
       args.push(arg);
     }
     if(args.length===2&&args[0].entity===args[1].entity && !['MIN:011','MIN:110'].includes(reading.root))return null;
+    if(reading.root===CAUSED_FEAR.predicate){
+      if(args.some(a=>a.alternatives||a.coordination))return {unsupported:true,reason:'This causal feeling needs one bound cause and one bound experiencer; an alternative participant set needs additional binding grammar.'};
+      notes.push(CAUSED_FEAR.semanticNote);
+    }
     if(c.ordinaryQuantifier&&entities.some((entity,i)=>i!==sub&&
         (entity.referenceKind==='indefinite_plural'||/^an? /.test(entity.reference||''))))return {unsupported:true,
       reason:'This quantity needs to distinguish one shared item from a separate item for each member. Per-member item bindings are not supported yet; no shared item has been silently assumed.'};

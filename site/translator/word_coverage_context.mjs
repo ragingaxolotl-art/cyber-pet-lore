@@ -1,4 +1,4 @@
-import {properties,isMaterialTarget,isPhysicalContainer,physicalActionLabels} from './story_qualities.mjs?v=information-storage-1';
+import {properties,isMaterialTarget,isPhysicalContainer,physicalActionLabels} from './story_qualities.mjs?v=fear-conditions-1';
 // Some compounds have multiword English names. Their component words alone can
 // suggest unrelated predicates (for example "used" inside "open for use").
 import {storyWords} from './story_words.mjs?v=information-storage-1';
@@ -19,6 +19,23 @@ function hasState(words,maintained){
   });
 }
 const entryCache=new WeakMap();
+// A known verb homonym does not fill a documented adjective gap. Keep the
+// decision local to this occurrence: a later occurrence may be a real verb.
+export function adjectiveGapAt(words,index,matches){
+  const gap=matches.find(m=>m.route==='gap'&&m.part_of_speech==='adjective');
+  if(!gap||matches.some(m=>['atom','compound'].includes(m.route)&&
+      (m.part_of_speech==='adjective'||m.target_id===properties.get(words[index]))))return null;
+  const determiners=new Set(['a','an','the','this','that','these','those','my','your','their']);
+  const copulas=new Set(['am','is','are','was','were','be','feel','feels','felt','seem','seems']);
+  let previous=index-1;
+  while(previous>=0&&['not','very','really','too'].includes(words[previous]))previous--;
+  const predicative=copulas.has(words[previous])&&words[index+1]!=='by';
+  const middle=words.slice(1,index),question=['am','is','are','was','were'].includes(words[0])&&words[index+1]!=='by'&&
+    (middle.length===1||middle.length===2&&determiners.has(middle[0])||middle.length===3&&determiners.has(middle[0])&&properties.has(middle[1]));
+  const attribute=determiners.has(words[index-1])&&words[index+1]&&
+    !['by','and','or','is','are','was','were','has','have','had','will','might','can','to','of','for','with','the','a','an'].includes(words[index+1]);
+  return predicative||question||attribute?gap:null;
+}
 function phraseForms(senses){
   if(entryCache.has(senses))return entryCache.get(senses);
   const byId=new Map();

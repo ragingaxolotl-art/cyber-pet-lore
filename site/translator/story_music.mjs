@@ -1,23 +1,24 @@
-import {FELT_CONDITIONS} from './felt_conditions.mjs';
-import {readFeltConditionTree} from './felt_decoder.mjs?v=ordinary-comparatives-1';
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=ordinary-comparatives-1';
+import {FELT_CONDITIONS} from './felt_conditions.mjs?v=fear-conditions-1';
+import {CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
+import {readFeltConditionTree} from './felt_decoder.mjs?v=fear-conditions-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=fear-conditions-1';
 import {deicticReference} from './references.mjs';
-import {validStorySlots,savedQualityLabel} from './story_saved_adjectives.mjs?v=ordinary-comparatives-1';
-import {notesFromMidi} from './performance_codec.mjs?v=ordinary-comparatives-1';
-import {scoreKnownValue} from './known_value.mjs?v=ordinary-requirements-1';
-import {composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=ordinary-comparatives-1';
+import {validStorySlots,savedQualityLabel} from './story_saved_adjectives.mjs?v=fear-conditions-1';
+import {notesFromMidi} from './performance_codec.mjs?v=fear-conditions-1';
+import {scoreKnownValue} from './known_value.mjs?v=fear-conditions-1';
+import {composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=fear-conditions-1';
 import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=ordinary-requirements-1';
 import {everydayMeaning} from './everyday.mjs?v=ordinary-comparatives-1';
-import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=ordinary-comparatives-1';
-import {informationMusic} from './information_music.mjs?v=ordinary-comparatives-1';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=ordinary-comparatives-1';
-import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=ordinary-comparatives-1';
+import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=fear-conditions-1';
+import {informationMusic} from './information_music.mjs?v=fear-conditions-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=fear-conditions-1';
+import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=fear-conditions-1';
 import {storyWords,storyDependencies} from './story_words.mjs?v=information-storage-1';
-import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=continuing-states-1';
+import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=fear-conditions-1';
 import {ERASURE,erasureLabel,scoreErasure,readErasure,erasurePropertyNeedsPhase} from './information_operations.mjs?v=information-storage-1';
 import {containerAction,containerPropertyNeedsPhase} from './container_actions.mjs?v=information-storage-1';
 import {contextualProperty,contextualPropertyNorm,contextualPropertyLabel} from './story_contextual_properties.mjs?v=contextual-modifiers-1';
-import {readContextualStandard} from './contextual_standard_decoder.mjs?v=ordinary-comparatives-1';
+import {readContextualStandard} from './contextual_standard_decoder.mjs?v=fear-conditions-1';
 import {closingAction,closingPropertyNeedsPhase} from './physical_closing.mjs?v=information-storage-1';
 
 const feltTargets=new Map(FELT_CONDITIONS.map(f=>[f.predicate,f]));
@@ -32,8 +33,8 @@ export async function scoreStory(plan,authority) {
   if(plan.valueKnowledge)return scoreKnownValue(plan,authority);
   if(plan.faultPlan)return {...await composeFaultCorrection(plan.faultPlan,authority),label:'Fault correction',description:describeFaultCorrection(plan.faultPlan)};
   if(plan.physicalInput){
-    const {composeNamedSentence,parseNamedSentence}=await import('./sentences.mjs?v=ordinary-comparatives-1');
-    const {decodePhysicalCarryingMidi}=await import('./carrying_decoder.mjs?v=ordinary-comparatives-1');
+    const {composeNamedSentence,parseNamedSentence}=await import('./sentences.mjs?v=fear-conditions-1');
+    const {decodePhysicalCarryingMidi}=await import('./carrying_decoder.mjs?v=fear-conditions-1');
     const parsed=parseNamedSentence(plan.physicalInput);
     if(!parsed||parsed.key!=='ongoing_physical_carrying')throw Error('This physical carrying construction needs a complete carrier and load.');
     const scored=await composeNamedSentence(plan.physicalInput,{authority});
@@ -63,6 +64,19 @@ export async function scoreStory(plan,authority) {
     // Keep the dictionary's nested binding; use the story's existing entity index.
     return events.flatMap(e=>e.kind==='deictic_reference'?wrap('role_experiencer',number(experiencer)):[e]);
   }
+  async function causedFearSound(argumentsList){
+    if(argumentsList.length!==2||argumentsList.some(a=>a.alternatives||a.coordination)||argumentsList.map(a=>a.role).join('/')!=='cause/experiencer')throw Error('Caused fear needs one cause and one experiencer.');
+    const bindings=argumentsList.map(a=>({slot_path:CAUSED_FEAR.compoundSlots[a.role],role:a.role,argument_id:'bound_'+a.role}));
+    const node={node_id:'caused_fear',kind:'lexical_occurrence',target_type:'compound',target_id:CAUSED_FEAR.predicate,runtime_state:{code:plan.runtime},compound_bindings:bindings};
+    const refs=[deicticReference('speaker','bound_cause'),deicticReference('addressee','bound_experiencer')];
+    const events=await renderLexicalOccurrences({nodes:[node,...refs],edges:[]},authority,{anchor});
+    return events.flatMap(event=>{
+      if(event.kind!=='deictic_reference')return [event];
+      const role=event.binding_role,argument=argumentsList.find(a=>a.role===role);
+      if(!argument)throw Error('Unexpected caused-fear participant.');
+      return wrap('role_'+role,number(argument.entity));
+    });
+  }
   async function propertySound(value,bearer){
     const norm=contextualPropertyNorm(value);
     if(norm)return draft('story_property',wrap('contextual_'+norm,[...wrap('role_bearer',number(bearer)),...await qualityMusic.lexical('MAT:010')]));
@@ -79,7 +93,7 @@ export async function scoreStory(plan,authority) {
   for(const e of plan.events){
     const felt=feltTargets.has(e.predicate);
     if(felt&&(e.arguments.length!==1||e.arguments[0].role!=='experiencer'||e.arguments[0].alternatives||e.condition))throw Error('A feeling needs one explicitly bound experiencer.');
-    let body=felt?await feltSound(e.predicate,e.arguments[0].entity,plan.runtime):e.predicate===ERASURE?await scoreErasure(music):await lexical(e.predicate);
+    let body=felt?await feltSound(e.predicate,e.arguments[0].entity,plan.runtime):e.predicate===CAUSED_FEAR.predicate?await causedFearSound(e.arguments):e.predicate===ERASURE?await scoreErasure(music):await lexical(e.predicate);
     if(e.condition)body.push(...await propertySound(e.condition,e.arguments.find(a=>a.role==='bearer').entity));
     for(const argument of e.arguments){
       const values=[];
@@ -128,8 +142,9 @@ export function describeStory(plan,authority){
 
 // Match the entire nested dictionary sound. The last part is the semantic
 // head and carries the occurrence ending. Qualifying roots have no ending.
-function readWord(node,reader,readFelt){
-  if(readFelt&&[13,15,16,17,19].includes(node?.sound_code))return readFelt(node);
+function readWord(node,reader,readFelt,readCausedFear){
+  if(readFelt&&[13,15,16,17,19,92].includes(node?.sound_code))return readFelt(node);
+  if(readCausedFear&&node?.sound_code===CAUSED_FEAR.code)return readCausedFear(node);
   const operation=readErasure(node,reader);if(operation)return operation;
   const fail=()=>{throw Error('Invalid story vocabulary sound.');};
   function part(n,id,head){
@@ -169,6 +184,19 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
     const target=FELT_CONDITIONS.find(f=>f.key===meaning.predicate);if(!target)invalid();
     return {id:target.predicate,state:meaning.runtime_state,experiencer:meaning.participants.experiencer};
   }
+  function readCausedFearWord(node){
+    if(node.marker!=='convention_93_open'||node.children?.length!==3)invalid();
+    const [cause,fear,head]=node.children,state=head?.runtime_state;
+    if(cause.marker!=='role_cause_open'||![0,1,2].includes(state))invalid();
+    const causeId=number(cause.children);if(!entities[causeId])invalid();
+    const feeling=readFeltConditionTree(fear,reader,participant=>{
+      if(participant.marker!=='role_experiencer_open')invalid();
+      const entity=number(participant.children);if(!entities[entity])invalid();return entity;
+    },{qualifier:true});
+    if(feeling.predicate!=='felt_fear')invalid();
+    reader.exactRoot(head,'ORI:211','middle',state);
+    return {id:CAUSED_FEAR.predicate,state,boundRoles:{cause:causeId,experiencer:feeling.participants.experiencer}};
+  }
   function readProperty(node,bearer){
     if(node?.marker!=='story_property_open'||!node.children.length)invalid();
     const content=node.children,word=content.at(-1);
@@ -182,7 +210,7 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
     }
     if(!word.local_code){
       if(content.length!==1)invalid();
-      if([13,15,16,17,19].includes(word.sound_code)){
+      if([13,15,16,17,19,92].includes(word.sound_code)){
         const quality=readFeltConditionTree(word,reader,participant=>{
           if(participant.marker!=='role_experiencer_open'||number(participant.children)!==bearer)invalid();
           return bearer;
@@ -237,7 +265,7 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
       while(list.length===1 && (list[0].marker==='story_ability_open'||scopes.has(list[0].marker?.replace(/_open$/,'')))){
         modifiers.push(list[0].marker==='story_ability_open'?'ability':list[0].marker.slice(0,-5));list=list[0].children;
       }
-      const [head,...roles]=list,word=readWord(head,reader,readFeltWord);
+      const [head,...roles]=list,word=readWord(head,reader,readFeltWord,readCausedFearWord);
       if(runtime!==null&&runtime!==word.state)invalid();runtime=word.state;
       const stateNode=needsState(word.id)?roles.shift():null;
       if(needsState(word.id)&&!stateNode)invalid();
@@ -263,6 +291,7 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
       });
       if(!storyRoles(word.id).some(signature=>signature.join('/')===args.map(a=>a.role).join('/')))invalid();
       if(word.experiencer!==undefined&&(args[0].entity!==word.experiencer||args[0].coordination))invalid();
+      if(word.boundRoles&&args.some(a=>a.coordination||a.entity!==word.boundRoles[a.role]))invalid();
       if(catalog.get(word.id)?.word==='save'&&[args[1],...args[1].alternatives||[]].some(a=>a.entity===args[0].entity))invalid();
       if(word.id===ERASURE&&[args[1],...args[1].alternatives||[]].some(a=>a.properties.some(p=>erasurePropertyNeedsPhase(p,adjectives))))invalid();
       if(catalog.get(word.id)?.word==='put' && [args[1],...args[1].alternatives||[]].some(a=>a.entity===args[0].entity||a.entity===args[2].entity))invalid();

@@ -1,5 +1,5 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=ordinary-comparatives-1';
-import {readContextualStandard} from './contextual_standard_decoder.mjs?v=ordinary-comparatives-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=fear-conditions-1';
+import {readContextualStandard} from './contextual_standard_decoder.mjs?v=fear-conditions-1';
 
 // The renderer already gives unordered groups explicit frames and separators.
 // Ordered groups use a one-beat boundary between complete clauses. Reuse those

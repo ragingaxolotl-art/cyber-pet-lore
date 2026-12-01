@@ -1,5 +1,6 @@
 // Generated reviewed surface routes; root definitions and sounds are unchanged.
-export const FELT_CONDITIONS = [
+import {FEAR_CONDITIONS} from './fear_conditions.mjs?v=fear-conditions-1';
+const EARLIER_FELT_CONDITIONS = [
   {
     "pattern": "happy",
     "predicate": "CMP:c58b38d03fab27880ac3e1f0",
@@ -75,3 +76,5 @@ export const FELT_CONDITIONS = [
     "semanticNote": "The experiencer feels sadness: an unpleasant emotional mood of sorrow or low spirits. This is a felt-state meaning, not a diagnosis, a judgment that an event is unfortunate, or every unpleasant sensation. It does not require a particular loss, crying, outward expression, permanence, incapacity, lack of care or total absence of happiness."
   }
 ];
+
+export const FELT_CONDITIONS = [...EARLIER_FELT_CONDITIONS,...FEAR_CONDITIONS];

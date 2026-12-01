@@ -5,7 +5,7 @@ const reviewed = new Set([
   'push','displace','lift','lower','fill','empty','close','shut','pull','hold',
   'release','drop','delete','copy','save','store','recall','remember',
   'repeat','notice','spot','find','check','inspect','recheck','request',
-  'open','reopen','hear','see','make'
+  'open','reopen','hear','see','make','frighten','scare'
 ]);
 const participles = {see:'seen'};
 const lower = value => String(value || '').toLowerCase();
