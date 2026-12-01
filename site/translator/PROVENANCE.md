@@ -1,6 +1,6 @@
 # DBA translator in Lore
 
-Vendored browser release from https://github.com/ragingaxolotl-art/era-zero-translator at `96e797453776f75197cdfa895779d49ec17860c0`.
+Vendored browser release from https://github.com/ragingaxolotl-art/era-zero-translator at `55fb3155c63ca0c89e371e5088c93558ba88c38c`.
 The dictionary, story composer and music decoder match the upstream release. Lore integration adds navigation and shared proposal persistence in app.js, index.html, styles.css, and lore-concepts.mjs; song_editor.mjs also preserves the selected arrangement on this device. Preserve these integration changes when updating the upstream release. No personal proposals or saves are included.
 
 November 22: preserves future/ability/negation scopes, independently decodes the approved love reading, distinguishes composed from verified score meanings, and repairs the small-screen definition flow. Canonical vocabulary and music profiles are unchanged. Broader English coverage and general recorded-audio recovery remain unfinished.
@@ -55,4 +55,6 @@ November 23 grammar-gap guidance: unavailable simple quantity, degree and contin
 
 November 30 retained-memory reading: remember distinguishes keeping a mental representation (the exact existing MIN:010 meaning) from the existing retrieval transition. Both keep explicit participants, scopes and runtime. No earlier root, compound or sound changes; one English sense is added. The wider translator remains incomplete.
 
-December 1 retained-memory evidence: the source passes 293 clean regression checks and eight release gates. Lore passes 325 tests. Each local site passes 27 viewport cases and 18 independently decoded MIDI exports; all export hashes match. Earlier 607 senses, 324 roots and 124 compounds remain intact. Publication and live verification of this memory update are pending.
+December 1 retained-memory evidence: the source passes 293 clean regression checks and eight release gates. Lore passes 325 tests. Each local site passes 27 viewport cases and 18 independently decoded MIDI exports; all export hashes match. Earlier 607 senses, 324 roots and 124 compounds remain intact. The memory update is published and verified on both public sites; all 18 local/public export hashes agree. The original 58-intention replay now verifies 29 matches, three appropriately unresolved cases and 26 unsupported meanings.
+
+December 1 required-feeling conditions: happy, sad, hungry, thirsty and tired reuse their existing bound compounds in need-to, must and have-to sentences. The existing requirement choices, scope order, participant identities and runtime endings remain intact. Ninety earlier standalone/attributed performances remain exact. No roots, compounds or musical frames are added. Local validation passes 294 source regression checks, eight release gates and 326 Lore tests. Each local site passes 30 viewport cases and 20 decoded exports with matching hashes. Publication and live verification are pending.
