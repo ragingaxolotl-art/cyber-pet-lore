@@ -1,20 +1,20 @@
-import {decodeContextualGroupMidi} from './contextual_group_decoder.mjs?v=contextual-pairs-1';
-import {decodePropertyComparisonGroupMidi} from './property_comparison_group_decoder.mjs?v=contextual-pairs-1';
+import {decodeContextualGroupMidi} from './contextual_group_decoder.mjs?v=bounded-until-1';
+import {decodePropertyComparisonGroupMidi} from './property_comparison_group_decoder.mjs?v=bounded-until-1';
 // Shared strict semantic inverses; no expected sentence or predicate hint.
-import {decodeCareMidi} from './care_decoder.mjs?v=contextual-pairs-1';
-import {decodeLoveMidi} from './love_decoder.mjs?v=contextual-pairs-1';
-import {decodeSwimmingMidi} from './swimming_decoder.mjs?v=contextual-pairs-1';
-import {decodePhysicalEntryMidi} from './physical_entry_decoder.mjs?v=contextual-pairs-1';
-import {decodeRunningMidi} from './running_decoder.mjs?v=contextual-pairs-1';
-import {decodeSpatialRelationMidi} from './spatial_relation_decoder.mjs?v=contextual-pairs-1';
-import {decodePhysicalCustodyMidi,decodeCustodyAcquisitionMidi,decodeCustodyTransferMidi} from './custody_decoder.mjs?v=contextual-pairs-1';
-import {decodeCustodyDeliveryMidi} from './delivery_decoder.mjs?v=contextual-pairs-1';
-import {decodeNamedProcessMidi} from './named_process_decoder.mjs?v=contextual-pairs-1';
-import {decodePhysicalCarryingMidi,decodeDestinationCarryingMidi} from './carrying_decoder.mjs?v=contextual-pairs-1';
-import {decodeFeltConditionMidi} from './felt_decoder.mjs?v=contextual-pairs-1';
-import {decodeContextualStandardMidi} from './contextual_standard_decoder.mjs?v=contextual-pairs-1';
-import {decodeMaterialMeasurementMidi} from './material_measurement_decoder.mjs?v=contextual-pairs-1';
-import {decodePropertyComparisonMidi} from './property_comparison_decoder.mjs?v=contextual-pairs-1';
+import {decodeCareMidi} from './care_decoder.mjs?v=bounded-until-1';
+import {decodeLoveMidi} from './love_decoder.mjs?v=bounded-until-1';
+import {decodeSwimmingMidi} from './swimming_decoder.mjs?v=bounded-until-1';
+import {decodePhysicalEntryMidi} from './physical_entry_decoder.mjs?v=bounded-until-1';
+import {decodeRunningMidi} from './running_decoder.mjs?v=bounded-until-1';
+import {decodeSpatialRelationMidi} from './spatial_relation_decoder.mjs?v=bounded-until-1';
+import {decodePhysicalCustodyMidi,decodeCustodyAcquisitionMidi,decodeCustodyTransferMidi} from './custody_decoder.mjs?v=bounded-until-1';
+import {decodeCustodyDeliveryMidi} from './delivery_decoder.mjs?v=bounded-until-1';
+import {decodeNamedProcessMidi} from './named_process_decoder.mjs?v=bounded-until-1';
+import {decodePhysicalCarryingMidi,decodeDestinationCarryingMidi} from './carrying_decoder.mjs?v=bounded-until-1';
+import {decodeFeltConditionMidi} from './felt_decoder.mjs?v=bounded-until-1';
+import {decodeContextualStandardMidi} from './contextual_standard_decoder.mjs?v=bounded-until-1';
+import {decodeMaterialMeasurementMidi} from './material_measurement_decoder.mjs?v=bounded-until-1';
+import {decodePropertyComparisonMidi} from './property_comparison_decoder.mjs?v=bounded-until-1';
 const DECODERS=[decodePropertyComparisonGroupMidi,decodeContextualGroupMidi,decodeNamedProcessMidi,decodePhysicalCarryingMidi,decodeCareMidi,decodeLoveMidi,decodeSwimmingMidi,decodePhysicalEntryMidi,decodeRunningMidi,decodeSpatialRelationMidi,decodePhysicalCustodyMidi,decodeCustodyAcquisitionMidi,decodeCustodyTransferMidi,decodeCustodyDeliveryMidi,decodeDestinationCarryingMidi,decodeFeltConditionMidi,decodeContextualStandardMidi,decodeMaterialMeasurementMidi,decodePropertyComparisonMidi];
 export function decodeSupportedMeaningMidi(bytes,atoms){
  const accepted=[];
@@ -26,26 +26,26 @@ export function decodeSupportedMeaningMidi(bytes,atoms){
 // Draft meanings remain explicitly gated and never silently become canonical.
 export async function decodeSupportedMeaningWithDrafts(bytes,atoms,records,{allowDraft=false,allowConjunction=true,adjectives}={}){
  if(!allowDraft)return decodeSupportedMeaningMidi(bytes,atoms);
- const {decodeFoundationSentenceMidi}=await import('./foundation_semantic_decoder.mjs?v=contextual-pairs-1');
- const {decodeUnderstandingMidi}=await import('./understanding_music.mjs?v=contextual-pairs-1');
- const {decodeUnderstandingAcquisitionMidi}=await import('./understanding_acquisition_music.mjs?v=contextual-pairs-1');
- const {decodeDesiredDrinkingMidi}=await import('./desired_drinking_music.mjs?v=contextual-pairs-1');
- const {decodeDesiredAvailabilityMidi}=await import('./desired_availability_music.mjs?v=contextual-pairs-1');
- const {decodeDesiredOwnershipMidi}=await import('./desired_ownership_music.mjs?v=contextual-pairs-1');
- const {decodeCustodyOpportunityMidi}=await import('./custody_opportunity_music.mjs?v=contextual-pairs-1');
- const {decodeOwnershipMidi}=await import('./ownership_music.mjs?v=contextual-pairs-1');
- const {decodeDrinkingMidi}=await import('./drinking_music.mjs?v=contextual-pairs-1');
- const {decodePainPreferenceMidi}=await import('./pain_preference_music.mjs?v=contextual-pairs-1');
- const {decodePainComparisonMidi}=await import('./pain_comparison_music.mjs?v=contextual-pairs-1');
- const {decodePainStimulusMidi}=await import('./pain_stimulus_music.mjs?v=contextual-pairs-1');
- const {decodePainMidi}=await import('./pain_music.mjs?v=contextual-pairs-1');
- const {decodeCuriosityMidi}=await import('./curiosity_music.mjs?v=contextual-pairs-1');
- const {decodeRouteLearningMidi}=await import('./route_learning_music.mjs?v=contextual-pairs-1');
- const {decodeDictionaryClauseMidi}=await import('./dictionary_clause_music.mjs?v=contextual-pairs-1');
- const {decodeFaultCorrectionMidi}=await import('./fault_correction.mjs?v=contextual-pairs-1');
- const {decodeInformationPassageMidi}=await import('./information_passage.mjs?v=contextual-pairs-1');
- const {decodeKnownValueMidi}=await import('./known_value.mjs?v=contextual-pairs-1');
- const {decodeStoryMidi}=await import('./story_music.mjs?v=contextual-pairs-1');
+ const {decodeFoundationSentenceMidi}=await import('./foundation_semantic_decoder.mjs?v=bounded-until-1');
+ const {decodeUnderstandingMidi}=await import('./understanding_music.mjs?v=bounded-until-1');
+ const {decodeUnderstandingAcquisitionMidi}=await import('./understanding_acquisition_music.mjs?v=bounded-until-1');
+ const {decodeDesiredDrinkingMidi}=await import('./desired_drinking_music.mjs?v=bounded-until-1');
+ const {decodeDesiredAvailabilityMidi}=await import('./desired_availability_music.mjs?v=bounded-until-1');
+ const {decodeDesiredOwnershipMidi}=await import('./desired_ownership_music.mjs?v=bounded-until-1');
+ const {decodeCustodyOpportunityMidi}=await import('./custody_opportunity_music.mjs?v=bounded-until-1');
+ const {decodeOwnershipMidi}=await import('./ownership_music.mjs?v=bounded-until-1');
+ const {decodeDrinkingMidi}=await import('./drinking_music.mjs?v=bounded-until-1');
+ const {decodePainPreferenceMidi}=await import('./pain_preference_music.mjs?v=bounded-until-1');
+ const {decodePainComparisonMidi}=await import('./pain_comparison_music.mjs?v=bounded-until-1');
+ const {decodePainStimulusMidi}=await import('./pain_stimulus_music.mjs?v=bounded-until-1');
+ const {decodePainMidi}=await import('./pain_music.mjs?v=bounded-until-1');
+ const {decodeCuriosityMidi}=await import('./curiosity_music.mjs?v=bounded-until-1');
+ const {decodeRouteLearningMidi}=await import('./route_learning_music.mjs?v=bounded-until-1');
+ const {decodeDictionaryClauseMidi}=await import('./dictionary_clause_music.mjs?v=bounded-until-1');
+ const {decodeFaultCorrectionMidi}=await import('./fault_correction.mjs?v=bounded-until-1');
+ const {decodeInformationPassageMidi}=await import('./information_passage.mjs?v=bounded-until-1');
+ const {decodeKnownValueMidi}=await import('./known_value.mjs?v=bounded-until-1');
+ const {decodeStoryMidi}=await import('./story_music.mjs?v=bounded-until-1');
  const accepted=[];
  try{accepted.push(decodeKnownValueMidi(bytes,atoms));}catch{}
  try{accepted.push(decodeStoryMidi(bytes,atoms,adjectives));}catch{}
@@ -68,7 +68,7 @@ export async function decodeSupportedMeaningWithDrafts(bytes,atoms,records,{allo
  try{accepted.push(decodePainStimulusMidi(bytes,atoms,{allowDraft:true}));}catch{}
  try{accepted.push(decodePainMidi(bytes,atoms,{allowDraft:true}));}catch{}
  try{accepted.push(await decodeCuriosityMidi(bytes,atoms,records,{allowDraft:true}));}catch{}
- if(allowConjunction){const {decodeCognitiveConjunctionMidi}=await import('./cognitive_conjunction_music.mjs?v=contextual-pairs-1');try{accepted.push(await decodeCognitiveConjunctionMidi(bytes,atoms,records,{allowDraft:true}));}catch{}}
+ if(allowConjunction){const {decodeCognitiveConjunctionMidi}=await import('./cognitive_conjunction_music.mjs?v=bounded-until-1');try{accepted.push(await decodeCognitiveConjunctionMidi(bytes,atoms,records,{allowDraft:true}));}catch{}}
  if(accepted.length!==1)throw new Error('No unique supported canonical or draft semantic interpretation.');
  return accepted[0];
 }

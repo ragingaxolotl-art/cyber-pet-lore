@@ -1,8 +1,8 @@
-import {validateKnowledgeAcquisition} from './knowledge_acquisition.mjs?v=contextual-pairs-1';
-import {canonicalDigest,midiFromScheduledEvents} from './engine.mjs?v=contextual-pairs-1';
+import {validateKnowledgeAcquisition} from './knowledge_acquisition.mjs?v=bounded-until-1';
+import {canonicalDigest,midiFromScheduledEvents} from './engine.mjs?v=bounded-until-1';
 import {acquisitionScopeMarker} from './acquisition_scopes.mjs';
 import {scheduledLexicalEvents,grammarMarker} from './scheduler.mjs?v=width-comparison-1';
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=contextual-pairs-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=bounded-until-1';
 import {acquisitionMusicEvent} from './acquisition_music_frames.mjs';
 export async function knowledgeAcquisitionEvents(input,formal,authority,{allowDraft=false}={}){
  formal=structuredClone(formal);const document=await validateKnowledgeAcquisition(input,{allowDraft});

@@ -15,7 +15,9 @@ const a=JSON.parse(fs.readFileSync(new URL('../site/translator/data/index.json',
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const legacy=JSON.parse(fs.readFileSync(new URL('./contextual_pair_legacy_2026_12_01.json',import.meta.url)));
 assert.equal(legacy.cases.length,75);
-assert.deepEqual(informationPassageFrames().filter(f=>!f.marker.startsWith('story_contextual_pair_')),legacy.frames);
+const pinnedMarkers=new Set(legacy.frames.map(f=>f.marker));
+assert.deepEqual(informationPassageFrames().filter(f=>pinnedMarkers.has(f.marker)),legacy.frames);
+assert.deepEqual(informationPassageFrames().filter(f=>f.marker.startsWith('story_contextual_pair_')),['open','close'].map((side,i)=>({marker:'story_contextual_pair_'+side,path:[0,i?23:-23,31,i?23:-23,0]})));
 for(const row of legacy.cases){
   const {midi}=await scoreStory(storyReading(row.text,a,{answers:row.answers}),a);
   assert.equal(hash(midi),row.melody_sha256,row.text);

@@ -1,7 +1,7 @@
-import {canonicalDigest,sha256} from './engine.mjs?v=contextual-pairs-1';
-import {validateKnowledgeAcquisition} from './knowledge_acquisition.mjs?v=contextual-pairs-1';
-import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=contextual-pairs-1';
-import {midiFromKnowledgeAcquisition} from './knowledge_acquisition_music.mjs?v=contextual-pairs-1';
+import {canonicalDigest,sha256} from './engine.mjs?v=bounded-until-1';
+import {validateKnowledgeAcquisition} from './knowledge_acquisition.mjs?v=bounded-until-1';
+import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=bounded-until-1';
+import {midiFromKnowledgeAcquisition} from './knowledge_acquisition_music.mjs?v=bounded-until-1';
 // Regenerate the result performance from meaning and shared authority. Bundles
 // never accept a caller-supplied event list as the authoritative performance.
 export async function renderAcquisitionResult(document,authority,{allowDraft=false}={}){
