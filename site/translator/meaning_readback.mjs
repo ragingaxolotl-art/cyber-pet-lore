@@ -25,6 +25,11 @@ export function describeClaim(label,scopes,act='assertion',quantifier=null,negat
   if(quantifier==='none')yes='there are no members for whom '+yes;
   if(quantifier==='all')yes=(negatedQuantifier?'it is not true for every member that ':'for every member, ')+yes;
   if(quantifier==='few')yes='for a small, unspecified number of members, '+yes;
+  if(quantifier&&typeof quantifier==='object'){
+    const mode={exact:'exactly',at_least:'at least',at_most:'at most'}[quantifier.kind];
+    if(!mode||typeof quantifier.value!=='string'||!/^(?:0|[1-9][0-9]*)$/.test(quantifier.value))throw Error('Invalid count in reading.');
+    yes=(negatedQuantifier?'it is not the case that ':'')+'for '+mode+' '+quantifier.value+(quantifier.value==='1'?' member, ':' members, ')+yes;
+  }
   if(act==='question')return 'The speaker asks whether '+yes+'.';
   if(act==='command')return 'The listener is asked to bring this about — '+yes+'.';
   return yes[0].toUpperCase()+yes.slice(1)+'.';

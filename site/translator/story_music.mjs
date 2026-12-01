@@ -1,20 +1,22 @@
 import {FELT_CONDITIONS} from './felt_conditions.mjs?v=fear-conditions-1';
+import {validStoryCardinality} from './story_cardinality.mjs?v=counted-stories-1';
+import {quantifiedMusicEvent} from './quantified_music.mjs';
 import {CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
 import {readFeltConditionTree} from './felt_decoder.mjs?v=fear-conditions-1';
 import {renderLexicalOccurrences} from './bound_compounds.mjs?v=fear-conditions-1';
 import {deicticReference} from './references.mjs';
 import {validStorySlots,savedQualityLabel} from './story_saved_adjectives.mjs?v=fear-conditions-1';
 import {notesFromMidi} from './performance_codec.mjs?v=fear-conditions-1';
-import {scoreKnownValue} from './known_value.mjs?v=fear-conditions-1';
+import {scoreKnownValue} from './known_value.mjs?v=counted-stories-1';
 import {composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=fear-conditions-1';
-import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=ordinary-requirements-1';
+import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
 import {everydayMeaning} from './everyday.mjs?v=ordinary-comparatives-1';
 import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=fear-conditions-1';
 import {informationMusic} from './information_music.mjs?v=fear-conditions-1';
 import {strictSemanticReader} from './strict_semantic_reader.mjs?v=fear-conditions-1';
 import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=fear-conditions-1';
 import {storyWords,storyDependencies} from './story_words.mjs?v=information-storage-1';
-import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=reduced-temporal-1';
+import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=counted-stories-1';
 import {ERASURE,erasureLabel,scoreErasure,readErasure,erasurePropertyNeedsPhase} from './information_operations.mjs?v=information-storage-1';
 import {containerAction,containerPropertyNeedsPhase} from './container_actions.mjs?v=information-storage-1';
 import {contextualProperty,contextualPropertyNorm,contextualPropertyLabel} from './story_contextual_properties.mjs?v=contextual-modifiers-1';
@@ -46,6 +48,7 @@ export async function scoreStory(plan,authority) {
   const {anchor,wrap,marker,lexical}=music;
   const draft=(name,events)=>wrap(name,events,true);
   const number=n=>[...String(n)].map(d=>marker('digit_'+d));
+  const countWrap=(name,events)=>[quantifiedMusicEvent(name+'_open',anchor),...events,quantifiedMusicEvent(name+'_close',anchor)];
   const notes=[],entities=[];
   for(const e of plan.entities){
     const ref=e.domain?{identity:{kind:'domain',domain:e.domain},notes:draft('story_'+e.domain+'_set',[])}:
@@ -92,6 +95,11 @@ export async function scoreStory(plan,authority) {
   }
   for(const e of plan.events){
     const felt=feltTargets.has(e.predicate);
+    const counted=e.quantifier&&typeof e.quantifier==='object';
+    if(counted&&(!validStoryCardinality(e.quantifier)||plan.act!=='assertion'||plan.events.length!==1||plan.entities.length!==1||plan.relations.length||
+      e.arguments.length!==1||e.arguments[0].entity!==0||e.arguments[0].properties.length||e.arguments[0].alternatives||e.arguments[0].coordination||
+      plan.entities[0].referenceKind!=='nominal_class'||!plan.entities[0].plural||e.condition||felt||
+      !storyRoles(e.predicate).some(signature=>signature.length===1&&signature[0]===e.arguments[0].role)))throw Error('Invalid counted unary story binding.');
     if(felt&&(e.arguments.length!==1||e.arguments[0].role!=='experiencer'||e.arguments[0].alternatives||e.condition))throw Error('A feeling needs one explicitly bound experiencer.');
     let body=felt?await feltSound(e.predicate,e.arguments[0].entity,plan.runtime):e.predicate===CAUSED_FEAR.predicate?await causedFearSound(e.arguments):e.predicate===ERASURE?await scoreErasure(music):await lexical(e.predicate);
     if(e.condition)body.push(...await propertySound(e.condition,e.arguments.find(a=>a.role==='bearer').entity));
@@ -99,14 +107,16 @@ export async function scoreStory(plan,authority) {
       const values=[];
       for(const option of [argument,...argument.alternatives||[]]){
         if(values.length)values.push(marker('coord_member'));
-        values.push(...number(option.entity));
+        values.push(...(counted?[quantifiedMusicEvent('counted_reference_0',anchor)]:number(option.entity)));
         for(const p of option.properties)values.push(...await propertySound(p,option.entity));
       }
       const bodyNotes=argument.coordination==='any_of'?wrap('coord_any_of',values):values;
       body.push(...wrap('role_'+argument.role,bodyNotes));
     }
     for(const scope of [...e.scopes].reverse())body=scope==='ability'?draft('story_ability',body):wrap(scope,body);
-    if(e.quantifier)body=e.quantifier==='few'?draft('story_few',body):wrap('quantifier_'+e.quantifier,body);
+    if(counted)body=countWrap('counted_'+e.quantifier.kind,[...number(e.quantifier.value),
+      ...countWrap('counted_restriction',number(e.arguments[0].entity)),...countWrap('counted_predicate',body)]);
+    else if(e.quantifier)body=e.quantifier==='few'?draft('story_few',body):wrap('quantifier_'+e.quantifier,body);
     if(e.negated_quantifier)body=wrap('negation',body);
     notes.push(...draft('story_event',body));
   }
@@ -164,7 +174,7 @@ function readWord(node,reader,readFelt,readCausedFear){
 }
 export function decodeStoryMidi(bytes,atoms,adjectives) {
   const invalid=()=>{throw Error('Invalid story reading.');};
-  const reader=strictSemanticReader(bytes,atoms,'Invalid story reading.',{allowDraftInformationPassage:true});
+  const reader=strictSemanticReader(bytes,atoms,'Invalid story reading.',{allowDraftInformationPassage:true,allowDraftQuantified:true});
   const tree=reader.readTree();
   if(tree.length!==1||tree[0].marker!=='story_open')invalid();
   const act=reader.observed.speech_act;
@@ -253,14 +263,24 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
       const identity=domain?{kind:'domain',domain:domain[1]}:readRoleReference(content,'content',reader);
       entities.push({identity,plural,owner});
     }else if(node.marker==='story_event_open' && entities.length && !relations.length && events.length<16){
-      let quantifier=null,negated_quantifier=false;
-      if(list.length===1 && list[0].marker==='negation_open' && list[0].children[0]?.marker==='quantifier_all_open'){
+      let quantifier=null,negated_quantifier=false,countedEntity=null;
+      if(list.length===1 && list[0].marker==='negation_open' &&
+        (list[0].children[0]?.marker==='quantifier_all_open'||/^counted_(?:exact|at_least|at_most)_open$/.test(list[0].children[0]?.marker))){
         negated_quantifier=true;list=list[0].children;
       }
-      if(list.length===1 && /^quantifier_(all|none)_open$/.test(list[0].marker)){
+      if(list.length===1&&/^counted_(?:exact|at_least|at_most)_open$/.test(list[0].marker)){
+        const binder=list[0],children=[...binder.children],digits=[];
+        while(/^digit_[0-9]$/.test(children[0]?.marker||''))digits.push(children.shift().marker.at(-1));
+        quantifier={kind:binder.marker.slice(8,-5),value:digits.join('')};
+        if(!validStoryCardinality(quantifier)||children.length!==2||children[0].marker!=='counted_restriction_open'||children[1].marker!=='counted_predicate_open')invalid();
+        countedEntity=number(children[0].children);
+        if(act!=='assertion'||entities.length!==1||countedEntity!==0||!entities[0].plural||entities[0].identity.reference_mode!=='nominal_class'||events.length)invalid();
+        list=children[1].children;
+      }
+      if(countedEntity===null && list.length===1 && /^quantifier_(all|none)_open$/.test(list[0].marker)){
         quantifier=list[0].marker.split('_')[1];list=list[0].children;
       }
-      if(list.length===1&&list[0].marker==='story_few_open'){quantifier='few';list=list[0].children;}
+      if(countedEntity===null&&list.length===1&&list[0].marker==='story_few_open'){quantifier='few';list=list[0].children;}
       const modifiers=[];
       while(list.length===1 && (list[0].marker==='story_ability_open'||scopes.has(list[0].marker?.replace(/_open$/,'')))){
         modifiers.push(list[0].marker==='story_ability_open'?'ability':list[0].marker.slice(0,-5));list=list[0].children;
@@ -272,6 +292,10 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
       const args=roles.map(n=>{
         const role=/^role_(.+)_open$/.exec(n.marker)?.[1];if(!role)invalid();
         const member=children=>{
+          if(countedEntity!==null){
+            if(children.length!==1||children[0].marker!=='counted_reference_0')invalid();
+            return {entity:countedEntity,properties:[]};
+          }
           const propertyStart=children.findIndex(c=>c.marker==='story_property_open');
           const digits=propertyStart<0?children:children.slice(0,propertyStart);
           const entity=number(digits);if(!entities[entity])invalid();
@@ -290,6 +314,7 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
         return {role,...member(n.children)};
       });
       if(!storyRoles(word.id).some(signature=>signature.join('/')===args.map(a=>a.role).join('/')))invalid();
+      if(countedEntity!==null&&(args.length!==1||args[0].entity!==countedEntity||args[0].coordination||stateNode||word.experiencer!==undefined||word.boundRoles))invalid();
       if(word.experiencer!==undefined&&(args[0].entity!==word.experiencer||args[0].coordination))invalid();
       if(word.boundRoles&&args.some(a=>a.coordination||a.entity!==word.boundRoles[a.role]))invalid();
       if(catalog.get(word.id)?.word==='save'&&[args[1],...args[1].alternatives||[]].some(a=>a.entity===args[0].entity))invalid();
@@ -314,6 +339,7 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
     }else invalid();
   }
   const referenced=new Set();
+  if(events.some(e=>typeof e.quantifier==='object'&&e.quantifier!==null)&&(events.length!==1||relations.length))invalid();
   for(const e of entities)if(e.owner!==null)referenced.add(e.owner);
   for(const event of events){
     for(const entity of event.condition?.bindings||[])referenced.add(entity);
