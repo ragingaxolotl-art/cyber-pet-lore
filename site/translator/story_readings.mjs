@@ -1,4 +1,5 @@
 import {FEAR_CONDITIONS,CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
+import {reducedTemporalClause,reducedTemporalMeaning} from './reduced_temporal.mjs?v=reduced-temporal-1';
 import {passiveClause} from './story_passives.mjs?v=fear-conditions-1';
 import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirements-1';
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
@@ -296,7 +297,7 @@ function predicate(verb, subject, object, authority, runtime, preferences,comman
     sense:r.sense, specific:false}));
 }
 
-function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false,continuingStates=false) {
+function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false,continuingStates=false,reducedTemporals=false) {
   const qualityAt=(tokens,offset)=>propertyAt(tokens,offset,adjectives);
   const parseNoun=(tokens,offset,options)=>nounPhrase(tokens,offset,options,qualityAt);
   const parseObject=tokens=>splitObject(tokens,parseNoun);
@@ -344,7 +345,14 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       if(count){
         q=folded(count[1])==='none'?'none':'all';outsideNegation=folded(count[1])==='not all';piece=count[2];special=true;
       }
-      const tokens=tokensOf(piece);
+      let tokens=tokensOf(piece);
+      const reduced=reducedTemporals?reducedTemporalClause(tokens,link,clauses.at(-1),shapes,act):null;
+      if(reduced){
+        if(preferences.some(p=>p.forms?.some(form=>reduced.forms.includes(folded(form)))&&
+            !reduced.matches.some(row=>predicateId(row[0],row[4])===(p.root||p.target))))return {unsupported:true,
+          reason:'This shortened clause uses a personally selected verb meaning. Keep that meaning and name its participant explicitly; this shared-participant construction is not supported for it yet.'};
+        tokens=reduced.tokens;
+      }
       const quantified=quantifierWords?ordinaryQuantifiedSubject(tokens,parseNoun):null;
       if(quantified?.unsupported)return quantified;
       if(quantified&&(parts.length!==1||sentences.length!==1))return {unsupported:true,
@@ -353,6 +361,7 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       let subject=counted?.subject||parseNoun(tokens,0,{guessName:true}),consumed=subject?.length??0,inherited=false;
       if(counted){q=counted.q;special=true;}
       if(quantified)outsideNegation=quantified.outsideNegation;
+      if(reduced){subject=reduced.subject;consumed=0;inherited=true;special=true;}
       if(time&&q)return {unsupported:true,
         reason:'Time combined with this quantity needs an explicit scope. This construction is not supported yet; its quantity and time have not been discarded.'};
       const shared=link==='and'&&subject?.guessedName?parseObject(tokens):null;
@@ -375,6 +384,7 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       let tail=tokens.slice(consumed),when=time?.scope||null,again=false,recipient=null;
       if(folded(tail.at(-1)||'')==='now'){when='time_at_speech';tail=tail.slice(0,-1);}
       if(folded(tail.at(-1)||'')==='again'){again=true;tail=tail.slice(0,-1);}
+      if(reduced&&(when||again))return null;
       const ditransitive=tail.findIndex(t=>['make','makes','made'].includes(folded(t)));
       if(ditransitive>=0){
         const indirect=parseNoun(tail,ditransitive+1),result=indirect&&parseNoun(tail,ditransitive+1+indirect.length,{barePlural:true});
@@ -394,6 +404,8 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       }
       if(!verb)return null;
       let readings=predicate(verb,passive?object:subject,passive?subject:object,authority,runtime,preferences,act==='command',requirementWords,continuingStates);
+      if(reduced)readings=readings.map(r=>r.tenseChoice?{...r,tenseChoice:false,scopes:[...r.scopes,'time_before_speech']}:r)
+        .filter(r=>r.scopes.length===1&&r.scopes[0]==='time_before_speech');
       if(readings.some(r=>r.requirement)&&parts.length!==1)return {unsupported:true,
         reason:'This requirement needs an explicit scope over the linked clauses. That construction is not supported yet; the relationship has not been moved outside the requirement.'};
       if(passive)readings=readings.map(reading=>({...reading,roles:[...reading.roles].reverse()}));
@@ -415,7 +427,7 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       }
       special ||= !!time || !!link || readings.some(r=>r.specific||r.requirement) || !!subject.owner || !!object?.owner || !!subject.qualities?.length || !!object?.qualities?.length ||
         pronouns.has(subject.pronoun)||pronouns.has(object?.pronoun);
-      clauses.push({subject,object,alternatives,recipient,destination:placement?.destination,inherited,readings,q,outsideNegation,condition:state?.condition,...(passive?{passive:true}:{}),...(time?{time}:{}),...(quantified?{ordinaryQuantifier:true}:{})});
+      clauses.push({subject,object,alternatives,recipient,destination:placement?.destination,inherited,readings,q,outsideNegation,condition:state?.condition,...(passive?{passive:true}:{}),...(time?{time}:{}),...(quantified?{ordinaryQuantifier:true}:{}),...(reduced?{reducedTemporal:{link:reduced.link,wording:reduced.wording}}:{})});
     }
   }
   return special ? {runtime,act,clauses,relations} : null;
@@ -430,7 +442,8 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
   // saved the file yesterday” also retain priority over the new quantifiers.
   const grammar=prepare(input,authority,preferences,adjectives)||prepare(input,authority,preferences,adjectives,true)||
     prepare(input,authority,preferences,adjectives,true,true)||prepare(input,authority,preferences,adjectives,true,true,true)||
-    prepare(input,authority,preferences,adjectives,true,true,true,true);
+    prepare(input,authority,preferences,adjectives,true,true,true,true)||
+    prepare(input,authority,preferences,adjectives,true,true,true,true,true);
   if(!grammar)return null;
   if(grammar.unsupported)return grammar;
   const entities=[],events=[],notes=[],described=[];
@@ -607,6 +620,9 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
     const continuation=continuingStateMeaning(reading,index,answers['continuation'+index]);
     if(continuation)return continuation;
     if(reading.continuingState)notes.push('“Still” means the same state holds throughout the relevant interval; its start and any outside intervention are left open.');
+    const reduced=reducedTemporalMeaning(c,index,answers['temporalClause'+index]);
+    if(reduced)return reduced;
+    if(c.reducedTemporal)notes.push('The shortened before/after clause describes a second past action by the same participant; both actions remain within the message’s runtime state.');
     const required=requirementMeaning(reading,index,answers['requirement'+index]);
     if(required.question||required.unsupported)return required;
     const timed=timeScopeChoice(c.time,required.scopes,index,answers['timeScope'+index]);
