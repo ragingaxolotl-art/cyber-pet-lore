@@ -1,27 +1,28 @@
 import {FELT_CONDITIONS} from './felt_conditions.mjs?v=anger-conditions-1';
 import {validStoryCardinality} from './story_cardinality.mjs?v=counted-stories-1';
 import {validContextualPairBinding} from './story_contextual_pairs.mjs?v=contextual-pairs-1';
+import {validBoundedUntil} from './story_until.mjs?v=bounded-until-1';
 import {quantifiedMusicEvent} from './quantified_music.mjs';
 import {causedFeelingById,causedFeelingByCode} from './caused_felt_conditions.mjs?v=anger-conditions-1';
-import {readFeltConditionTree,isFeltConditionSound} from './felt_decoder.mjs?v=contextual-pairs-1';
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=contextual-pairs-1';
+import {readFeltConditionTree,isFeltConditionSound} from './felt_decoder.mjs?v=bounded-until-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=bounded-until-1';
 import {deicticReference} from './references.mjs';
-import {validStorySlots,savedQualityLabel} from './story_saved_adjectives.mjs?v=contextual-pairs-1';
-import {notesFromMidi} from './performance_codec.mjs?v=contextual-pairs-1';
-import {scoreKnownValue} from './known_value.mjs?v=contextual-pairs-1';
-import {composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=contextual-pairs-1';
+import {validStorySlots,savedQualityLabel} from './story_saved_adjectives.mjs?v=bounded-until-1';
+import {notesFromMidi} from './performance_codec.mjs?v=bounded-until-1';
+import {scoreKnownValue} from './known_value.mjs?v=bounded-until-1';
+import {composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=bounded-until-1';
 import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
 import {everydayMeaning} from './everyday.mjs?v=width-comparison-1';
-import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=contextual-pairs-1';
-import {informationMusic} from './information_music.mjs?v=contextual-pairs-1';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
-import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=contextual-pairs-1';
+import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=bounded-until-1';
+import {informationMusic} from './information_music.mjs?v=bounded-until-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=bounded-until-1';
+import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=bounded-until-1';
 import {storyWords,storyDependencies} from './story_words.mjs?v=information-storage-1';
-import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=contextual-pairs-1';
+import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=bounded-until-1';
 import {ERASURE,erasureLabel,scoreErasure,readErasure,erasurePropertyNeedsPhase} from './information_operations.mjs?v=information-storage-1';
 import {containerAction,containerPropertyNeedsPhase} from './container_actions.mjs?v=information-storage-1';
 import {contextualProperty,contextualPropertyNorm,contextualPropertyLabel} from './story_contextual_properties.mjs?v=contextual-modifiers-1';
-import {readContextualStandard} from './contextual_standard_decoder.mjs?v=contextual-pairs-1';
+import {readContextualStandard} from './contextual_standard_decoder.mjs?v=bounded-until-1';
 import {closingAction,closingPropertyNeedsPhase} from './physical_closing.mjs?v=information-storage-1';
 
 const feltTargets=new Map(FELT_CONDITIONS.map(f=>[f.predicate,f]));
@@ -36,8 +37,8 @@ export async function scoreStory(plan,authority) {
   if(plan.valueKnowledge)return scoreKnownValue(plan,authority);
   if(plan.faultPlan)return {...await composeFaultCorrection(plan.faultPlan,authority),label:'Fault correction',description:describeFaultCorrection(plan.faultPlan)};
   if(plan.physicalInput){
-    const {composeNamedSentence,parseNamedSentence}=await import('./sentences.mjs?v=contextual-pairs-1');
-    const {decodePhysicalCarryingMidi}=await import('./carrying_decoder.mjs?v=contextual-pairs-1');
+    const {composeNamedSentence,parseNamedSentence}=await import('./sentences.mjs?v=bounded-until-1');
+    const {decodePhysicalCarryingMidi}=await import('./carrying_decoder.mjs?v=bounded-until-1');
     const parsed=parseNamedSentence(plan.physicalInput);
     if(!parsed||parsed.key!=='ongoing_physical_carrying')throw Error('This physical carrying construction needs a complete carrier and load.');
     const scored=await composeNamedSentence(plan.physicalInput,{authority});
@@ -51,6 +52,8 @@ export async function scoreStory(plan,authority) {
   const number=n=>[...String(n)].map(d=>marker('digit_'+d));
   const countWrap=(name,events)=>[quantifiedMusicEvent(name+'_open',anchor),...events,quantifiedMusicEvent(name+'_close',anchor)];
   const notes=[],entities=[];
+  if(plan.relations.some(r=>r.kind==='until')&&(!validBoundedUntil(plan)||
+    plan.events.some(e=>!storyRoles(e.predicate).some(signature=>signature.join('/')===e.arguments.map(a=>a.role).join('/')))))throw Error('Invalid bounded-until story relation.');
   if(plan.entities.some(e=>Object.hasOwn(e,'contextualPair'))){
     const e=plan.entities[0];
     if(e.contextualPair!==true||e.domain||!validContextualPairBinding({events:plan.events,relations:plan.relations,act:plan.act,
@@ -130,9 +133,10 @@ export async function scoreStory(plan,authority) {
     notes.push(...draft('story_event',body));
   }
   for(const relation of plan.relations){
+    if(!['condition','before','and','until'].includes(relation.kind))throw Error('Unsupported story relation.');
     const members=[...number(relation.events[0]),marker(relation.kind==='condition'?'conditional_then':'coord_member'),...number(relation.events[1])];
     if(relation.kind==='condition')notes.push(...wrap('conditional_open',members));
-    else notes.push(...draft(relation.kind==='before'?'story_before':'story_together',members));
+    else notes.push(...draft(relation.kind==='before'?'story_before':relation.kind==='until'?'story_until':'story_together',members));
   }
   const contour=plan.act==='command'?[0,-4]:plan.act==='question'?[0,2]:[0,0];
   return {midi:midiFromScheduledEvents(draft('story',notes),anchor,contour),
@@ -153,6 +157,7 @@ export function describeStory(plan,authority){
   for(const r of plan.relations){
     const [a,b]=r.events;
     if(r.kind==='before')lines.push('Action '+(a+1)+' ('+names[a]+') happens before action '+(b+1)+' ('+names[b]+').');
+    else if(r.kind==='until')lines.push('The relevant interval for action '+(a+1)+' ('+names[a]+') extends up to the completion of action '+(b+1)+' ('+names[b]+'). Whether that state or activity continues afterward is left open; no opposite state or causal connection is asserted.');
     else if(r.kind==='condition')lines.push('Action '+(b+1)+' depends on action '+(a+1)+'. The condition is left open.');
     else lines.push('Both actions are included. Their timing is unspecified.');
   }
@@ -341,16 +346,17 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
       const condition=stateNode?readProperty(stateNode,args.find(a=>a.role==='bearer').entity):null;
       if(quantifier&&!entities[args[0].entity].plural)invalid();
       events.push({predicate:word.id,arguments:args,scopes:modifiers,quantifier,negated_quantifier,...(condition?{condition}:{})});
-    }else if(['story_before_open','story_together_open','conditional_open_open'].includes(node.marker)){
+    }else if(['story_before_open','story_together_open','story_until_open','conditional_open_open'].includes(node.marker)){
       const conditional=node.marker==='conditional_open_open';
       const split=list.findIndex(n=>n.marker===(conditional?'conditional_then':'coord_member'));
       if(split<1)invalid();
       const pair=[number(list.slice(0,split)),number(list.slice(split+1))];
       if(pair[0]===pair[1]||pair.some(k=>!events[k]))invalid();
-      relations.push({kind:conditional?'condition':node.marker==='story_before_open'?'before':'and',events:pair});
+      relations.push({kind:conditional?'condition':node.marker==='story_before_open'?'before':node.marker==='story_until_open'?'until':'and',events:pair});
     }else invalid();
   }
   const referenced=new Set();
+  if(relations.some(r=>r.kind==='until')&&!validBoundedUntil({events,relations,act}))invalid();
   if(entities.some(e=>e.identity.kind==='contextual_pair')){
     const e=entities[0];
     if(e.identity.kind!=='contextual_pair'||!validContextualPairBinding({events,relations,act,entityCount:entities.length,

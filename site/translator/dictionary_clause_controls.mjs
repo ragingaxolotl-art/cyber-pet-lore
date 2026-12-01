@@ -1,8 +1,8 @@
 import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
 import {everydayMeaning} from './everyday.mjs?v=width-comparison-1';
-import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=contextual-pairs-1';
-import {compactChordMidi} from './compact_chords.mjs?v=contextual-pairs-1';
-import {sentenceReadiness} from './sentence_readiness.mjs?v=contextual-pairs-1';
+import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=bounded-until-1';
+import {compactChordMidi} from './compact_chords.mjs?v=bounded-until-1';
+import {sentenceReadiness} from './sentence_readiness.mjs?v=bounded-until-1';
 
 const scopeLabels={modality_necessary:'required',modality_possible:'possible',ability:'able',negation:'negated',aspect_ongoing:'ongoing',time_before_speech:'past',time_after_speech:'future',time_current_day:'today',time_next_day:'tomorrow',time_previous_day:'yesterday'};
 

@@ -1,5 +1,5 @@
-import{visemePlanFromFormal}from'./visemes.mjs?v=contextual-pairs-1';
-import{verifyPerformanceNotes}from'./performance_codec.mjs?v=contextual-pairs-1';
+import{visemePlanFromFormal}from'./visemes.mjs?v=bounded-until-1';
+import{verifyPerformanceNotes}from'./performance_codec.mjs?v=bounded-until-1';
 
 export const AUDIO_CHECK_FORMAT='EZREC-AUDIO-1';
 export const REFERENCE_SAMPLE_RATE=22050;

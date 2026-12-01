@@ -1,10 +1,10 @@
 import {dictionaryRoles} from './dictionary_clauses.mjs?v=anger-conditions-1';
-import {contextualContentReference} from './contextual_content.mjs?v=contextual-pairs-1';
-import {informationMusic} from './information_music.mjs?v=contextual-pairs-1';
-import {informationFrame} from './information_passage_frames.mjs?v=contextual-pairs-1';
-import {midiFromScheduledEvents} from './engine.mjs?v=contextual-pairs-1';
+import {contextualContentReference} from './contextual_content.mjs?v=bounded-until-1';
+import {informationMusic} from './information_music.mjs?v=bounded-until-1';
+import {informationFrame} from './information_passage_frames.mjs?v=bounded-until-1';
+import {midiFromScheduledEvents} from './engine.mjs?v=bounded-until-1';
 import {registerFor} from './roles.mjs';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=bounded-until-1';
 import {ERASURE,scoreErasure,readErasure} from './information_operations.mjs?v=information-storage-1';
 
 const semantic=(root,participants,scopes,runtime_state,speech_act)=>({

@@ -1,5 +1,5 @@
-import {validateFoundations,foundationPath} from './foundations.mjs?v=contextual-pairs-1';
-import {decodeStrictMusicMidi} from './strict_music_decoder.mjs?v=contextual-pairs-1';
+import {validateFoundations,foundationPath} from './foundations.mjs?v=bounded-until-1';
+import {decodeStrictMusicMidi} from './strict_music_decoder.mjs?v=bounded-until-1';
 
 // Shared registry supplies identity, never expected source IR or participant roles.
 // This observes sound tokens; lexical identity alone does not validate a sentence.

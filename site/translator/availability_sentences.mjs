@@ -1,8 +1,8 @@
 import {expandNegativeContractions} from './contractions.mjs';
 import {personalPronounPlan,resolvePersonalPronouns} from './personal_pronoun_plan.mjs';
-import {validReferent} from './pronouns.mjs?v=contextual-pairs-1';
-import {contextualContentReference} from './contextual_content.mjs?v=contextual-pairs-1';
-import {createCustodyOpportunity} from './custody_opportunity.mjs?v=contextual-pairs-1';
+import {validReferent} from './pronouns.mjs?v=bounded-until-1';
+import {contextualContentReference} from './contextual_content.mjs?v=bounded-until-1';
+import {createCustodyOpportunity} from './custody_opportunity.mjs?v=bounded-until-1';
 const REF='(?:I|[Yy]ou|[A-Z][a-z]+|"[^"\\n]+"|(?:[Tt]he|[Tt]his|[Tt]hat) [a-z]+)';
 export function availabilityPlan(input){
  if(typeof input!=='string')return null;

@@ -3,16 +3,17 @@ import {causedFeelingById} from './caused_felt_conditions.mjs?v=anger-conditions
 import {FEAR_CONDITIONS,CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
 import {countedStorySubject,countedStoryChoice} from './story_cardinality.mjs?v=counted-stories-1';
 import {contextualPairSubject} from './story_contextual_pairs.mjs?v=contextual-pairs-1';
+import {validBoundedUntil,boundedUntilGuidance} from './story_until.mjs?v=bounded-until-1';
 import {reducedTemporalClause,reducedTemporalMeaning} from './reduced_temporal.mjs?v=reduced-temporal-1';
 import {passiveClause} from './story_passives.mjs?v=anger-conditions-1';
 import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirements-1';
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
 import {requirementVerb,requirementMeaning} from './story_requirements.mjs?v=ordinary-requirements-1';
 import {continuingStateVerb,continuingStateMeaning} from './continuing_states.mjs?v=continuing-states-1';
-import {validStorySlots} from './story_saved_adjectives.mjs?v=contextual-pairs-1';
+import {validStorySlots} from './story_saved_adjectives.mjs?v=bounded-until-1';
 import {isPassageHead} from './passage_nouns.mjs';
-import {knownValueReading} from './known_value.mjs?v=contextual-pairs-1';
-import {faultCategoryReading} from './fault_correction.mjs?v=contextual-pairs-1';
+import {knownValueReading} from './known_value.mjs?v=bounded-until-1';
+import {faultCategoryReading} from './fault_correction.mjs?v=bounded-until-1';
 import {routeNounLabel} from './nominals.mjs?v=partial-word-flow-1';
 import {expandNegativeContractions} from './contractions.mjs';
 import {clauseSyntax, dictionaryClausePlan, dictionaryRoles} from './dictionary_clauses.mjs?v=anger-conditions-1';
@@ -167,11 +168,11 @@ function countedSubject(tokens,parseNoun){
     category:first==='nothing'?'thing':'person',plural:true,singularAgreement:!few,qualities:[]}};
 }
 const tokensOf = s => s.match(/"[^"\n]+"|[^\s]+/g) || [];
-function linkedClauses(body,parseNoun){
+function linkedClauses(body,parseNoun,untilWords=false){
   const tokens=tokensOf(body),parts=[],clause=[];
   for(let i=0;i<tokens.length;){
     const word=folded(tokens[i]);
-    if(['and','before','after'].includes(word)){
+    if(['and','before','after',...(untilWords?['until']:[])].includes(word)){
       parts.push(clause.join(' '),word);clause.length=0;i++;continue;
     }
     // Consume a whole noun phrase so the 'and' inside paired adjectives stays with its noun.
@@ -302,7 +303,7 @@ function predicate(verb, subject, object, authority, runtime, preferences,comman
     sense:r.sense, specific:false}));
 }
 
-function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false,continuingStates=false,reducedTemporals=false,cardinalityWords=false,pairWords=false) {
+function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false,continuingStates=false,reducedTemporals=false,cardinalityWords=false,pairWords=false,untilWords=false) {
   const qualityAt=(tokens,offset)=>propertyAt(tokens,offset,adjectives);
   const parseNoun=(tokens,offset,options)=>nounPhrase(tokens,offset,options,qualityAt);
   const parseObject=tokens=>splitObject(tokens,parseNoun);
@@ -338,7 +339,9 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
     const leading=/^(before|after) (.+?),\s*(.+)$/i.exec(body);
     if(leading)body=leading[2]+' '+(folded(leading[1])==='before'?'after':'before')+' '+leading[3];
     const condition=/^if (.+?),\s*(?:then )?(.+)$/i.exec(body),postcondition=/^(.+) if (.+)$/i.exec(body);
-    const parts=condition?[condition[1],'condition',condition[2]]:postcondition?[postcondition[1],'provided',postcondition[2]]:linkedClauses(body,parseNoun);
+    const parts=condition?[condition[1],'condition',condition[2]]:postcondition?[postcondition[1],'provided',postcondition[2]]:linkedClauses(body,parseNoun,untilWords);
+    const boundedUntil=parts.includes('until');
+    if(boundedUntil&&(sentences.length!==1||parts.length!==3||act!=='assertion'))return {unsupported:true,reason:boundedUntilGuidance};
     if(time&&parts.length!==1)return {unsupported:true,
       reason:'The time word could apply to more than one linked clause. Put the timed action in its own sentence so its time stays attached to the intended event.'};
     // Without punctuation or parentheses, three linked clauses have ambiguous attachment.
@@ -423,12 +426,12 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       if(when)readings=readings.map(r=>({...r,scopes:[when,...r.scopes]}));
       if(recipient)readings=readings.filter(r=>r.root==='CRE:110');
       if(!readings.length)return null;
-      if(quantified?.countedStory||quantified?.contextualPair){
+      if(quantified?.countedStory||quantified?.contextualPair||boundedUntil){
         const matchesForm=form=>form&&(folded(verb)===form||folded(verb).endsWith(' '+form));
         const forms=new Set(shapes.filter(row=>[row[0],row[1],row[2],row[5]].some(matchesForm)).flatMap(row=>[row[0],row[1],row[2],row[5]]).filter(Boolean));
         if(preferences.some(p=>p.forms?.some(form=>forms.has(folded(form))||matchesForm(folded(form)))&&
             !readings.some(r=>r.root===(p.root||p.target))))return {unsupported:true,
-          reason:'This quantified sentence uses a personally selected predicate meaning. Its member binding is not supported yet; the selected meaning has not been replaced.'};
+          reason:'This sentence uses a personally selected predicate meaning. Its binding in this construction is not supported yet; the selected meaning has not been replaced.'};
       }
       if(quantified?.countedStory&&(act!=='assertion'||object||state||passive||recipient||placement||
           readings.some(r=>r.roles.length!==1||!r.specific||Object.values(feltProperties).includes(r.root))))return {unsupported:true,
@@ -440,7 +443,7 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       if(inherited && clauses.at(-1).readings.some(r=>r.scopes.some(s=>s!=='time_before_speech')))return null;
       if (link) {
         const left=clauses.length-1,right=clauses.length;
-        const kind=link==='and'?'and':['condition','provided'].includes(link)?'condition':'before';
+        const kind=link==='and'?'and':link==='until'?'until':['condition','provided'].includes(link)?'condition':'before';
         relations.push({kind,events:['after','provided'].includes(link)?[right,left]:[left,right]});
       }
       special ||= !!time || !!link || readings.some(r=>r.specific||r.requirement) || !!subject.owner || !!object?.owner || !!subject.qualities?.length || !!object?.qualities?.length ||
@@ -463,7 +466,8 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
     prepare(input,authority,preferences,adjectives,true,true,true,true)||
     prepare(input,authority,preferences,adjectives,true,true,true,true,true)||
     prepare(input,authority,preferences,adjectives,true,true,true,true,true,true)||
-    prepare(input,authority,preferences,adjectives,true,true,true,true,true,true,true);
+    prepare(input,authority,preferences,adjectives,true,true,true,true,true,true,true)||
+    prepare(input,authority,preferences,adjectives,true,true,true,true,true,true,true,true);
   if(!grammar)return null;
   if(grammar.unsupported)return grammar;
   const entities=[],events=[],notes=[],described=[];
@@ -816,5 +820,7 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
       c.q==='none'?'Zero members performed this action.':c.q==='few'?'A small, unspecified number of members performed this action.':'Every member performed this action.');
     if(reading.sense?.generalization)notes.push(reading.sense.generalization);
   }
-  return {entities,events,relations:grammar.relations,runtime:grammar.runtime,act:grammar.act,notes,...(adjectives?{adjectives}:{})};
+  const plan={entities,events,relations:grammar.relations,runtime:grammar.runtime,act:grammar.act,notes,...(adjectives?{adjectives}:{})};
+  if(plan.relations.some(r=>r.kind==='until')&&!validBoundedUntil(plan))return {unsupported:true,reason:boundedUntilGuidance};
+  return plan;
 }

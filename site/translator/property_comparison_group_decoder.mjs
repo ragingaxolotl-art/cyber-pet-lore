@@ -1,6 +1,6 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
-import {readPropertyComparison} from './property_comparison_decoder.mjs?v=contextual-pairs-1';
-import {readContextualStandard} from './contextual_standard_decoder.mjs?v=contextual-pairs-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=bounded-until-1';
+import {readPropertyComparison} from './property_comparison_decoder.mjs?v=bounded-until-1';
+import {readContextualStandard} from './contextual_standard_decoder.mjs?v=bounded-until-1';
 
 // Existing named-state roots that can accompany a material comparison. No new
 // predicate meaning or musical frame is introduced by this inverse.

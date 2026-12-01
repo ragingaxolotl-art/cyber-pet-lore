@@ -1,13 +1,13 @@
-import {storyReading} from './story_readings.mjs?v=contextual-pairs-1';
-import {scoreStory} from './story_music.mjs?v=contextual-pairs-1';
+import {storyReading} from './story_readings.mjs?v=bounded-until-1';
+import {scoreStory} from './story_music.mjs?v=bounded-until-1';
 import {dictionaryClausePlan} from './dictionary_clauses.mjs?v=anger-conditions-1';
-import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=contextual-pairs-1';
-import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=contextual-pairs-1';
-import {notesFromMidi} from './performance_codec.mjs?v=contextual-pairs-1';
+import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=bounded-until-1';
+import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=bounded-until-1';
+import {notesFromMidi} from './performance_codec.mjs?v=bounded-until-1';
 import {composeNamedSentence,parseNamedSentence,parseSentenceConjunction,composeSentenceConjunction,
-  parseSentenceSequence,composeSentenceSequence,parseSentenceConditional,composeSentenceConditional} from './sentences.mjs?v=contextual-pairs-1';
-import {faultCorrectionPlan,composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=contextual-pairs-1';
-import {informationPassagePlan,composeInformationPassage} from './information_passage.mjs?v=contextual-pairs-1';
+  parseSentenceSequence,composeSentenceSequence,parseSentenceConditional,composeSentenceConditional} from './sentences.mjs?v=bounded-until-1';
+import {faultCorrectionPlan,composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=bounded-until-1';
+import {informationPassagePlan,composeInformationPassage} from './information_passage.mjs?v=bounded-until-1';
 
 export function songMidi(lines) {
   if (!lines.length) throw Error('Add a translated line to your song first.');

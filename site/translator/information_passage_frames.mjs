@@ -4,7 +4,7 @@ const codes = {speaker_group: 8, present_perfect: 9, erase_stored_object: 10, di
   story_together: 17, story_property: 18, story_plural: 19, story_owner: 20,
   story_few:21,story_contextual_set:22,story_people_set:23,story_things_set:24,
   story_indefinite_plural:25,story_ability:26, value_knowledge:27,value_wanted:28,value_additional:29,value_then:30,
-  story_contextual_pair:31};
+  story_contextual_pair:31,story_until:32};
 export function informationPassageFrames() {
   return Object.entries(codes).flatMap(([name, code]) => ['open', 'close'].map(side => {
     const sign = side === 'open' ? -1 : 1;
