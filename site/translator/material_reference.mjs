@@ -1,5 +1,5 @@
 // Draft reference prerequisite for consumption. No drinking or liquid assertion.
-import {canonicalDigest} from './engine.mjs?v=anger-conditions-1';
+import {canonicalDigest} from './engine.mjs?v=contextual-pairs-1';
 import {encodeName} from './names.mjs';
 import {parseNominal} from './nominals.mjs?v=partial-word-flow-1';
 import {NOMINAL_MODES} from './references.mjs';

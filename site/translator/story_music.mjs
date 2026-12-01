@@ -1,26 +1,27 @@
 import {FELT_CONDITIONS} from './felt_conditions.mjs?v=anger-conditions-1';
 import {validStoryCardinality} from './story_cardinality.mjs?v=counted-stories-1';
+import {validContextualPairBinding} from './story_contextual_pairs.mjs?v=contextual-pairs-1';
 import {quantifiedMusicEvent} from './quantified_music.mjs';
 import {causedFeelingById,causedFeelingByCode} from './caused_felt_conditions.mjs?v=anger-conditions-1';
-import {readFeltConditionTree,isFeltConditionSound} from './felt_decoder.mjs?v=anger-conditions-1';
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=anger-conditions-1';
+import {readFeltConditionTree,isFeltConditionSound} from './felt_decoder.mjs?v=contextual-pairs-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=contextual-pairs-1';
 import {deicticReference} from './references.mjs';
-import {validStorySlots,savedQualityLabel} from './story_saved_adjectives.mjs?v=anger-conditions-1';
-import {notesFromMidi} from './performance_codec.mjs?v=anger-conditions-1';
-import {scoreKnownValue} from './known_value.mjs?v=anger-conditions-1';
-import {composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=anger-conditions-1';
+import {validStorySlots,savedQualityLabel} from './story_saved_adjectives.mjs?v=contextual-pairs-1';
+import {notesFromMidi} from './performance_codec.mjs?v=contextual-pairs-1';
+import {scoreKnownValue} from './known_value.mjs?v=contextual-pairs-1';
+import {composeFaultCorrection,describeFaultCorrection} from './fault_correction.mjs?v=contextual-pairs-1';
 import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
 import {everydayMeaning} from './everyday.mjs?v=width-comparison-1';
-import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=anger-conditions-1';
-import {informationMusic} from './information_music.mjs?v=anger-conditions-1';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
-import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=anger-conditions-1';
+import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=contextual-pairs-1';
+import {informationMusic} from './information_music.mjs?v=contextual-pairs-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=contextual-pairs-1';
+import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=contextual-pairs-1';
 import {storyWords,storyDependencies} from './story_words.mjs?v=information-storage-1';
-import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=anger-conditions-1';
+import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=contextual-pairs-1';
 import {ERASURE,erasureLabel,scoreErasure,readErasure,erasurePropertyNeedsPhase} from './information_operations.mjs?v=information-storage-1';
 import {containerAction,containerPropertyNeedsPhase} from './container_actions.mjs?v=information-storage-1';
 import {contextualProperty,contextualPropertyNorm,contextualPropertyLabel} from './story_contextual_properties.mjs?v=contextual-modifiers-1';
-import {readContextualStandard} from './contextual_standard_decoder.mjs?v=anger-conditions-1';
+import {readContextualStandard} from './contextual_standard_decoder.mjs?v=contextual-pairs-1';
 import {closingAction,closingPropertyNeedsPhase} from './physical_closing.mjs?v=information-storage-1';
 
 const feltTargets=new Map(FELT_CONDITIONS.map(f=>[f.predicate,f]));
@@ -35,8 +36,8 @@ export async function scoreStory(plan,authority) {
   if(plan.valueKnowledge)return scoreKnownValue(plan,authority);
   if(plan.faultPlan)return {...await composeFaultCorrection(plan.faultPlan,authority),label:'Fault correction',description:describeFaultCorrection(plan.faultPlan)};
   if(plan.physicalInput){
-    const {composeNamedSentence,parseNamedSentence}=await import('./sentences.mjs?v=anger-conditions-1');
-    const {decodePhysicalCarryingMidi}=await import('./carrying_decoder.mjs?v=anger-conditions-1');
+    const {composeNamedSentence,parseNamedSentence}=await import('./sentences.mjs?v=contextual-pairs-1');
+    const {decodePhysicalCarryingMidi}=await import('./carrying_decoder.mjs?v=contextual-pairs-1');
     const parsed=parseNamedSentence(plan.physicalInput);
     if(!parsed||parsed.key!=='ongoing_physical_carrying')throw Error('This physical carrying construction needs a complete carrier and load.');
     const scored=await composeNamedSentence(plan.physicalInput,{authority});
@@ -50,11 +51,19 @@ export async function scoreStory(plan,authority) {
   const number=n=>[...String(n)].map(d=>marker('digit_'+d));
   const countWrap=(name,events)=>[quantifiedMusicEvent(name+'_open',anchor),...events,quantifiedMusicEvent(name+'_close',anchor)];
   const notes=[],entities=[];
+  if(plan.entities.some(e=>Object.hasOwn(e,'contextualPair'))){
+    const e=plan.entities[0];
+    if(e.contextualPair!==true||e.domain||!validContextualPairBinding({events:plan.events,relations:plan.relations,act:plan.act,
+      entityCount:plan.entities.length,plural:e.plural,owner:e.owner,restrictionMode:e.referenceKind})||
+      !storyRoles(plan.events[0].predicate).some(signature=>signature.length===1&&signature[0]===plan.events[0].arguments[0].role))throw Error('Invalid contextual-pair story binding.');
+  }
   for(const e of plan.entities){
     const ref=e.domain?{identity:{kind:'domain',domain:e.domain},notes:draft('story_'+e.domain+'_set',[])}:
       await scoreRoleReference(e.reference,'content',music,e.referenceKind);
-    entities.push({identity:ref.identity,plural:e.plural,owner:e.owner});
-    const value=e.plural?draft('story_plural',ref.notes):[...ref.notes];
+    const identity=e.contextualPair?{kind:'contextual_pair',cardinality:'2',restriction:ref.identity}:ref.identity;
+    entities.push({identity,plural:e.plural,owner:e.owner});
+    const referenceNotes=e.contextualPair?draft('story_contextual_pair',ref.notes):ref.notes;
+    const value=e.plural?draft('story_plural',referenceNotes):[...referenceNotes];
     if(e.owner!==null)value.push(...draft('story_owner',number(e.owner)));
     notes.push(...draft('story_entity',value));
   }
@@ -261,7 +270,9 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
       const content=plural?list[0].children:list;
       const domain=content.length===1&&/^story_(contextual|people|things)_set_open$/.exec(content[0].marker||'');
       if(domain&&(!plural||content[0].children.length))invalid();
-      const identity=domain?{kind:'domain',domain:domain[1]}:readRoleReference(content,'content',reader);
+      const pair=content.length===1&&content[0].marker==='story_contextual_pair_open';
+      const identity=pair?{kind:'contextual_pair',cardinality:'2',restriction:readRoleReference(content[0].children,'content',reader)}:
+        domain?{kind:'domain',domain:domain[1]}:readRoleReference(content,'content',reader);
       entities.push({identity,plural,owner});
     }else if(node.marker==='story_event_open' && entities.length && !relations.length && events.length<16){
       let quantifier=null,negated_quantifier=false,countedEntity=null;
@@ -340,6 +351,11 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
     }else invalid();
   }
   const referenced=new Set();
+  if(entities.some(e=>e.identity.kind==='contextual_pair')){
+    const e=entities[0];
+    if(e.identity.kind!=='contextual_pair'||!validContextualPairBinding({events,relations,act,entityCount:entities.length,
+      plural:e.plural,owner:e.owner,restrictionMode:e.identity.restriction.reference_mode}))invalid();
+  }
   if(events.some(e=>typeof e.quantifier==='object'&&e.quantifier!==null)&&(events.length!==1||relations.length))invalid();
   for(const e of entities)if(e.owner!==null)referenced.add(e.owner);
   for(const event of events){

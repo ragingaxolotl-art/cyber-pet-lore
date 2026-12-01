@@ -14,10 +14,10 @@ import {luminanceValue} from './luminance.mjs';
 import {FELT_CONDITIONS} from './felt_conditions.mjs?v=anger-conditions-1';
 import {massKilograms} from './mass.mjs';
 import {temperaturePointKelvin} from './temperature.mjs';
-import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=anger-conditions-1';
+import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=contextual-pairs-1';
 import {NOMINAL_PATTERN,parseNominal} from './nominals.mjs?v=partial-word-flow-1';
 import {registerFor} from './roles.mjs';
-import {canonicalDigest} from './engine.mjs?v=anger-conditions-1';
+import {canonicalDigest} from './engine.mjs?v=contextual-pairs-1';
 import {encodeName, notesForName} from './names.mjs';
 import {deicticReference,deicticEvent,nominalMarker,NOMINAL_MODES} from './references.mjs';
 

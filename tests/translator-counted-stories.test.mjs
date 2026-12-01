@@ -66,7 +66,7 @@ assert.equal(storyReading('Three workers waited.',a).question.key,'cardinality0'
 assert(storyReading('Three workers waited.',a,{answers:{cardinality0:'other'}}).unsupported);
 assert.equal(await scoreSongText('Three workers waited.',a,()=>{throw Error('Unchosen count must not score');}),null);
 for(const text of [
- 'Both workers waited.','Exactly three tired workers waited.','Exactly three glimmerwise workers waited.',
+ 'Both workers saved the file.','Exactly three tired workers waited.','Exactly three glimmerwise workers waited.',
  'Exactly three workers frightened Nora.','Exactly three workers were afraid.',
  'Exactly three workers kept the hatch closed.','Exactly three workers waited and Nora arrived.',
  'Exactly three workers waited. They arrived.','Exactly three workers waited yesterday.',
