@@ -1,6 +1,6 @@
-import {savedQualityLabel} from './story_saved_adjectives.mjs?v=fear-conditions-1';
-import {expandChordMidi} from './compact_chords.mjs?v=fear-conditions-1';
-import {decodeSupportedMeaningWithDrafts} from './semantic_music_dispatch.mjs?v=counted-stories-1';
+import {savedQualityLabel} from './story_saved_adjectives.mjs?v=width-comparison-1';
+import {expandChordMidi} from './compact_chords.mjs?v=width-comparison-1';
+import {decodeSupportedMeaningWithDrafts} from './semantic_music_dispatch.mjs?v=width-comparison-1';
 import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
 import {feltProperties} from './story_qualities.mjs?v=fear-conditions-1';
 import {storyWords} from './story_words.mjs?v=information-storage-1';
@@ -13,7 +13,7 @@ function identity(value){
   return value.phonemes?.join(' ')||value.kind;
 }
 function comparisonSummary(meaning){
- const dimension={mass:'physical mass',thermodynamic_temperature:'thermodynamic temperature',luminance:'surface luminance'}[meaning.dimension];
+ const dimension={mass:'physical mass',thermodynamic_temperature:'thermodynamic temperature',luminance:'surface luminance',physical_width:'physical width'}[meaning.dimension];
  const relation={greater_than:'greater than',less_than:'less than',equal:'equal to',at_least:'at least',at_most:'at most',not_equal:'different from'}[meaning.relation];
  const scopes=meaning.scopes.map(s=>s.operator==='time'?'time_'+s.relation:s.operator==='modality'?'modality_'+s.mode:s.operator);
  const supported=new Set(['negation','time_before_speech','time_at_speech','time_after_speech','time_previous_day','time_current_day','time_next_day','modality_possible','modality_necessary','modality_predicted']);

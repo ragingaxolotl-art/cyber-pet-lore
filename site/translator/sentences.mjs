@@ -1,5 +1,6 @@
 import {ONGOING_ENTRY} from './ongoing_entry.mjs';
-import {parsePhysicalComparative,physicalComparativeMeaning} from './physical_comparatives.mjs?v=ordinary-comparatives-1';
+import {parseWidthComparison} from './physical_width_comparison.mjs?v=width-comparison-1';
+import {parsePhysicalComparative,physicalComparativeMeaning} from './physical_comparatives.mjs?v=width-comparison-1';
 import {entryModalScopes,entryModalChoices} from './entry_modality.mjs';
 import {PHYSICAL_ENTRY} from './physical_entry.mjs';
 import {SPATIAL_RELATIONS} from './spatial_relations.mjs';
@@ -13,10 +14,10 @@ import {luminanceValue} from './luminance.mjs';
 import {FELT_CONDITIONS} from './felt_conditions.mjs?v=fear-conditions-1';
 import {massKilograms} from './mass.mjs';
 import {temperaturePointKelvin} from './temperature.mjs';
-import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=fear-conditions-1';
+import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=width-comparison-1';
 import {NOMINAL_PATTERN,parseNominal} from './nominals.mjs?v=partial-word-flow-1';
 import {registerFor} from './roles.mjs';
-import {canonicalDigest} from './engine.mjs?v=fear-conditions-1';
+import {canonicalDigest} from './engine.mjs?v=width-comparison-1';
 import {encodeName, notesForName} from './names.mjs';
 import {deicticReference,deicticEvent,nominalMarker,NOMINAL_MODES} from './references.mjs';
 
@@ -460,6 +461,8 @@ export function parseNamedSentence(input, depth=0, speechActs=depth===0) {
       measurement:{magnitude,unit:'candela_per_square_meter',...((luminance[3]&&luminance[3]!=='exactly')?{comparison:({'more than':'greater_than','greater than':'greater_than','less than':'less_than','at least':'at_least','at most':'at_most','not exactly':'not_equal'})[luminance[3]]}:{})},
       semanticNote:'States photometric luminance of the contextually specified surface and direction in candelas per square metre. It does not assert subjective brightness, illuminance, luminous intensity, emitted power, or a bright/dim threshold.'};
   }
+  const widthPair=parseWidthComparison(input,participant,parseNominal);
+  if(widthPair)return widthPair;
   const temperaturePair=String(input).trim().match(new RegExp(`^${participant} (?:has|have) (a higher temperature than|a lower temperature than|the same temperature as|at least as high a temperature as|at most as high a temperature as|a different temperature from) ${participant}[.]?$`));
   if(temperaturePair){
     if([temperaturePair[1],temperaturePair[3]].some(text=>{const n=parseNominal(text);return n?.quantifier||n?.mode==='nominal_class'}))return null;
@@ -538,7 +541,7 @@ export function parseNamedSentence(input, depth=0, speechActs=depth===0) {
 // current complete parser decline. The legacy keyword path may still offer
 // dictionary readings, but must not present one as the complete sentence.
 export function needsSentenceComposition(input) {
-  return (/^[Ii]f\b/.test(String(input)) || /\b(?:is|am|are|was|were)\s+(?:(?:not|very|too|quite|extremely|much)\s+)*(?:hot|cold|heavy|light|hotter|colder|heavier|lighter|bright|dim|brighter|dimmer|rough|smooth)\b/i.test(String(input)) || /\b(?:it\s+is\s+(?:not\s+)?(?:possible|necessary)\s+that|with\s+[0-9.]+%\s+confidence|enter|entered|entering|enters|inside|outside|boundary|(?:care|cares|caring)\s+for|awakening|restoring|damaging|repairing|moving|able to move|transferred|attention|revising|conscious|dormant|damaged|impaired|restored|registering|arrive|arrives|arrived|arriving|carry|carries|carried|carrying|support|supporting|custody|acquire|acquired|acquiring|deliver|delivers|delivered|delivering|run|runs|running|swim|swims|swimming|happy|sad|hungry|thirsty|tired|temperature|luminance)\b/i.test(String(input))) && !parseNamedSentence(input);
+  return (/^[Ii]f\b/.test(String(input)) || /\b(?:is|am|are|was|were)\s+(?:(?:not|very|too|quite|extremely|much)\s+)*(?:hot|cold|heavy|light|hotter|colder|heavier|lighter|wide|narrow|wider|narrower|bright|dim|brighter|dimmer|rough|smooth)\b/i.test(String(input)) || /\b(?:it\s+is\s+(?:not\s+)?(?:possible|necessary)\s+that|with\s+[0-9.]+%\s+confidence|enter|entered|entering|enters|inside|outside|boundary|(?:care|cares|caring)\s+for|awakening|restoring|damaging|repairing|moving|able to move|transferred|attention|revising|conscious|dormant|damaged|impaired|restored|registering|arrive|arrives|arrived|arriving|carry|carries|carried|carrying|support|supporting|custody|acquire|acquired|acquiring|deliver|delivers|delivered|delivering|run|runs|running|swim|swims|swimming|happy|sad|hungry|thirsty|tired|temperature|luminance)\b/i.test(String(input))) && !parseNamedSentence(input);
 }
 
 // A complete antecedent and a comma establish conditional scope. Without

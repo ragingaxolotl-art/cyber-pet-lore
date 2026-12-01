@@ -1,4 +1,4 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=fear-conditions-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=width-comparison-1';
 
 // Keep the byte-only API used by older integrations. These two paths are the
 // existing material roots; callers may instead pass the complete public index.
@@ -6,7 +6,7 @@ const materialAtoms=[
  {canonical_id:'MAT:000',harmonic_signature_semitones:[0,7,12],note_path_semitones:[0,0,0,0]},
  {canonical_id:'MAT:010',harmonic_signature_semitones:[0,7,12],note_path_semitones:[0,0,2,2]}
 ];
-const framePattern=/^property_(mass|thermodynamic_temperature|luminance)_(equal|greater_than|less_than|at_least|at_most|not_equal)_open$/;
+const framePattern=/^property_(mass|thermodynamic_temperature|luminance|physical_width)_(equal|greater_than|less_than|at_least|at_most|not_equal)_open$/;
 const problem='Unsupported or malformed strict property-comparison music.';
 export function decodePropertyComparisonMidi(bytes,atoms=materialAtoms){
  const fail=()=>{throw new Error(problem);};

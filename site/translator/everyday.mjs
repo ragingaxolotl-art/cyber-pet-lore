@@ -53,5 +53,5 @@ export function everydayMeaning(authority, option){
   const sense=typeof option==='string'?{target_id:option}:option;
   if(sense.target_id==='erase_stored_object')return senses.requested_information_deletion;
   if(sense.sense_key==='temporal_order')return sense.lemma==='after'?'This happens later than the other event':'This happens earlier than the other event';
-  return authority?.everyday_choices?.[sense.target_id] || senses[sense.sense_key] || sense.definition || sense.lemma || '';
+  return authority?.everyday_choices?.[sense.target_id] || authority?.everyday_choices?.[sense.sense_id] || senses[sense.sense_key] || sense.definition || sense.lemma || '';
 }

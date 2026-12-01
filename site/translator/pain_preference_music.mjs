@@ -1,10 +1,10 @@
-import {validatePainPreference} from './pain_preference.mjs?v=fear-conditions-1';
+import {validatePainPreference} from './pain_preference.mjs?v=width-comparison-1';
 import {painPreferenceEvent} from './pain_preference_frames.mjs';
-import {painComparisonMusicEvents,readPainComparisonTree} from './pain_comparison_music.mjs?v=fear-conditions-1';
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=fear-conditions-1';
-import {grammarMarker} from './scheduler.mjs?v=partial-word-flow-1';
-import {midiFromScheduledEvents} from './engine.mjs?v=fear-conditions-1';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=fear-conditions-1';
+import {painComparisonMusicEvents,readPainComparisonTree} from './pain_comparison_music.mjs?v=width-comparison-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=width-comparison-1';
+import {grammarMarker} from './scheduler.mjs?v=width-comparison-1';
+import {midiFromScheduledEvents} from './engine.mjs?v=width-comparison-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=width-comparison-1';
 export async function midiFromPainPreference(document,authority,{allowDraft=false,anchor=60}={}){
  const d=await validatePainPreference(document,{allowDraft}),mark=name=>grammarMarker({performance:{anchor_midi:anchor}},'pain-preference',name);
  let events=[painPreferenceEvent(d.runtime_state,'open',anchor)];

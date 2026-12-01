@@ -1,13 +1,13 @@
 import {personalPronounPlan,resolvePersonalPronouns} from './personal_pronoun_plan.mjs';
 import {expandNegativeContractions} from './contractions.mjs';
-import {validReferent} from './pronouns.mjs?v=fear-conditions-1';
-import {canonicalDigest} from './engine.mjs?v=fear-conditions-1';
+import {validReferent} from './pronouns.mjs?v=width-comparison-1';
+import {canonicalDigest} from './engine.mjs?v=width-comparison-1';
 import {encodeName} from './names.mjs';
 import {deicticReference,NOMINAL_MODES} from './references.mjs';
 import {parseNominal} from './nominals.mjs?v=partial-word-flow-1';
-import {parseNamedSentence,composeNamedSentence} from './sentences.mjs?v=fear-conditions-1';
-import {validateFoundations} from './foundations.mjs?v=fear-conditions-1';
-import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=fear-conditions-1';
+import {parseNamedSentence,composeNamedSentence} from './sentences.mjs?v=width-comparison-1';
+import {validateFoundations} from './foundations.mjs?v=width-comparison-1';
+import {renderLexicalOccurrences,lexicalGloss} from './bound_compounds.mjs?v=width-comparison-1';
 const HOLDER='(?:I|[Yy]ou|[A-Z][a-z]+|"[^"\\n]+"|(?:[Tt]he|[Tt]his|[Tt]hat) [a-z]+)';
 export function parseFoundationSentence(input,{allowCognitive=false}={}){
  if(typeof input!=='string')return null;

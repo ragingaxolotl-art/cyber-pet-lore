@@ -11,12 +11,12 @@ import {painStimulusFrames} from './pain_stimulus_frames.mjs';
 import {painFrames} from './pain_frames.mjs';
 import {curiosityFrames} from './curiosity_frames.mjs';
 import {contextualInquiryFrames} from './contextual_inquiry_frames.mjs';
-import {contentSelectionFrames} from './content_selection.mjs?v=partial-word-flow-1';
+import {contentSelectionFrames} from './content_selection.mjs?v=width-comparison-1';
 import {contextualContentMusicFrames} from './contextual_content_frames.mjs';
 import {acquisitionMusicFrames} from './acquisition_music_frames.mjs';
 import {questionContentMusicFrames} from './question_music_frames.mjs';
 import {quantifiedMusicFrames} from './quantified_music.mjs';
-import {notesFromMidi} from './performance_codec.mjs?v=fear-conditions-1';
+import {notesFromMidi} from './performance_codec.mjs?v=width-comparison-1';
 import {PHONEMES} from './names.mjs';
 import {ROLE_ORDER} from './roles.mjs';
 // This inverse receives MIDI and a shared atom dictionary, never source IR,
@@ -46,7 +46,7 @@ for(const side of ['open','close']){
  ROLE_ORDER.forEach((role,i)=>frame(`role_${role}_${side}`,[0,sign*15,...i.toString(3).padStart(3,'0').split('').map(d=>[0,1,-1][Number(d)]),0]));
  CONDITIONS.forEach((name,i)=>frame(`conditional_${name}_${side}`,[0,sign*16,i,0]));
  COMPARISONS.slice(1).forEach((name,i)=>frame(`measure_compare_${name}_${side}`,[0,sign*17,i+1,0]));
- for(const [dimension,code] of [["mass",1],["thermodynamic_temperature",2],["luminance",3]])COMPARISONS.forEach((name,i)=>frame(`property_${dimension}_${name}_${side}`,[0,sign*18,code,i,0]));
+ for(const [dimension,code] of [["mass",1],["thermodynamic_temperature",2],["luminance",3],["physical_width",4]])COMPARISONS.forEach((name,i)=>frame(`property_${dimension}_${name}_${side}`,[0,sign*18,code,i,0]));
 }
 ROLE_ORDER.forEach((role,i)=>frame(`role_reference_${role}`,[0,-20,...i.toString(3).padStart(3,'0').split('').map(d=>[0,1,-1][Number(d)]),0]));
 frame('nominal_mass_open',[0,-21,1,0]);frame('nominal_mass_close',[0,21,1,0]);frame('nominal_property_head',[0,21,0,21]);
