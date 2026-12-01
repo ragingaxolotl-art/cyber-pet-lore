@@ -1,0 +1,1922 @@
+{
+  "source_revision": "e9ecf4904e5bcc8cb609c08eb6c4498fe50ebe13",
+  "cases": [
+    {
+      "text": "Every worker waited. [0]",
+      "answers": {},
+      "melody_sha256": "e42a3be0a46c020dadbf859d4ce845849b9892c2aa2aa8810a16a3bebb0deb61",
+      "chords_sha256": "39e08b51e3e9e5a17aaac9e429bf3fb10a092451886aa9b5c88cb4aafd68ddb4",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker waited. [1]",
+      "answers": {},
+      "melody_sha256": "cd879a15739489662b50722e214a3be470b0c55e176ea7ddae98c5fb030e686d",
+      "chords_sha256": "b4777d997b232977518c8fe34c355fd0d5bf2caabb557439ec2b653a69d6e36d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker waited. [2]",
+      "answers": {},
+      "melody_sha256": "bb78feb43692d0d19f75d7f4adf96d73b5d8c2336aea9dd9ce20a6fd7bb16761",
+      "chords_sha256": "2736287579e6ee07baafabff1c6c3cadc985bfd71197811cafa0d0c197ccd870",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "No worker waited. [0]",
+      "answers": {},
+      "melody_sha256": "71818cfd5880646c43391fec249c2e5212d8b2aa0bf53350c9cf3076993f6d15",
+      "chords_sha256": "f0567d67491a3bf334492297adaa15f94ac4e7e0438366353993e66267de5ed4",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "No worker waited. [1]",
+      "answers": {},
+      "melody_sha256": "9cea748e9791febeef86dfb6575e099b4a8f0efe14aee7e1294b4d3f0693fcea",
+      "chords_sha256": "d220a4e2f31a0dedfe8e49694b503c334b1c3ea26afc2eab54c726ede4977227",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "No worker waited. [2]",
+      "answers": {},
+      "melody_sha256": "516da0696af1984d9f6fd9a3a9a825a92515b4b96be53618ce2290e894021946",
+      "chords_sha256": "e72dee9215305643098744d444b7f02e370948eb0b767d132b1f951ea3a8a285",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Not every worker waited. [0]",
+      "answers": {},
+      "melody_sha256": "283beac3535a91ad550630327bdc0aaede66c46952719f889f96f079d67d0910",
+      "chords_sha256": "dc45188dae62f471cafdbd3497bdeb0e0a8a743df2936184a04ea27238107814",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Not every worker waited. [1]",
+      "answers": {},
+      "melody_sha256": "7c16bfd7b6cf8eb8e9f033f98450c60a7060f93116698892a630832c1bcc89c9",
+      "chords_sha256": "7d2f6c2dda0188776d3f243cfe49fd7c1417590f81864d9511853e08df81fd48",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Not every worker waited. [2]",
+      "answers": {},
+      "melody_sha256": "3dd3ec795a2a3d729a6f0397f1feb37a1066625c922c9e2168eac9cde09fc7ac",
+      "chords_sha256": "a9639cb3e81367ff32c25a41a2baf2c5e9cfb810e3815938c3ac111a47e726cd",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker did not wait. [0]",
+      "answers": {
+        "quantityScope0": "each"
+      },
+      "melody_sha256": "36aba2e4f071db0ea2b96061b2ec5dc9e71791f033e513a925686437b970c420",
+      "chords_sha256": "07b4ef939b6acb73de68a319bcd504cb5716f403f53c00526181328466dccdbd",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker did not wait. [1]",
+      "answers": {
+        "quantityScope0": "each"
+      },
+      "melody_sha256": "260e312a2b975ad54734e6bfe0940b145c29de57f35180ca8296967e46b16336",
+      "chords_sha256": "87dcf111d39b34088f71f5c168524d75978aef6ba585ec9ed528f64c10042428",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker did not wait. [2]",
+      "answers": {
+        "quantityScope0": "each"
+      },
+      "melody_sha256": "050477c515164482e98b8c713c653310ab942a0afcda65c22ecff1debf468a18",
+      "chords_sha256": "947e8ce783fc56b9ca99b7751e08414a5c7b5245471677dc5285f826aca90fad",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker did not wait. [0]",
+      "answers": {
+        "quantityScope0": "not_all"
+      },
+      "melody_sha256": "283beac3535a91ad550630327bdc0aaede66c46952719f889f96f079d67d0910",
+      "chords_sha256": "dc45188dae62f471cafdbd3497bdeb0e0a8a743df2936184a04ea27238107814",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker did not wait. [1]",
+      "answers": {
+        "quantityScope0": "not_all"
+      },
+      "melody_sha256": "7c16bfd7b6cf8eb8e9f033f98450c60a7060f93116698892a630832c1bcc89c9",
+      "chords_sha256": "7d2f6c2dda0188776d3f243cfe49fd7c1417590f81864d9511853e08df81fd48",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker did not wait. [2]",
+      "answers": {
+        "quantityScope0": "not_all"
+      },
+      "melody_sha256": "3dd3ec795a2a3d729a6f0397f1feb37a1066625c922c9e2168eac9cde09fc7ac",
+      "chords_sha256": "a9639cb3e81367ff32c25a41a2baf2c5e9cfb810e3815938c3ac111a47e726cd",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "A few workers waited. [0]",
+      "answers": {},
+      "melody_sha256": "880c629e3a4622fd9e7abbcb979b9da5c938721a32c9d5a45ef0123c4531cbcd",
+      "chords_sha256": "c904de6e77d91f997df6150efdb7b221afed4cc29855ec71eeda0e440b8f1b63",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "few",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "A few workers waited. [1]",
+      "answers": {},
+      "melody_sha256": "e7e45948e927731403fecd57523fa79802b86df2ed9969e26da00f47dc0a44a7",
+      "chords_sha256": "fed96ce5acd107bc8e3e45762b0e448f5b559e8755d5c4bf3f75da5881df1862",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "few",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "A few workers waited. [2]",
+      "answers": {},
+      "melody_sha256": "8ce3a57021316fff6048fcdc74a38aefcf11ecbe208b6f4e278e621709c5f3bb",
+      "chords_sha256": "26f4959d32583dd5339d9c42dc63c44de817904b85c30315710d594ca01ed70c",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "few",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nobody waited. [0]",
+      "answers": {},
+      "melody_sha256": "1750875ea44eb924f4c7d983721568bf12c6042fa67fa86481a715f65c5cd8ae",
+      "chords_sha256": "2345ab209762ef66fd72484d2194fb9034e43d0d2d22f7ab4d275076c0a6e890",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "domain",
+              "domain": "people"
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nobody waited. [1]",
+      "answers": {},
+      "melody_sha256": "8f8588b792828edb4695fe38d402835000d6d3f0673c7d8362f42abe26f95e6c",
+      "chords_sha256": "825f06e7c86d1885a3a9152d15b0e8ff792c1a6848a51de278b7cb81a1bc358d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "domain",
+              "domain": "people"
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nobody waited. [2]",
+      "answers": {},
+      "melody_sha256": "1bb1e360f99905de4cbc8263854efbafe7cf05ebc55d7b8bb78b95966f4a9fcb",
+      "chords_sha256": "7903965f2d054fe3210c0d837a61bb2bab4dda8cc5ef2f549b9db1de5eb00391",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "domain",
+              "domain": "people"
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Three waited. [0]",
+      "answers": {},
+      "melody_sha256": "4bf63fb2045eeee1a30c5f928a3b529afaf6533057e879523d0f97fad5d7dc35",
+      "chords_sha256": "5337ccf5f5a9da10d2d4d7cdb46a5bcd5bb893ae4eb2a7b793088bf4c748efd1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "TH",
+                "R",
+                "IY"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Three waited. [1]",
+      "answers": {},
+      "melody_sha256": "e02f2f17f6c930562cf5c112b05d7899e821268c1111697040e2ee62505e48a9",
+      "chords_sha256": "93058707a335a2b05ecd5ce8081e78868bb4bda39333cae72a3a9e60caf8fd46",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "TH",
+                "R",
+                "IY"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Three waited. [2]",
+      "answers": {},
+      "melody_sha256": "053c617daa4384a0e9da4d5b622222103810dde0a270193441b0a48005d56b05",
+      "chords_sha256": "f9a2e4f8f136dbba7b008196c569f93411401d9d185895b9548270cb75baf82f",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "TH",
+                "R",
+                "IY"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly waited. [0]",
+      "answers": {},
+      "melody_sha256": "23ebc2600ae59c517a0c1ec252257d4fac9fba5a13454cca00ee2e5ac559e6b1",
+      "chords_sha256": "a1436c51bd8434b7143b05e0ccbcc6dcbd71751615526836d5eeff805759ff06",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "EH",
+                "K",
+                "S",
+                "AE",
+                "K",
+                "T",
+                "L",
+                "Y"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly waited. [1]",
+      "answers": {},
+      "melody_sha256": "9a94b091b07da6f74976eade963bf47eb814e2a7cba1a7ff626f520de091db65",
+      "chords_sha256": "077e21d1fc7001713cec4a57d2af3c794ac37ecb4bcb563991baf88b9862c139",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "EH",
+                "K",
+                "S",
+                "AE",
+                "K",
+                "T",
+                "L",
+                "Y"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly waited. [2]",
+      "answers": {},
+      "melody_sha256": "5a31401dd98f3d47d08167f77d3a55820498d24bc2f913000e07e53afaafb1c2",
+      "chords_sha256": "8d9893f955f161f42a16b2ec00c9599096c0248dde25dd5053fd6cabcfb40b36",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "EH",
+                "K",
+                "S",
+                "AE",
+                "K",
+                "T",
+                "L",
+                "Y"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child is afraid. [0]",
+      "answers": {},
+      "melody_sha256": "b474381acfcd3c96a685fcf41909c5560381a42bca3ed001112361cec4a8afc6",
+      "chords_sha256": "80f0848879f720653bd18f40f2ec27a209159d335883dda8d3a1dbdefeaf1e46",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child is afraid. [1]",
+      "answers": {},
+      "melody_sha256": "b4c7aaa938d518070728d5ce5b2c4760a7a23acb8a56b5b72ef477e5aa0fa5da",
+      "chords_sha256": "76fbbdec7b7bf00ee14e0013d308dae95c1dd1e0a96d3f2f24c2caeb2e44b584",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child is afraid. [2]",
+      "answers": {},
+      "melody_sha256": "480d33df0d1b5d5ee2e71589d9f7123558455bd19cf4dd88e629253a97cbf4be",
+      "chords_sha256": "142a0affc69e9e9d40059f61685cee00c919fb0ff7384fe7e1544c65d4d5a9e7",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora saved the record before deleting the copy. [0]",
+      "answers": {
+        "temporalClause1": "past_shared",
+        "information1": "stored"
+      },
+      "melody_sha256": "7cd3324c2805f3ca1f798d299a4757408c102edfbad899d61fc6372e39214f46",
+      "chords_sha256": "2c7ab9d815c7be2aa232b62875a6a1bf16b436d9468f2efa222164f2aeddc948",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "R",
+                "EH",
+                "K",
+                "AO",
+                "R",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "K",
+                "AA",
+                "P",
+                "Y"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:58cfa479709294b9809be1b7",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "erase_stored_object",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "before",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora saved the record before deleting the copy. [1]",
+      "answers": {
+        "temporalClause1": "past_shared",
+        "information1": "stored"
+      },
+      "melody_sha256": "ab97f2457748bfcb2b9500c11daa8dfb0997e7a85b5138faaebaf09de39fe212",
+      "chords_sha256": "f6634e7fc1c2515e0f14f58adb1b714c2319c64a8e9c8165e81ba4f959e91ed8",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "R",
+                "EH",
+                "K",
+                "AO",
+                "R",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "K",
+                "AA",
+                "P",
+                "Y"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:58cfa479709294b9809be1b7",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "erase_stored_object",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "before",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora saved the record before deleting the copy. [2]",
+      "answers": {
+        "temporalClause1": "past_shared",
+        "information1": "stored"
+      },
+      "melody_sha256": "8e9330d20936f09b49accdc1892304dfdd2e38904244c8e07db4538731571651",
+      "chords_sha256": "523ca3fc727945ff74f2531517ca8a51958620d0456dc7aa368931fa40668eb8",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "R",
+                "EH",
+                "K",
+                "AO",
+                "R",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "K",
+                "AA",
+                "P",
+                "Y"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:58cfa479709294b9809be1b7",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "erase_stored_object",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "before",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora might not wait. [0]",
+      "answers": {},
+      "melody_sha256": "686d360e519a809729d497bc56dc326273122bba10c3a115f381e76e82e8cc37",
+      "chords_sha256": "9bc5d18e97b2977a046f06b24c9d39557fd25cbc4842094be9ad4a026ad14408",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_possible",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora might not wait. [1]",
+      "answers": {},
+      "melody_sha256": "5e2d9e8bbaeac3f01682ab538221e09d4ccf72dce6f3b06c18da24525a344264",
+      "chords_sha256": "81f4a9502de7b01f0c19b666af3f4de55648da750ef4f0c90a8e446568cdd6ab",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_possible",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora might not wait. [2]",
+      "answers": {},
+      "melody_sha256": "be8cb4bcc98a69719d120e95e3d3601978c810665022b226bb7de2706b548033",
+      "chords_sha256": "0dfbf40d84915fa97a1a24edc2698b91230f9a8f101eb50993ccf538382299e5",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_possible",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    }
+  ]
+}

@@ -44,8 +44,8 @@ export async function decodeSupportedMeaningWithDrafts(bytes,atoms,records,{allo
  const {decodeDictionaryClauseMidi}=await import('./dictionary_clause_music.mjs?v=fear-conditions-1');
  const {decodeFaultCorrectionMidi}=await import('./fault_correction.mjs?v=fear-conditions-1');
  const {decodeInformationPassageMidi}=await import('./information_passage.mjs?v=fear-conditions-1');
- const {decodeKnownValueMidi}=await import('./known_value.mjs?v=fear-conditions-1');
- const {decodeStoryMidi}=await import('./story_music.mjs?v=reduced-temporal-1');
+ const {decodeKnownValueMidi}=await import('./known_value.mjs?v=counted-stories-1');
+ const {decodeStoryMidi}=await import('./story_music.mjs?v=counted-stories-1');
  const accepted=[];
  try{accepted.push(decodeKnownValueMidi(bytes,atoms));}catch{}
  try{accepted.push(decodeStoryMidi(bytes,atoms,adjectives));}catch{}
@@ -68,7 +68,7 @@ export async function decodeSupportedMeaningWithDrafts(bytes,atoms,records,{allo
  try{accepted.push(decodePainStimulusMidi(bytes,atoms,{allowDraft:true}));}catch{}
  try{accepted.push(decodePainMidi(bytes,atoms,{allowDraft:true}));}catch{}
  try{accepted.push(await decodeCuriosityMidi(bytes,atoms,records,{allowDraft:true}));}catch{}
- if(allowConjunction){const {decodeCognitiveConjunctionMidi}=await import('./cognitive_conjunction_music.mjs?v=reduced-temporal-1');try{accepted.push(await decodeCognitiveConjunctionMidi(bytes,atoms,records,{allowDraft:true}));}catch{}}
+ if(allowConjunction){const {decodeCognitiveConjunctionMidi}=await import('./cognitive_conjunction_music.mjs?v=counted-stories-1');try{accepted.push(await decodeCognitiveConjunctionMidi(bytes,atoms,records,{allowDraft:true}));}catch{}}
  if(accepted.length!==1)throw new Error('No unique supported canonical or draft semantic interpretation.');
  return accepted[0];
 }

@@ -1,5 +1,5 @@
-import {storyReading} from './story_readings.mjs?v=reduced-temporal-1';
-import {scoreStory} from './story_music.mjs?v=reduced-temporal-1';
+import {storyReading} from './story_readings.mjs?v=counted-stories-1';
+import {scoreStory} from './story_music.mjs?v=counted-stories-1';
 import {dictionaryClausePlan} from './dictionary_clauses.mjs?v=fear-conditions-1';
 import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=fear-conditions-1';
 import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=fear-conditions-1';
