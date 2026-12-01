@@ -89,6 +89,7 @@ const plural = noun => ['people','children','men','women','mice'].includes(noun)
 export const storyPropertyIds = new Set([...properties.values(),id('open for use')]);
 export const needsState = root => root === id('stay') || root === id('keep');
 export function storyRoles(root) {
+  if(Object.values(feltProperties).includes(root))return [['experiencer']];
   if(root===id('put'))return [['actor','target','destination']];
   const roles = shapes.filter(row=>predicateId(row[0],row[4])===root).map(row=>row[3]);
   if(root===id('hand off work'))roles.push(['source','content']);
@@ -244,6 +245,10 @@ function predicate(verb, subject, object, authority, runtime, preferences,comman
     return [{root:r.root,word:r.sense.lemma,roles:r.participants.map(p=>p.role),scopes:r.scopes,sense:r.sense,specific:false}];
   }
   const tail = object ? folded(syntax.tail).slice(0,-' the gate'.length) : folded(syntax.tail);
+  // Existing standalone feeling sentences keep their earlier composer. Reuse
+  // the same bound meanings when need/requirement scope was previously missing.
+  if(syntax.being&&!object&&syntax.scopes.includes('modality_necessary')&&Object.hasOwn(feltProperties,tail))
+    return [{root:feltProperties[tail],word:tail,roles:['experiencer'],scopes:syntax.scopes,specific:true}];
   if(syntax.being && !object && properties.has(tail) && !Object.hasOwn(feltProperties,tail) && !['available','curious','resumed'].includes(tail))return [{root:properties.get(tail),word:tail,roles:['bearer'],scopes:syntax.scopes,specific:words.has(tail)||passageQualities.has(properties.get(tail))||tail==='stored'}];
   const readings = [];
   if(object && syntax.allowPast && tail==='found' && !preferences.some(p=>p.forms?.includes('found'))){

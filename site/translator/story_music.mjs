@@ -13,7 +13,7 @@ import {informationMusic} from './information_music.mjs?v=ordinary-comparatives-
 import {strictSemanticReader} from './strict_semantic_reader.mjs?v=ordinary-comparatives-1';
 import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=ordinary-comparatives-1';
 import {storyWords,storyDependencies} from './story_words.mjs?v=information-storage-1';
-import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=retained-memory-1';
+import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=required-feelings-1';
 import {ERASURE,erasureLabel,scoreErasure,readErasure,erasurePropertyNeedsPhase} from './information_operations.mjs?v=information-storage-1';
 import {containerAction,containerPropertyNeedsPhase} from './container_actions.mjs?v=information-storage-1';
 import {contextualProperty,contextualPropertyNorm,contextualPropertyLabel} from './story_contextual_properties.mjs?v=contextual-modifiers-1';
@@ -55,19 +55,21 @@ export async function scoreStory(plan,authority) {
     notes.push(...draft('story_entity',value));
   }
   const qualityMusic=informationMusic(authority,1);
+  async function feltSound(value,experiencer,runtime){
+    const felt=feltTargets.get(value);
+    const node={node_id:'quality',kind:'lexical_occurrence',target_type:'compound',target_id:value,runtime_state:{code:runtime},
+      compound_bindings:[{slot_path:felt.compoundSlots.experiencer,role:'experiencer',argument_id:'bearer'}]};
+    const events=await renderLexicalOccurrences({nodes:[node,deicticReference('speaker','bearer')],edges:[]},authority,{anchor});
+    // Keep the dictionary's nested binding; use the story's existing entity index.
+    return events.flatMap(e=>e.kind==='deictic_reference'?wrap('role_experiencer',number(experiencer)):[e]);
+  }
   async function propertySound(value,bearer){
     const norm=contextualPropertyNorm(value);
     if(norm)return draft('story_property',wrap('contextual_'+norm,[...wrap('role_bearer',number(bearer)),...await qualityMusic.lexical('MAT:010')]));
     if(value&&typeof value==='object'&&Object.hasOwn(value,'contextual_norm'))throw Error('A contextual property must contain exactly one supported norm.');
     const felt=feltTargets.get(value);
     if(felt){
-      const slot=felt.compoundSlots.experiencer;
-      const node={node_id:'quality',kind:'lexical_occurrence',target_type:'compound',target_id:value,runtime_state:{code:1},
-        compound_bindings:[{slot_path:slot,role:'experiencer',argument_id:'bearer'}]};
-      const events=await renderLexicalOccurrences({nodes:[node,deicticReference('speaker','bearer')],edges:[]},authority,{anchor});
-      // Inside a story the bound reference is the existing numbered entity.
-      // Replace the reference sound in its experiencer role, keeping the dictionary performance.
-      return draft('story_property',events.flatMap(e=>e.kind==='deictic_reference'?wrap('role_experiencer',number(bearer)):[e]));
+      return draft('story_property',await feltSound(value,bearer,1));
     }
     if(typeof value==='string')return draft('story_property',await qualityMusic.lexical(value));
     const entry=plan.adjectives.byId.get(value.local_id);
@@ -75,7 +77,9 @@ export async function scoreStory(plan,authority) {
     return draft('story_property',[...slots,...entry.events]);
   }
   for(const e of plan.events){
-    let body=e.predicate===ERASURE?await scoreErasure(music):await lexical(e.predicate);
+    const felt=feltTargets.has(e.predicate);
+    if(felt&&(e.arguments.length!==1||e.arguments[0].role!=='experiencer'||e.arguments[0].alternatives||e.condition))throw Error('A feeling needs one explicitly bound experiencer.');
+    let body=felt?await feltSound(e.predicate,e.arguments[0].entity,plan.runtime):e.predicate===ERASURE?await scoreErasure(music):await lexical(e.predicate);
     if(e.condition)body.push(...await propertySound(e.condition,e.arguments.find(a=>a.role==='bearer').entity));
     for(const argument of e.arguments){
       const values=[];
@@ -124,7 +128,8 @@ export function describeStory(plan,authority){
 
 // Match the entire nested dictionary sound. The last part is the semantic
 // head and carries the occurrence ending. Qualifying roots have no ending.
-function readWord(node,reader){
+function readWord(node,reader,readFelt){
+  if(readFelt&&[13,15,16,17,19].includes(node?.sound_code))return readFelt(node);
   const operation=readErasure(node,reader);if(operation)return operation;
   const fail=()=>{throw Error('Invalid story vocabulary sound.');};
   function part(n,id,head){
@@ -156,6 +161,14 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
   };
   const entities=[],events=[],relations=[];
   let clock;
+  function readFeltWord(node){
+    const meaning=readFeltConditionTree(node,reader,participant=>{
+      if(participant.marker!=='role_experiencer_open')invalid();
+      const entity=number(participant.children);if(!entities[entity])invalid();return entity;
+    });
+    const target=FELT_CONDITIONS.find(f=>f.key===meaning.predicate);if(!target)invalid();
+    return {id:target.predicate,state:meaning.runtime_state,experiencer:meaning.participants.experiencer};
+  }
   function readProperty(node,bearer){
     if(node?.marker!=='story_property_open'||!node.children.length)invalid();
     const content=node.children,word=content.at(-1);
@@ -224,7 +237,7 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
       while(list.length===1 && (list[0].marker==='story_ability_open'||scopes.has(list[0].marker?.replace(/_open$/,'')))){
         modifiers.push(list[0].marker==='story_ability_open'?'ability':list[0].marker.slice(0,-5));list=list[0].children;
       }
-      const [head,...roles]=list,word=readWord(head,reader);
+      const [head,...roles]=list,word=readWord(head,reader,readFeltWord);
       if(runtime!==null&&runtime!==word.state)invalid();runtime=word.state;
       const stateNode=needsState(word.id)?roles.shift():null;
       if(needsState(word.id)&&!stateNode)invalid();
@@ -249,6 +262,7 @@ export function decodeStoryMidi(bytes,atoms,adjectives) {
         return {role,...member(n.children)};
       });
       if(!storyRoles(word.id).some(signature=>signature.join('/')===args.map(a=>a.role).join('/')))invalid();
+      if(word.experiencer!==undefined&&(args[0].entity!==word.experiencer||args[0].coordination))invalid();
       if(catalog.get(word.id)?.word==='save'&&[args[1],...args[1].alternatives||[]].some(a=>a.entity===args[0].entity))invalid();
       if(word.id===ERASURE&&[args[1],...args[1].alternatives||[]].some(a=>a.properties.some(p=>erasurePropertyNeedsPhase(p,adjectives))))invalid();
       if(catalog.get(word.id)?.word==='put' && [args[1],...args[1].alternatives||[]].some(a=>a.entity===args[0].entity||a.entity===args[2].entity))invalid();

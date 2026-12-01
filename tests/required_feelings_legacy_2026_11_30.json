@@ -1,0 +1,2708 @@
+{
+  "revision": "d51d5792aa3b77e632c063c5b903492fa3a60809",
+  "cases": [
+    {
+      "text": "Nora is happy. [0]",
+      "melody_sha256": "69c1c97275e449c95e574a50be06c69703fd24a71e3078397dd592c3689198f8",
+      "chords_sha256": "1aa2ea079c189a54304ea7c7fbf4974f718540ea14feaa854871d50a09b86c81",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not happy. [0]",
+      "melody_sha256": "a918aaf3e19d37afbc50425d831bb43e410bc8a41b209929db9e6c62dfaa2849",
+      "chords_sha256": "624a1f2699c2d5ff2f842cd85704c0a36d2ba671fd7e924ef6ba1c119624fc7b",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora happy? [0]",
+      "melody_sha256": "4c30b3e80af64abfd2932ff8203c5d4e2bf929014b579f2420a98915929fe0ce",
+      "chords_sha256": "e3d2400e03129f6bc59e6f005d777dd94af02a8b41684d6f6e6cee3b275320c9",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am happy. [0]",
+      "melody_sha256": "1330b77082f0e79654dbca5f7da9e7d6a0a2a159e66468387e2fb1f50e175e7d",
+      "chords_sha256": "93532d449b9ecd634730572a4ffd4f043f7573ea0c99ee9b5d6b488fe1fb9893",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is sad. [0]",
+      "melody_sha256": "ae977d54b623d5270cf9c50ccb727156dd77dd434e08453269485d73d77c2449",
+      "chords_sha256": "5b13e7a3eefd49853f7270b81fae6ccf0fda8c91b403519c7e2ba4417a9ec5a6",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not sad. [0]",
+      "melody_sha256": "a3da109e73def17420bd873791d0cde96aed774ca625c5ffb3afd7e52746c521",
+      "chords_sha256": "94c22ce53a1d326466264b6f9a3493d73c5aee53e576cc92eb836e65458a7cc5",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora sad? [0]",
+      "melody_sha256": "11bfd35f93cfce6d36602ab4e399b3450a00893ecb6b4c66d11b3c5e862864d5",
+      "chords_sha256": "9c6076e76e6c83349b3881193fffa7d5bcf442f3237fe90e305b287b6a596d21",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am sad. [0]",
+      "melody_sha256": "0597b244300f0945f661281d10f1f024cd8cc68c88c0aa933221978e8f569e3d",
+      "chords_sha256": "9754ab83b8082691275ee3e0a7e68822a751fdd5369b62d1225d5a9086d85652",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is hungry. [0]",
+      "melody_sha256": "e676f8333ed464e23a0fcdc50979b4d6097de42650bba20c9d5c1c7c7aef2329",
+      "chords_sha256": "ad4cfd9624bde183dec2f0b1515a85fe230cfeb25a98f4b50e0a0a2151a0f985",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not hungry. [0]",
+      "melody_sha256": "24afd63e168786b96792c0561ce63b2c1156967143697dbe8b74c696ef05502d",
+      "chords_sha256": "6b91a5da7e80a90af2012c0940a391d75ee41b3f1b97fd8ba0a910540c0912d2",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_hunger",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora hungry? [0]",
+      "melody_sha256": "e45a24586dfd5fec3bfe34efbc92c44c073022f492ebe3563676c07e26dfc491",
+      "chords_sha256": "a6731c65d224d8b401c3747af2194958dccef3f25f6cefe2caac742cbb68f09d",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am hungry. [0]",
+      "melody_sha256": "466cc284b3909dc326c7fef492f83abe2eb708a9e374e76f1ef5040b58d61cf5",
+      "chords_sha256": "88f741c1023729f418d1259ff389c01eb74c58314cb3f47a19da960ddbf19c3b",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is thirsty. [0]",
+      "melody_sha256": "2b9dc611da172d344302b600229878b3fe20fad263482a703d5be283a5abad13",
+      "chords_sha256": "54807dcec9703053c9e3dfe93e7a9197021ea3f34b9bc6f18cac6d61bf521eec",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not thirsty. [0]",
+      "melody_sha256": "8220cc475f92ccc7f54985d652117f6241e4a9236548692c18807178414ce032",
+      "chords_sha256": "ea0545531a9c15e969c66e5751fb90f5d32b64d570ed37204ae6c1a967d824d3",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_thirst",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora thirsty? [0]",
+      "melody_sha256": "e6e1e0403f847b3eafe936eebbb5389cdcdb6749b506218eb88be71d73d7fea0",
+      "chords_sha256": "747709ed9f7d40497863c19adb10bfcc38c7af9a0e2e3c3757f912286499fdc7",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am thirsty. [0]",
+      "melody_sha256": "2114e95295620188bbccdd68a0bc99ed3ad9e8250da7a98b00a4c05d03a50deb",
+      "chords_sha256": "4c50a9f0f80e9104ab6c28d36397465f1316686e13a5f097f0700c119f402e5c",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is tired. [0]",
+      "melody_sha256": "4ebaaa78d9016720d0c8d5457271e80c0f585e059a824908a975198215c7ab88",
+      "chords_sha256": "a5168b1c8901cc17b6cbc56c42b5c1e2bb38cc08dffb579a80e3a8f4fb03196e",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not tired. [0]",
+      "melody_sha256": "601df2b4e0b2583bb6c8239e9f45eae2d6d15f9bfe181ef99e8fc1f2661e3623",
+      "chords_sha256": "990b87579dd2e194e04c53aa7a81fc6abd15c518299987d521fe5b78576e4e21",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_fatigue",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora tired? [0]",
+      "melody_sha256": "e9113a09e91d66696d656f644cb6486b10ed823285818ef43e168600caf86736",
+      "chords_sha256": "72d0790ca85eca18ab83c25204d7b87412961bee30db5ba1af76f41450961d09",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am tired. [0]",
+      "melody_sha256": "e4e7a7fbab9c8879a33cb4d9ed84cd8d1a98ffc0a6a09aad90a810fb59c1d7d0",
+      "chords_sha256": "9ae373aa5482b8d4c7821d4fd453689b1035d524b5156d2ba1f64ffdb9ac91de",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 0,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is happy. [1]",
+      "melody_sha256": "0afae82e63de2ba93ba4e7ea80c7da137a0204843db5f029790b5814b7145777",
+      "chords_sha256": "99859183092dc540b0c6cf6c6b1306e848d37306201bd168c3a79e4b6481cd4f",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not happy. [1]",
+      "melody_sha256": "c2a16b719eed2c93362189875ffcf686d1a7bde5e4aa9000978d026b6e63483b",
+      "chords_sha256": "231709dffba1914bf9b0b06e21653fc9d7b9f4ecc7127bf4dd53634aa32a9aa4",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora happy? [1]",
+      "melody_sha256": "9cc62e1426a45111ec7fb7aea5f7d00de07820716e4e58f2c2cc8b11c3816017",
+      "chords_sha256": "cc3b1136e48110dca5c6419827989d5391f4bd3f6593a0990f189d9795b581f6",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am happy. [1]",
+      "melody_sha256": "c51dba86d9b3a3f33b137ae731e3b83bed4f3cdb86165e3c35d7f9e68adc570d",
+      "chords_sha256": "c07ab200292cc1bf765f6bb3d3aa2cbd94918afece40fdf18661fb1f5d19c140",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is sad. [1]",
+      "melody_sha256": "6c8dcb1c9b874d7362a5cd00122f8a1f0c9daa20f9c797939f195ba2e2dc2012",
+      "chords_sha256": "517bdca156b4eb436eb2dbbed4f5da09b60d2935ef5fcf2542b0630cd3feed4f",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not sad. [1]",
+      "melody_sha256": "916cb14279251f87e434c84ed6de3bfa88d46c5d414da35ee7cfca5f10e499aa",
+      "chords_sha256": "a4f85dc6cdcc8aeed65dca5dd6b7d7b1433edd54c118856e14102fd7468ac91c",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora sad? [1]",
+      "melody_sha256": "30518685e79783b237b0c24cadba4bcd747e4515fbf2c94e508195ca98691bfd",
+      "chords_sha256": "c41df93a39cc7048e9e95c210bab91ae8470217f2ee7e3734e2107e448376223",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am sad. [1]",
+      "melody_sha256": "ac1fe93eb523cfd88ccb60ce1ed9a9b04196e39753318cd2f3ee4d7b58680d28",
+      "chords_sha256": "4932e3c780cb2b13d5e86463cc0b65893149cb7b584c96316d7d16ea5a2d4434",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is hungry. [1]",
+      "melody_sha256": "74edf04b5366fafa2b146d868751128902cb8cd6109df640e0245a7949714996",
+      "chords_sha256": "735a27be38775f29e1f2a20164560289220990f9c8c5d9674330f6a6b4cc8105",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not hungry. [1]",
+      "melody_sha256": "d37da1a3e8ee517e58638b690237ffd9ae469a669401044a003528739e3d7217",
+      "chords_sha256": "2c2b0d3ac55d331d8a03c3af61f17a24ca69cb2a9ce7e89635d3b2bbc20aab4e",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_hunger",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora hungry? [1]",
+      "melody_sha256": "d5ba69e977a3a76accc75cf81705c5a12adde3d56536dc8446aff6e97e3e30b0",
+      "chords_sha256": "603888f8bb5f25cf4c11fdde9e4a47fe111fc966f8f461f137f9d3ecbc66c51a",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am hungry. [1]",
+      "melody_sha256": "c64f3f8e738c95706a895ba887a55248e5ea909d7edde4157c9b93c077d7bd50",
+      "chords_sha256": "094b31e3bfbccf19d2289146fc39f672bc5aad98845f993d2313034ac888e674",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is thirsty. [1]",
+      "melody_sha256": "a648e0f33745dc235c7a60afdaf148895636ad613ca58a071cc0c66357d55d02",
+      "chords_sha256": "9ff2483260a1923d401978f6d51170321fedeaa0df268f5a2ee323cee6f3c338",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not thirsty. [1]",
+      "melody_sha256": "054e5448109df9d648ee83f32cf6dfe9b639adc6a0ba3feb6ee3205c385f40fa",
+      "chords_sha256": "724d94aedde6f9bf35b3dcd1c50087512faffb72da099a30a228ae6320dad576",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_thirst",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora thirsty? [1]",
+      "melody_sha256": "a5f460b97f856d69b476e09686ffdf842a65d92fd51d6bb3949b972c36aa3895",
+      "chords_sha256": "b05b8b55cb6a55e7d69da06df54b6e252c5ef05d004496e3e5180a585adaa9c6",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am thirsty. [1]",
+      "melody_sha256": "b5bbd24ade4037ec51ad0fca23a5bfca7b05b01f0ed9f96741eb61b374b44b79",
+      "chords_sha256": "d8ce237caf4c53babe8e1065ec52ceb68700afddf8eb82e1fcb0820a4946eda7",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is tired. [1]",
+      "melody_sha256": "a8b8665b8727d8f2897cfd8f0ed13a47cf2bb1a63dd923c9f0c9a7ea013d8401",
+      "chords_sha256": "6db7b4a82bcc778fb563c8e693f6d057a5c67ba59a2821408454b8a0444d49b4",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not tired. [1]",
+      "melody_sha256": "6f2f5fa4e2d30cb08591ccff8952b48932925ecc26628f33bacec49e1e99bbd8",
+      "chords_sha256": "00724672beb81f9b803e76615a4b61ef224672ad46de91f5475b71fa38b3be63",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_fatigue",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora tired? [1]",
+      "melody_sha256": "3c538034edbd7f257d6104b17f21eb3831c7e89ba55a774de0ef9e958033d367",
+      "chords_sha256": "45849b6881f3c6a2ea637507a9f325707cb0aba4353bc2377474e49ffcf792c8",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am tired. [1]",
+      "melody_sha256": "193c09c4bfb63d4a6df41a4f63ccf3242120bb1a0e14612fc4323b1ff6a86728",
+      "chords_sha256": "b8672e67ae0f694b7f9f592c303ca8e66d30959e5df913f2a3554b18d8b91538",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 1,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is happy. [2]",
+      "melody_sha256": "9bea4668b4c3263034ea2a3f1f76bc9d500aaddd4a82da738cb59d5f99fefa08",
+      "chords_sha256": "d8221ad840429873d921e467fdbba611cc510e0fd010c32899fc2a8d311d91f8",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not happy. [2]",
+      "melody_sha256": "4826f31e7a0bb5aa283a862dff6c6ee937c4568d473b83e278df74421513e8f9",
+      "chords_sha256": "69ffe176dafea1e43255f308de01a96e268c9effde8bd15f32dfd45f5bf0b32f",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora happy? [2]",
+      "melody_sha256": "b88a7d7377e5d20908a961ff715c471cc48d9b4ec3d8af2b47119b43b779e816",
+      "chords_sha256": "5208aaed9575919106be479496c6e98dadce18e1c0156daea0b0d853a7305571",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am happy. [2]",
+      "melody_sha256": "0435c550a4ba010196a1364db2e4233109d5db3800d9bece0a74ed6c1d67b2f0",
+      "chords_sha256": "5a90575b90a279c2b5cb46e505a770ff65837546824de0595a798b5c22ad8204",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "happy_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          13,
+          12,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "glad_or_content_mood",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is sad. [2]",
+      "melody_sha256": "5b74f6889064d678bb8b92c68439cb773345a284b05e37a35ee478742728dccd",
+      "chords_sha256": "248d3c23b6d1c0c9ce0793bbf48bd26301895339f2b4e120313d27ab72adf60d",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not sad. [2]",
+      "melody_sha256": "4f392f1f44b705258ab7e29f653cfd5ed10d526073ee30bef19c6b6b9e640c3b",
+      "chords_sha256": "a21a03917f722a046bd17a862c94609cc93e2e9c6c0531470749836eae23cc3d",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora sad? [2]",
+      "melody_sha256": "e847e233d48d5a043a63ae8f8065441f5dd2fddc507be4afd423d48dc5108444",
+      "chords_sha256": "d1d22bfd69d6aa1db6de53b0d65bdddae270f2765d39bb397fc55c74fe5ec578",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am sad. [2]",
+      "melody_sha256": "86bd35496ec01a750b2b14711326b0effd81ff07a41003b5821b352ffc7f81d9",
+      "chords_sha256": "fd4c100ccc900a94ff265be311902ec338825a3328aab638775a7a4949bdc19c",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "sad_felt_mood",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          19,
+          18,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "sorrow_or_low_spirits",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is hungry. [2]",
+      "melody_sha256": "c706fb8ae96eb6fe4119cb0ae198d29599fa8613716b654d1c3dbd90f63cfc54",
+      "chords_sha256": "19191ff7e846caa9c4d44afa26d572f026508038bd7bfe60c7039a94e25b7204",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not hungry. [2]",
+      "melody_sha256": "15ec8a22195c2bae84b45b339e93f1000e5bc3c3c07400972cbabfed9e936970",
+      "chords_sha256": "6e75a65127ab779f54c18ff439f807624da3a5811200b8bbfb7792659e4c191a",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_hunger",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora hungry? [2]",
+      "melody_sha256": "138c70cdb9679e9246d19eb05f84bb17de4acc8cbec26847a39a4c4c5b32b1ec",
+      "chords_sha256": "64823728effb9243c6b22aa9702455fe770eecac343a13a466585a785a45adc7",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am hungry. [2]",
+      "melody_sha256": "930a1526e77540392a6e77cd07656f1f1bcf5be20d36dde4a5a68f452482803d",
+      "chords_sha256": "d94a2d499eb490f7f31cb4e0b023adae9930eb96682e6030f8c8c04f99036095",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_hunger",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          15,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "food_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is thirsty. [2]",
+      "melody_sha256": "ac9060459bfe10509c65e88aafe729aef3f35d105dc6c92852c3db73f1b730bf",
+      "chords_sha256": "c919683e26e6424921c483f522b04055557d45f1301cc6fe48418e08edc1b233",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not thirsty. [2]",
+      "melody_sha256": "fbbe94b7f27a67f37a6bdef60817db719ab88d42cadbc69f79054e393d1867d8",
+      "chords_sha256": "6351fe09a8c566d781fcb5bec2fa7d5974922ee735b2c7d9afe605c3b392c0b6",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_thirst",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora thirsty? [2]",
+      "melody_sha256": "107867f08bcd4e3439dec656f129dcc933f97935331ef9729f1871447cc4bd67",
+      "chords_sha256": "cea18ae998b733eacb864c926ad1f5ed33f4c25100515aa26f9d6ecdccc7c3f6",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am thirsty. [2]",
+      "melody_sha256": "797ed2f3b06b51af04a7035b053f423b4e2dff8b59c176f4d4e6d34650e61b08",
+      "chords_sha256": "f7f76e932fa3402fa4e63d78e9b722ec3847875f137821fdbbb52b32ad0a6cf1",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_thirst",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          16,
+          14,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "water_directed_bodily_demand",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is tired. [2]",
+      "melody_sha256": "0afbaefe9fd4539abf64c17e5d98016d71fb7b8793b37210827057ea0eb020a0",
+      "chords_sha256": "7cb852de024358eee5398ec0a7d3952901be6cbd89b8745f10acba66939d718d",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Nora is not tired. [2]",
+      "melody_sha256": "3791e76cd2e17bb34c2d247456fbb933570170bc4728ef796d9ffa2db1642260",
+      "chords_sha256": "e5664f533f3206c05213ede1e257f65ffa363b2a9488c50eef71b461d7191117",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [
+          {
+            "operator": "negation"
+          }
+        ],
+        "predicate": "felt_fatigue",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "Is Nora tired? [2]",
+      "melody_sha256": "e5826612431d9b406dff803fd273eff143166030a9d00878293549ec40b305d1",
+      "chords_sha256": "02e19013bc177cbda02a0bc529c525a878614dfd20abddbe692bc06689918801",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "question",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "phonemic",
+            "reference_mode": "name",
+            "phonemes": [
+              "N",
+              "AO",
+              "R",
+              "AE"
+            ],
+            "instance_code": null
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    },
+    {
+      "text": "I am tired. [2]",
+      "melody_sha256": "af9073a3741b6484658bed0431d7c27ab52a34f8e4c4132cc52c81602e477644",
+      "chords_sha256": "9c9e18220929558300a3a8cfe1d316a9210945d4ebbe5f32968bbc5be5e04a8b",
+      "meaning": {
+        "profile": "EZFELT-INVERSE-1",
+        "speech_act": "assertion",
+        "scopes": [],
+        "predicate": "felt_fatigue",
+        "runtime_state": 2,
+        "participants": {
+          "experiencer": {
+            "kind": "deictic",
+            "role": "speaker"
+          }
+        },
+        "convention_codes": [
+          17,
+          11
+        ],
+        "meaning": {
+          "consciously_felt_self_condition": true,
+          "focal_self_is_bound_experiencer": true,
+          "quality": "physical_or_mental_weariness",
+          "measured_physiological_deficit_asserted": false,
+          "care_behavior_asserted": false,
+          "intended_action_asserted": false,
+          "sleep_or_dormancy_asserted": false,
+          "damage_asserted": false
+        },
+        "limitations": [
+          "The felt predicate remains inside the recovered scope and speech act; negation, questions and future scope do not assert it presently holds.",
+          "The subjective state does not diagnose a physical deficit, illness or objectively unavailable capacity.",
+          "Specific figurative, evaluative and object-directed senses require other conventions.",
+          "This bounded MIDI inverse does not recover original spelling, external identity, general discourse or arbitrary recorded audio."
+        ]
+      }
+    }
+  ]
+}
