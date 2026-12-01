@@ -24,6 +24,8 @@ export function validContextualPairBinding({events,relations,act,entityCount,plu
   if(entityCount!==1||!plural||owner!==null||restrictionMode!=='nominal_class'||
       !['assertion','question'].includes(act)||events.length!==1||relations.length)return false;
   const e=events[0],a=e.arguments[0];
-  return e.quantifier==='all'&&!e.condition&&e.arguments.length===1&&a.entity===0&&
+  const continuing=e.predicate==='CMP:ec3a1fad0ed828279e948372';
+  if(continuing!==!!e.condition||continuing&&a?.role!=='bearer')return false;
+  return e.quantifier==='all'&&e.arguments.length===1&&a.entity===0&&
     a.properties.length===0&&!a.alternatives&&!a.coordination;
 }

@@ -1,0 +1,3033 @@
+{
+  "revision": "b1778000a493b1e85cdc99c425d974ea23895553",
+  "frames": [
+    {
+      "marker": "speaker_group_open",
+      "path": [
+        0,
+        -23,
+        8,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "speaker_group_close",
+      "path": [
+        0,
+        23,
+        8,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "present_perfect_open",
+      "path": [
+        0,
+        -23,
+        9,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "present_perfect_close",
+      "path": [
+        0,
+        23,
+        9,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "erase_stored_object_open",
+      "path": [
+        0,
+        -23,
+        10,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "erase_stored_object_close",
+      "path": [
+        0,
+        23,
+        10,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "dictionary_clause_open",
+      "path": [
+        0,
+        -23,
+        11,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "dictionary_clause_close",
+      "path": [
+        0,
+        23,
+        11,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "indefinite_singular_open",
+      "path": [
+        0,
+        -23,
+        12,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "indefinite_singular_close",
+      "path": [
+        0,
+        23,
+        12,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_open",
+      "path": [
+        0,
+        -23,
+        13,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_close",
+      "path": [
+        0,
+        23,
+        13,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_entity_open",
+      "path": [
+        0,
+        -23,
+        14,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_entity_close",
+      "path": [
+        0,
+        23,
+        14,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_event_open",
+      "path": [
+        0,
+        -23,
+        15,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_event_close",
+      "path": [
+        0,
+        23,
+        15,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_before_open",
+      "path": [
+        0,
+        -23,
+        16,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_before_close",
+      "path": [
+        0,
+        23,
+        16,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_together_open",
+      "path": [
+        0,
+        -23,
+        17,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_together_close",
+      "path": [
+        0,
+        23,
+        17,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_property_open",
+      "path": [
+        0,
+        -23,
+        18,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_property_close",
+      "path": [
+        0,
+        23,
+        18,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_plural_open",
+      "path": [
+        0,
+        -23,
+        19,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_plural_close",
+      "path": [
+        0,
+        23,
+        19,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_owner_open",
+      "path": [
+        0,
+        -23,
+        20,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_owner_close",
+      "path": [
+        0,
+        23,
+        20,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_few_open",
+      "path": [
+        0,
+        -23,
+        21,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_few_close",
+      "path": [
+        0,
+        23,
+        21,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_contextual_set_open",
+      "path": [
+        0,
+        -23,
+        22,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_contextual_set_close",
+      "path": [
+        0,
+        23,
+        22,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_people_set_open",
+      "path": [
+        0,
+        -23,
+        23,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_people_set_close",
+      "path": [
+        0,
+        23,
+        23,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_things_set_open",
+      "path": [
+        0,
+        -23,
+        24,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_things_set_close",
+      "path": [
+        0,
+        23,
+        24,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_indefinite_plural_open",
+      "path": [
+        0,
+        -23,
+        25,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_indefinite_plural_close",
+      "path": [
+        0,
+        23,
+        25,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_ability_open",
+      "path": [
+        0,
+        -23,
+        26,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_ability_close",
+      "path": [
+        0,
+        23,
+        26,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "value_knowledge_open",
+      "path": [
+        0,
+        -23,
+        27,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "value_knowledge_close",
+      "path": [
+        0,
+        23,
+        27,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "value_wanted_open",
+      "path": [
+        0,
+        -23,
+        28,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "value_wanted_close",
+      "path": [
+        0,
+        23,
+        28,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "value_additional_open",
+      "path": [
+        0,
+        -23,
+        29,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "value_additional_close",
+      "path": [
+        0,
+        23,
+        29,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "value_then_open",
+      "path": [
+        0,
+        -23,
+        30,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "value_then_close",
+      "path": [
+        0,
+        23,
+        30,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_contextual_pair_open",
+      "path": [
+        0,
+        -23,
+        31,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_contextual_pair_close",
+      "path": [
+        0,
+        23,
+        31,
+        23,
+        0
+      ]
+    },
+    {
+      "marker": "story_until_open",
+      "path": [
+        0,
+        -23,
+        32,
+        -23,
+        0
+      ]
+    },
+    {
+      "marker": "story_until_close",
+      "path": [
+        0,
+        23,
+        32,
+        23,
+        0
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "text": "Both workers waited. [0]",
+      "answers": {},
+      "melody_sha256": "4d997fee68f89caa0231d14d336f2aa751ee867d1ed86632dce15470377c8c51",
+      "chords_sha256": "10dc654ac7995f8410a1ea71396787e4a1db1e587cd3e2c73c1b4bca819426b4",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers waited. [1]",
+      "answers": {},
+      "melody_sha256": "b437f1cff8c7f1586ddfe06ae9396ccac126c4188398c2bbda3d225a2bf92b22",
+      "chords_sha256": "bdb03171b4efd75afd42ecbfce9700efa22598d6d999fddab7a13a552cec12a6",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers waited. [2]",
+      "answers": {},
+      "melody_sha256": "5474f631f31d40ed5dd09272ab35c29c0a1cd43e1594e9a463befcedf1ea6ae8",
+      "chords_sha256": "49241c53ccf15a9f414ee23bd6c8e8412ba34b046109f2d6e2094620de60d0ff",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Not both workers waited. [0]",
+      "answers": {},
+      "melody_sha256": "b5699513602b055ebfb6e0aa137ad5137d82e40f0008a80b4433962a6a849c47",
+      "chords_sha256": "84f32a25a98419e352c5cacd1981274a905314510e1784603aab6711e2e7d4e6",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Not both workers waited. [1]",
+      "answers": {},
+      "melody_sha256": "e88c47ddbdb333145ecc13fa68afb4973967170ba202cf6ad61f866f7b194cec",
+      "chords_sha256": "3b17d6e361fe28f435181c951da44892f7e5d718bc450147fae0ae9b2f740568",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Not both workers waited. [2]",
+      "answers": {},
+      "melody_sha256": "9a2a7b0d483642ea0fe900e3a42a7bb5c4c2625bb901e85a0c8aa31f4015228d",
+      "chords_sha256": "fe07566a9ab11b2d1fab4bfc92631b9bb8fd13074ccdeecbcff95fb4a2e482bf",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": true
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers did not wait. [0]",
+      "answers": {
+        "quantityScope0": "each"
+      },
+      "melody_sha256": "f18837a2572fc769d5d4568db40b4d011801c3c74a771083d3c175fbee7f6d5a",
+      "chords_sha256": "1a77bdeef76ed2b8198dcd6e24498861fa84067a165f86b91f4bf5da96162b22",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers did not wait. [1]",
+      "answers": {
+        "quantityScope0": "each"
+      },
+      "melody_sha256": "1f6b601c92ba91bfbca60d68f046fba6702b0ef54ac63a6ea75c2f102618607f",
+      "chords_sha256": "6ba8f74d609c561ff06e823d52db3d6e63e1ee2d50228e77c3e0637c33491e78",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers did not wait. [2]",
+      "answers": {
+        "quantityScope0": "each"
+      },
+      "melody_sha256": "73effdc3a6b0f5b7bf9331c5b29f332964067a395e972e2cf1b16ba06e000013",
+      "chords_sha256": "91e1fb767238cfb31474e4e5e6e1b8d1a53b50c22263d20a589cac0fabd7fe9a",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both children were angry. [0]",
+      "answers": {},
+      "melody_sha256": "2b8c57534446fa37fc70f381d37f4d3671fda38a4333bd57763ab7b120e71154",
+      "chords_sha256": "3a382e1d0a087d0c8be3ad34121dd1db1bea6841816f8fda571bd22810ba2722",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "CH",
+                  "IH",
+                  "L",
+                  "D"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cb08e472d5553618f3c93a4b",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both children were angry. [1]",
+      "answers": {},
+      "melody_sha256": "39a42687e8b77dc5f064f8cd0cd547f285dee6330f4fe026e3847d02fc61fe20",
+      "chords_sha256": "b205366d28bb841b038b6b6c34899f84cce3573670356fd4a81dc5f423b8d45d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "CH",
+                  "IH",
+                  "L",
+                  "D"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cb08e472d5553618f3c93a4b",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both children were angry. [2]",
+      "answers": {},
+      "melody_sha256": "8388750a6da0eff2bdd993e7b0c4af731a920dc1a613a8fd85243289526b06b2",
+      "chords_sha256": "ffe73f5b9b0edac2944b708344dd760dcd2814b3f32f0b5f6036c5ab022fe5cc",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "CH",
+                  "IH",
+                  "L",
+                  "D"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cb08e472d5553618f3c93a4b",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Were both children afraid? [0]",
+      "answers": {},
+      "melody_sha256": "4987452acbef0369972762feb270300b4f7ab17d6dc565365e3f54d7ba4c5f28",
+      "chords_sha256": "0c2ac5e1148730b2ceaf34535a023e4e23d802c1c9aa98613046fe604d65a81c",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "CH",
+                  "IH",
+                  "L",
+                  "D"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "question"
+      }
+    },
+    {
+      "text": "Were both children afraid? [1]",
+      "answers": {},
+      "melody_sha256": "9d3d5d5716d0fd1c78cb2435bd7b7793e3b8111a695cd5d8f44c2cacaba3bb4e",
+      "chords_sha256": "9e5547b4b756c3ddf7422acda18773aee321442a9ddd2342e69d0a9c572d5e3d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "CH",
+                  "IH",
+                  "L",
+                  "D"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "question"
+      }
+    },
+    {
+      "text": "Were both children afraid? [2]",
+      "answers": {},
+      "melody_sha256": "5ee134a767399f3946bda9ad298d736044be7002299d8e111998acf0746ec83e",
+      "chords_sha256": "d287518806dc85169f42a73ba276f550b6e6581b270e1533f6e4ef8502eb5625",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "CH",
+                  "IH",
+                  "L",
+                  "D"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "question"
+      }
+    },
+    {
+      "text": "Both gates were closed. [0]",
+      "answers": {},
+      "melody_sha256": "5c959f61ebb5a350fe6aec9f538824192ceb4f96eb5d00a4d40aed54bb5ed60f",
+      "chords_sha256": "068237fedcf606087d87dad6621e0923647eb448e7c5cd8f2405092784ff1474",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "G",
+                  "AE",
+                  "T"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:82a697e83c845e4a7b38b53e",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both gates were closed. [1]",
+      "answers": {},
+      "melody_sha256": "ac0cb1c650dce32661ccc4a9c16fa3fc6b152bd4f9e1afafed7df79d18af7656",
+      "chords_sha256": "b7c6cdb995b215c2c63159dd9c87c4d65afa1dcf8f0fface85bdc5fd30cfd3a0",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "G",
+                  "AE",
+                  "T"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:82a697e83c845e4a7b38b53e",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both gates were closed. [2]",
+      "answers": {},
+      "melody_sha256": "8ebe69dee8cecb796a5c5cd6c570f2315a575aa691a5d07c8132b4093c90feca",
+      "chords_sha256": "e9c267cdbacc75bf0e8e72086c8d3061d29e0623acacc62d5373156b9e326fb4",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "G",
+                  "AE",
+                  "T"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:82a697e83c845e4a7b38b53e",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers must wait. [0]",
+      "answers": {
+        "requirement0": "obligated"
+      },
+      "melody_sha256": "857223a585d3a8b8bc53f7180b6f0176c8cae67bb6c825d965b7dcca4745770c",
+      "chords_sha256": "83ca55bb350872e3c28c5c8600a2bf18016a164a74f60630e388829aa040109b",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers must wait. [1]",
+      "answers": {
+        "requirement0": "obligated"
+      },
+      "melody_sha256": "87d9c45a12796d70d343ddb74173d81d655174024d68a27c25158bd3e47d646a",
+      "chords_sha256": "e44e6d5e269b91802dac8c2de34ab40342153b00a29b4da235e8f9214379dd81",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Both workers must wait. [2]",
+      "answers": {
+        "requirement0": "obligated"
+      },
+      "melody_sha256": "a540962f0a959bb863dbe749e56b842cbafcf08670317762afa502fb7358848d",
+      "chords_sha256": "028dddae6ee83615e69dd785937ad6deb09c43fcc70dc283b6107cbe1b5c95ec",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "contextual_pair",
+              "cardinality": "2",
+              "restriction": {
+                "kind": "phonemic",
+                "reference_mode": "nominal_class",
+                "phonemes": [
+                  "W",
+                  "AO",
+                  "R",
+                  "K",
+                  "ER",
+                  "S"
+                ],
+                "instance_code": null
+              }
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker waited. [0]",
+      "answers": {},
+      "melody_sha256": "e42a3be0a46c020dadbf859d4ce845849b9892c2aa2aa8810a16a3bebb0deb61",
+      "chords_sha256": "39e08b51e3e9e5a17aaac9e429bf3fb10a092451886aa9b5c88cb4aafd68ddb4",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker waited. [1]",
+      "answers": {},
+      "melody_sha256": "cd879a15739489662b50722e214a3be470b0c55e176ea7ddae98c5fb030e686d",
+      "chords_sha256": "b4777d997b232977518c8fe34c355fd0d5bf2caabb557439ec2b653a69d6e36d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every worker waited. [2]",
+      "answers": {},
+      "melody_sha256": "bb78feb43692d0d19f75d7f4adf96d73b5d8c2336aea9dd9ce20a6fd7bb16761",
+      "chords_sha256": "2736287579e6ee07baafabff1c6c3cadc985bfd71197811cafa0d0c197ccd870",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly two workers waited. [0]",
+      "answers": {},
+      "melody_sha256": "9bad006268f5104fd5b80224b7414d0aefe8671c17bf9ae53cf728fdc760ab18",
+      "chords_sha256": "f9826f76f531cc45350facde134c8bfa460ed2a0f9c9c653bc178a4e4a0d2bbc",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": {
+              "kind": "exact",
+              "value": "2"
+            },
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly two workers waited. [1]",
+      "answers": {},
+      "melody_sha256": "889e41f9bd611806cfee9e175899f96e889458322c5d20600a813dde7393f390",
+      "chords_sha256": "e618abe376c849f55b5e16adf5f6940740df9a46429ef852ba1fb7f0d86c8d67",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": {
+              "kind": "exact",
+              "value": "2"
+            },
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly two workers waited. [2]",
+      "answers": {},
+      "melody_sha256": "cee4733d393d98dedc7884f32d0c83d75620fd5cc9c2bb5011edee8b1206b8d7",
+      "chords_sha256": "aa0b6606922494a12b29aa7a999bb5471aca1939d8e17286072911f8744bab8c",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": {
+              "kind": "exact",
+              "value": "2"
+            },
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora kept the hatch closed until Mira arrived. [0]",
+      "answers": {},
+      "melody_sha256": "c8236ec95c713e06abe84771369aa54ef29845916f471b263d33a2d1f100117c",
+      "chords_sha256": "a04d1b7a18024e2a0ef69e826296cdf4d3e25c1dcdf8ecdb3da49625d116f56e",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "HH",
+                "AE",
+                "CH"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cac584a394535e4912c75b5a",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "bearer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          },
+          {
+            "predicate": "MOV:110",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "until",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora kept the hatch closed until Mira arrived. [1]",
+      "answers": {},
+      "melody_sha256": "2edcf39d0db26bb9c7adc98a53bb21bbc8cf61f73d6df32892dd5e28f8d7455b",
+      "chords_sha256": "cb41bfba0271ba32160157c0eaa0f233dd7b215ffa8b9b7450fff60e2f66ab13",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "HH",
+                "AE",
+                "CH"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cac584a394535e4912c75b5a",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "bearer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          },
+          {
+            "predicate": "MOV:110",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "until",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora kept the hatch closed until Mira arrived. [2]",
+      "answers": {},
+      "melody_sha256": "568912e4ca772b0af33703b7b0f9a7e6953a3295cdffac33199fac77b6cf65e7",
+      "chords_sha256": "ed538462eb6773a13646a411766f82a8e3c8728a69a1ed4e8c8dfd8569843db9",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "HH",
+                "AE",
+                "CH"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cac584a394535e4912c75b5a",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "bearer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          },
+          {
+            "predicate": "MOV:110",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "until",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora waited until Mira copied the file. [0]",
+      "answers": {},
+      "melody_sha256": "035018e15df5735becc4a18a34723a0e08611c60f55527707269c22c29d8b798",
+      "chords_sha256": "4fdb7ea00aacfe309f68dc3cddf0a4c2f4d52d64d1acda153ad360430ec150db",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "F",
+                "IH",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "CMP:9ea919967152aa85bc1c7169",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 1,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "until",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora waited until Mira copied the file. [1]",
+      "answers": {},
+      "melody_sha256": "ce40231e457d9e744f1ec3a4dd919560d14f4593992ccf63928ff4d415acf57b",
+      "chords_sha256": "24efb63ac94da8aa81b41a4cfbcb524c76449e945fa4c6cdebc8996be08c60ca",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "F",
+                "IH",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "CMP:9ea919967152aa85bc1c7169",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 1,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "until",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora waited until Mira copied the file. [2]",
+      "answers": {},
+      "melody_sha256": "23f0a9bd5b663ded9c4e67ea47f4415b191ee7c2d25cfd920e2aa2e13f000a6f",
+      "chords_sha256": "5770002f6afdab7b26770ba5552758b07d06ba24ffefa0d123e384af57a6eaf5",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "F",
+                "IH",
+                "L"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "CMP:9ea919967152aa85bc1c7169",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 1,
+                "properties": []
+              },
+              {
+                "role": "target",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "until",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The gate stayed closed. [0]",
+      "answers": {},
+      "melody_sha256": "d1d406cb68e5b677e5f8eb70ac7aecdf4ebb255408fcb514000e33d3d8e521e8",
+      "chords_sha256": "e09c9bf12b7d96ffcf1aa1060744b2fe0130189033cb3016edccbbf5920fc726",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "G",
+                "AE",
+                "T"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The gate stayed closed. [1]",
+      "answers": {},
+      "melody_sha256": "ac1b9446a9fbadfed7fce3a21ea965a852c5e3404dcd556ededffe5cff8d6e85",
+      "chords_sha256": "f3b29134ba641265ce7927d1d6d35c60d7ca5f4610c97badc1d9ae5dc4736e43",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "G",
+                "AE",
+                "T"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The gate stayed closed. [2]",
+      "answers": {},
+      "melody_sha256": "bf0e4906368ed9a141afcf77e45e34008bd4cb18f9e869acd428238a2535f403",
+      "chords_sha256": "5db6cf0fc42bf7d3501ee18993a5301c8839e4bd79e7bfcffc3ef7eee7c97b8f",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "G",
+                "AE",
+                "T"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:82a697e83c845e4a7b38b53e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora kept the gate cold. [0]",
+      "answers": {
+        "condition0": "physical"
+      },
+      "melody_sha256": "bcef7e195f869aafc54cc0ad3b9ede4e22ce9b62d0498b2d23993dc49de58180",
+      "chords_sha256": "869fc654bd0bdd7c5035d57e727d6fd331b30c9b169270fcc14393408a8e9574",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "G",
+                "AE",
+                "T"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cac584a394535e4912c75b5a",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "bearer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "cold"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora kept the gate cold. [1]",
+      "answers": {
+        "condition0": "physical"
+      },
+      "melody_sha256": "4be47fa7ba64e1cdf1331d8d142505fd63c087e964d733ca831a4c18f202971f",
+      "chords_sha256": "32db6c2c3ce96ebbc2807233eae138098c3d56707dd1a0164f4bf5741b6e5fba",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "G",
+                "AE",
+                "T"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cac584a394535e4912c75b5a",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "bearer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "cold"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora kept the gate cold. [2]",
+      "answers": {
+        "condition0": "physical"
+      },
+      "melody_sha256": "f5259de8143c267cef72ace2efe841b3ba6694f3b16433e3568196092ab59784",
+      "chords_sha256": "78bbab6b1f44e0db55d35633547bfcaf434dadcd917966c32bfaa02a1e53e295",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "G",
+                "AE",
+                "T"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:cac584a394535e4912c75b5a",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "bearer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": {
+              "contextual_norm": "cold"
+            }
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is still angry. [0]",
+      "answers": {
+        "continuation0": "continued"
+      },
+      "melody_sha256": "979bf9b0c90fa9d1fdeb8671265b951df09909a00703bbc02c5f40d2294292c0",
+      "chords_sha256": "9c3dabb1a98ae09f9c6e7b3432aad638de844f4e414659bc75b3a1e7012c0e3b",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:cb08e472d5553618f3c93a4b"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is still angry. [1]",
+      "answers": {
+        "continuation0": "continued"
+      },
+      "melody_sha256": "9864a1c025e7c1286a0b8ef28f8cbf2cb822dc41b80c8c2e9609770b80c2deb9",
+      "chords_sha256": "270aade12bf4bb575b0a670c75faf8c9d2d1f34bbf06443d4812f20f1e5e8f84",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:cb08e472d5553618f3c93a4b"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is still angry. [2]",
+      "answers": {
+        "continuation0": "continued"
+      },
+      "melody_sha256": "1be4105f4f80d8cfd7e3e331e7493ce47948791c8803ea7c339a005a29335506",
+      "chords_sha256": "88f62d32d4453805c11da33a6af2ee6ec9ce0311d66f393e753dd78d3b42b00a",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:cb08e472d5553618f3c93a4b"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import {ANGER_CONDITIONS,CAUSED_ANGER} from './anger_conditions.mjs?v=anger-cond
 import {causedFeelingById} from './caused_felt_conditions.mjs?v=anger-conditions-1';
 import {FEAR_CONDITIONS,CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
 import {countedStorySubject,countedStoryChoice} from './story_cardinality.mjs?v=counted-stories-1';
-import {contextualPairSubject} from './story_contextual_pairs.mjs?v=contextual-pairs-1';
+import {contextualPairSubject,validContextualPairBinding} from './story_contextual_pairs.mjs?v=pair-continuation-1';
 import {validBoundedUntil,boundedUntilGuidance} from './story_until.mjs?v=bounded-until-1';
 import {reducedTemporalClause,reducedTemporalMeaning} from './reduced_temporal.mjs?v=reduced-temporal-1';
 import {passiveClause} from './story_passives.mjs?v=anger-conditions-1';
@@ -436,9 +436,12 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       if(quantified?.countedStory&&(act!=='assertion'||object||state||passive||recipient||placement||
           readings.some(r=>r.roles.length!==1||!r.specific||Object.values(feltProperties).includes(r.root))))return {unsupported:true,
         reason:'This counted construction currently needs one reviewed unary predicate and one class of members. Additional roles, nested feeling bindings and personal predicates need more binding grammar.'};
-      if(quantified?.contextualPair&&(!['assertion','question'].includes(act)||object||state||passive||recipient||placement||
+      if(quantified?.contextualPair&&(!['assertion','question'].includes(act)||object||passive||recipient||placement||
           readings.some(r=>r.roles.length!==1||!r.specific)))return {unsupported:true,
-        reason:'This contextual pair currently needs one reviewed predicate applying separately to each member. Additional roles, maintained conditions and personal predicates need more binding grammar.'};
+        reason:'This contextual pair currently needs one reviewed predicate applying separately to each member. Additional participants and personal predicates need more binding grammar.'};
+      const pairedQuality=quantified?.contextualPair&&state&&adjectives?.byId.get(state.condition.root);
+      if(pairedQuality&&(pairedQuality.unavailable||pairedQuality.slots.length!==1||!pairedQuality.slots[0].bearer))return {unsupported:true,
+        reason:'This pair condition needs a definition whose only independent participant is the member being described. Additional participants are not silently shared between both members.'};
       // A modal or negative governing a coordinated verb phrase needs a group scope.
       if(inherited && clauses.at(-1).readings.some(r=>r.scopes.some(s=>s!=='time_before_speech')))return null;
       if (link) {
@@ -822,5 +825,11 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
   }
   const plan={entities,events,relations:grammar.relations,runtime:grammar.runtime,act:grammar.act,notes,...(adjectives?{adjectives}:{})};
   if(plan.relations.some(r=>r.kind==='until')&&!validBoundedUntil(plan))return {unsupported:true,reason:boundedUntilGuidance};
+  if(entities.some(e=>e.contextualPair)){
+    const e=entities[0];
+    if(!validContextualPairBinding({events,relations:plan.relations,act:plan.act,entityCount:entities.length,
+      plural:e.plural,owner:e.owner,restrictionMode:e.referenceKind}))return {unsupported:true,
+      reason:'This contextual pair needs one predicate applying to each member, with any continuing state bound to that same member. Additional participants and linked clauses are not supported yet.'};
+  }
   return plan;
 }

@@ -1,6 +1,6 @@
 import {FELT_CONDITIONS} from './felt_conditions.mjs?v=anger-conditions-1';
 import {validStoryCardinality} from './story_cardinality.mjs?v=counted-stories-1';
-import {validContextualPairBinding} from './story_contextual_pairs.mjs?v=contextual-pairs-1';
+import {validContextualPairBinding} from './story_contextual_pairs.mjs?v=pair-continuation-1';
 import {validBoundedUntil} from './story_until.mjs?v=bounded-until-1';
 import {quantifiedMusicEvent} from './quantified_music.mjs';
 import {causedFeelingById,causedFeelingByCode} from './caused_felt_conditions.mjs?v=anger-conditions-1';
@@ -18,7 +18,7 @@ import {informationMusic} from './information_music.mjs?v=bounded-until-1';
 import {strictSemanticReader} from './strict_semantic_reader.mjs?v=bounded-until-1';
 import {midiFromFormal,midiFromScheduledEvents} from './engine.mjs?v=bounded-until-1';
 import {storyWords,storyDependencies} from './story_words.mjs?v=information-storage-1';
-import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=bounded-until-1';
+import {storyRoles,storyPropertyIds,needsState} from './story_readings.mjs?v=pair-continuation-1';
 import {ERASURE,erasureLabel,scoreErasure,readErasure,erasurePropertyNeedsPhase} from './information_operations.mjs?v=information-storage-1';
 import {containerAction,containerPropertyNeedsPhase} from './container_actions.mjs?v=information-storage-1';
 import {contextualProperty,contextualPropertyNorm,contextualPropertyLabel} from './story_contextual_properties.mjs?v=contextual-modifiers-1';

@@ -1,7 +1,7 @@
-import {resolveObjectDesireInput} from './object_desire.mjs?v=bounded-until-1';
+import {resolveObjectDesireInput} from './object_desire.mjs?v=pair-continuation-1';
 import {composeDesiredOwnership} from './desired_ownership.mjs?v=bounded-until-1';
 import {midiFromDesiredOwnership} from './desired_ownership_music.mjs?v=bounded-until-1';
-import {decodeSupportedMeaningWithDrafts} from './semantic_music_dispatch.mjs?v=bounded-until-1';
+import {decodeSupportedMeaningWithDrafts} from './semantic_music_dispatch.mjs?v=pair-continuation-1';
 import {encodeName} from './names.mjs';
 // Ownership is explicitly selected, never inferred from wanting an object.
 export async function composeObjectDesiredOwnership(input,authority,{allowDraft=false,desiredProposition,framework}={}){
