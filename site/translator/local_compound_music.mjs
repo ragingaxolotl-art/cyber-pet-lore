@@ -1,7 +1,7 @@
-import {prepareLocalCompoundPerformance} from './local_compound_performance.mjs?v=width-comparison-1';
+import {prepareLocalCompoundPerformance} from './local_compound_performance.mjs?v=anger-conditions-1';
 import {grammarMarker} from './scheduler.mjs?v=width-comparison-1';
-import {midiFromScheduledEvents} from './engine.mjs?v=width-comparison-1';
-import {validateLocalCompounds} from './local_compounds.mjs?v=width-comparison-1';
+import {midiFromScheduledEvents} from './engine.mjs?v=anger-conditions-1';
+import {validateLocalCompounds} from './local_compounds.mjs?v=anger-conditions-1';
 // Local-only namespace ±39/19. The portable registry supplies definitions.
 // 48-bit identifiers are checked for collisions across that registry.
 export function localCompoundFrame(id,relation,side,anchor=60){

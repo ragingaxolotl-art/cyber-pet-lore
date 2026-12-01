@@ -1,10 +1,10 @@
 // Knowing the identity of a wanted value is an embedded open question. The existing
 // polar-knowledge foundation selects a yes/no answer and cannot express this binding.
 import {expandNegativeContractions} from './contractions.mjs';
-import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=width-comparison-1';
-import {informationMusic} from './information_music.mjs?v=width-comparison-1';
-import {midiFromScheduledEvents} from './engine.mjs?v=width-comparison-1';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=width-comparison-1';
+import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=anger-conditions-1';
+import {informationMusic} from './information_music.mjs?v=anger-conditions-1';
+import {midiFromScheduledEvents} from './engine.mjs?v=anger-conditions-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
 import {describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
 
 const nominal='(I|we|you|they|she|he|it|(?:the|this|that) [a-z]+|[A-Z][a-z]+|"[^"]+")';

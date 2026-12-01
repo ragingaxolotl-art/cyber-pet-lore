@@ -1,8 +1,8 @@
-import {savedQualityLabel} from './story_saved_adjectives.mjs?v=width-comparison-1';
-import {expandChordMidi} from './compact_chords.mjs?v=width-comparison-1';
-import {decodeSupportedMeaningWithDrafts} from './semantic_music_dispatch.mjs?v=width-comparison-1';
+import {savedQualityLabel} from './story_saved_adjectives.mjs?v=anger-conditions-1';
+import {expandChordMidi} from './compact_chords.mjs?v=anger-conditions-1';
+import {decodeSupportedMeaningWithDrafts} from './semantic_music_dispatch.mjs?v=anger-conditions-1';
 import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
-import {feltProperties} from './story_qualities.mjs?v=fear-conditions-1';
+import {feltProperties} from './story_qualities.mjs?v=anger-conditions-1';
 import {storyWords} from './story_words.mjs?v=information-storage-1';
 import {contextualPropertyLabel} from './story_contextual_properties.mjs?v=contextual-modifiers-1';
 

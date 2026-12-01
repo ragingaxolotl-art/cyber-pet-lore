@@ -1,4 +1,5 @@
 // Generated reviewed surface routes; root definitions and sounds are unchanged.
+import {ANGER_CONDITIONS} from './anger_conditions.mjs?v=anger-conditions-1';
 import {FEAR_CONDITIONS} from './fear_conditions.mjs?v=fear-conditions-1';
 const EARLIER_FELT_CONDITIONS = [
   {
@@ -77,4 +78,4 @@ const EARLIER_FELT_CONDITIONS = [
   }
 ];
 
-export const FELT_CONDITIONS = [...EARLIER_FELT_CONDITIONS,...FEAR_CONDITIONS];
+export const FELT_CONDITIONS = [...EARLIER_FELT_CONDITIONS,...FEAR_CONDITIONS,...ANGER_CONDITIONS];

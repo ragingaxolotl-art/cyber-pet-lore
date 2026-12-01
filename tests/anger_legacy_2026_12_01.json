@@ -1,0 +1,4169 @@
+{
+  "source_revision": "59c34b31a763add393e0c0c29760c908ea8dc6ff",
+  "cases": [
+    {
+      "text": "Nora frightened Mira. [0]",
+      "answers": {},
+      "melody_sha256": "739a0c7677d60a552a3e5560b04a6baa074c29af166f7733a703a1effdddf1fc",
+      "chords_sha256": "0fa3b4cab7249f4b4e33449d77219ace06a89a421891909e8be430c39542e1bf",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora frightened Mira. [1]",
+      "answers": {},
+      "melody_sha256": "d0b279a6d8a2a0113d344f60fc5dda1a708b517f466b8ae9776912116357e0ba",
+      "chords_sha256": "a23102b21bcc04e7f2ec99ed20f633b122c3ba862a0e2f9b7aa782c5e050bb19",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora frightened Mira. [2]",
+      "answers": {},
+      "melody_sha256": "b661d445381d1eb5f1b8bfe210e2671329d98da0594da9b6f9ef386878db8248",
+      "chords_sha256": "b32ec2ce0867d476ef756ec7d2a82a86da9a342b57e0ae14fbd9701806d05d01",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Mira frightens Nora. [0]",
+      "answers": {},
+      "melody_sha256": "bcd4f2785771cae5e9ba738b784755837be51b9b1687148f64e2b1c467501d22",
+      "chords_sha256": "f911854b5484b4473ae810dbccaca1e1fc52d8e44e8c8ac96e1c8c39a6580754",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Mira frightens Nora. [1]",
+      "answers": {},
+      "melody_sha256": "09c4798ffaeff7d5dad9521da3919ec59bc998ae744c3eb28e367ff4eb123305",
+      "chords_sha256": "69e5e074839e7057db26220d23181e8e02d1a785f17ac589a2b4403931f4ce9f",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Mira frightens Nora. [2]",
+      "answers": {},
+      "melody_sha256": "55e9de848adaed6768de97b5c5508362953f7601fd40dd264e5fafabfb7b4c0a",
+      "chords_sha256": "514cfa71ad2c00eaa3df66583eeece8a975f4db9c6d0d498a2269c560044b207",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora was frightened by Mira. [0]",
+      "answers": {},
+      "melody_sha256": "1fecd18c738e3c130cdec4b9e28f20bdf63e409a5f6b574d706760de59f12004",
+      "chords_sha256": "e96690829702cf77830d9e1308c4f0f541dd1afdf71090c8a1185fed41327692",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 1,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora was frightened by Mira. [1]",
+      "answers": {},
+      "melody_sha256": "5c07a863bee817b8dbcb15c131ec68b9353ccfc0874940682db98d158ea5b276",
+      "chords_sha256": "a261c4c2a12dfa08bc61d3a7643e62c5fae22cbe765f92c15b0c0d2a1215041c",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 1,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora was frightened by Mira. [2]",
+      "answers": {},
+      "melody_sha256": "a6fc6e59c85112021e752d25f51b9e68a17bf559a47b132f3d31956eced0defc",
+      "chords_sha256": "b8ad2ef0d0af0427c315dd070a189c25ba8ce03f9db48f0f83209cfaaa4a44b1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 1,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora did not scare Mira. [0]",
+      "answers": {},
+      "melody_sha256": "611a89469969f60cc5ed60cf36ae109345448819aef768b61d616ce88ec43ef9",
+      "chords_sha256": "5d72e7c64856a28b7495792f66ae803ae46ba0bebb45c2a3d43120dbc5736ae1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora did not scare Mira. [1]",
+      "answers": {},
+      "melody_sha256": "799a5b11f71ea1fb699698bb76ed0eb500802bb213dc0913049f194a2a40ccba",
+      "chords_sha256": "1f33bafab447ff52cc21c4d69ee723845e34a3d267db33c2f4cd003105829858",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora did not scare Mira. [2]",
+      "answers": {},
+      "melody_sha256": "137b5d8f901d7b8c980072dba59414e492180298426992559f2ee09018d8b7c8",
+      "chords_sha256": "6589ec635bf90d8cc65d276e4009a641c8ee925404910862ea79887fda0072da",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is frightening Mira. [0]",
+      "answers": {},
+      "melody_sha256": "6876c64133226d7ccdc1068ec539b565ea73b588a8287fcad3674af620de4c0a",
+      "chords_sha256": "4813330bf631b7561f62c36b75e904ef4e2d732f3c20dae46239c5b0b2121577",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "aspect_ongoing"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is frightening Mira. [1]",
+      "answers": {},
+      "melody_sha256": "eb8f253f86d3e85274832041877cea1f13c844c4d9bb52d594ccfd4a60ff881f",
+      "chords_sha256": "cd850697d4b8e3f2f18dce81e32d19d1dd67738a595433eecd3420f5a1ba0a81",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "aspect_ongoing"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is frightening Mira. [2]",
+      "answers": {},
+      "melody_sha256": "12665d70abf1e087e86b46be2bd80920f7e9344e8096fa774a8c0cbaf3774b78",
+      "chords_sha256": "d078eb2d6f00a2370337d4b9313aa829334a9df78b66a17bd1b31c1192c7a635",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "aspect_ongoing"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora might not frighten Mira. [0]",
+      "answers": {},
+      "melody_sha256": "6673192aec1707573332cb042afbc29c5b0a13f5af6b49b17374ea0dd62cb2dd",
+      "chords_sha256": "a66f38211b32b8b3adc4e3d42bf75e96254f1b63b59d1d2d0f25c6963b3c7031",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_possible",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora might not frighten Mira. [1]",
+      "answers": {},
+      "melody_sha256": "091b28f9d274af7293d3b65e31fbef5231740446f3affe957c06d0d534cdfe31",
+      "chords_sha256": "129d29a5410a4b2bcbe5036b42f163448c003663c37281aac721c80396909a4f",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_possible",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora might not frighten Mira. [2]",
+      "answers": {},
+      "melody_sha256": "872484b2b05229cfdad821368a2efb69f33810b78cd75bffb80cebc2480aa3bb",
+      "chords_sha256": "aa0d616aba45045917e128cbafe1717834036c31a345af975a4b03245a84de25",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_possible",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora must not frighten Mira. [0]",
+      "answers": {
+        "requirement0": "obligated"
+      },
+      "melody_sha256": "9a20c875af6b221e84cc6b5b69583d6770a23be7deebe5b76c3cc56e44928fb3",
+      "chords_sha256": "31e5311df8b9dc7ddfce3731e68c8b3c2c742bedb0d350741fa11d6762d2f5d8",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora must not frighten Mira. [1]",
+      "answers": {
+        "requirement0": "obligated"
+      },
+      "melody_sha256": "d832b3532c9172182104020ee647475fccf40dace9682f7cf8240cdc845542fa",
+      "chords_sha256": "24c680c801948267f17a98dd7c5598e02f7a52109ce9034fc73db77597ed21e1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora must not frighten Mira. [2]",
+      "answers": {
+        "requirement0": "obligated"
+      },
+      "melody_sha256": "5ef039a4c82759f8e5529fae8626916aa43d292450b79e6722f2fef46b66f503",
+      "chords_sha256": "168e040e1a29238d64b0335962e58ca2ea41fc2226c0a513e528c7cc0d7021a7",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_obligated",
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The fearful child scares Nora. [0]",
+      "answers": {},
+      "melody_sha256": "8fa41b2dc7945db4e349da284ed902817f67e9442fdce7dea0e43abeb809cc2e",
+      "chords_sha256": "c301b3f3b96359c49a02fbbda259dc611f00752360766178ec663cf420ace65b",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": [
+                  "CMP:c3f2bafbd6b9f7374885936e"
+                ]
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The fearful child scares Nora. [1]",
+      "answers": {},
+      "melody_sha256": "91e7383cf2d5dd4eb1d4284aba1f760362adc72616b3ca30c53beaeb2ea81b10",
+      "chords_sha256": "4ffeb4e44f395682185ba96f465c2910f42ba82e9c4c7043c0b625509b0ac479",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": [
+                  "CMP:c3f2bafbd6b9f7374885936e"
+                ]
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The fearful child scares Nora. [2]",
+      "answers": {},
+      "melody_sha256": "8454d7938f9650ad7030384154cb597c95bbf47d61ecb66eb9e887357f645dd4",
+      "chords_sha256": "53ab1302de82a1ab96795566b5fda8d843e386d36e9159e643f7f4e0cfb91736",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": [
+                  "CMP:c3f2bafbd6b9f7374885936e"
+                ]
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora frightens the fearful child. [0]",
+      "answers": {},
+      "melody_sha256": "6ee4a4ae0f2663327d5db0926a912d7742487d35f04707526c6cb5e7b3ea9061",
+      "chords_sha256": "b5a5ff5b7042e40a33b8596fb2497fbade1caf4f0f53c9bd14ba5c87347bd479",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": [
+                  "CMP:c3f2bafbd6b9f7374885936e"
+                ]
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora frightens the fearful child. [1]",
+      "answers": {},
+      "melody_sha256": "50ea60b0dcefe6d505da6c228a153282beb7091b32d62673bdd0b9d079eca00d",
+      "chords_sha256": "25be5d53e73a9f8e0dbfbc64c40fdf2313cd0305263c151a59dfcc0b063bfdf0",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": [
+                  "CMP:c3f2bafbd6b9f7374885936e"
+                ]
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora frightens the fearful child. [2]",
+      "answers": {},
+      "melody_sha256": "3cf0c84bfe5b6675ca1fe17e0e83eb16248358b75df39f4c648ab45c092e325c",
+      "chords_sha256": "dd248c816d0bd4c874949ac5f6dd19be2aa5b11e4716023f6e25e6b5ec225c7b",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": [
+                  "CMP:c3f2bafbd6b9f7374885936e"
+                ]
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is afraid. [0]",
+      "answers": {},
+      "melody_sha256": "d10767f591d619ebdcdde773bcff4e937053cc4ff0f9d6452bc9ec22e0b86005",
+      "chords_sha256": "6aed2bbe84534dd6b14af19aca6a20451975583d988ef4c8f4a6fe8d36a9db8a",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is afraid. [1]",
+      "answers": {},
+      "melody_sha256": "11834184ea529c4bdff0fb16353f4aef60422b69765796e186ec494b53ee8d54",
+      "chords_sha256": "e06c421b915ac535758bedf106cfad7e77741eef93a0618be60e708b8f6e467d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is afraid. [2]",
+      "answers": {},
+      "melody_sha256": "35732ed680b95943b482854e75716a44dcecca8c3add74aa5d827a979a055b3e",
+      "chords_sha256": "0000c4764316e0e221b990e93d94b83b229fcd9173805a5c92750c9c7dde8b1e",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The child is fearful. [0]",
+      "answers": {},
+      "melody_sha256": "b3fd1d68041d69f0d618997d8c3d0550171ec0fa1f14b784c403e8c23984d8b0",
+      "chords_sha256": "3be857b3b8937aa8ee623267c9261894f079260792b843b1193aa8ffd77550e9",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The child is fearful. [1]",
+      "answers": {},
+      "melody_sha256": "d0c71c4134cdd1bba61b56af8a993fc64ebca496e36e4491f61f820abb535649",
+      "chords_sha256": "3383fc76c20636fefafad999d85d1dc8c8a6bc6b3911b3ed788481dbe65cb9ac",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "The child is fearful. [2]",
+      "answers": {},
+      "melody_sha256": "e8b035ec8629289ea63e1d64e6bdbb0865d5b6cdc88ba2e7c650323ab0979864",
+      "chords_sha256": "7d195b7ddb6475a5156ee34d85f389e992fbb8e10851d3bb6296206d5170c640",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "I am not afraid. [0]",
+      "answers": {},
+      "melody_sha256": "48a2510c8739c2f1bc52d3d74493449c4dcd13e11c3ba7a8f7017de8816d30a9",
+      "chords_sha256": "d607a402019fce462533d27013b3831589f2ffd9839162c79b575a09bc9c4cac",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "deictic",
+              "role": "speaker"
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "I am not afraid. [1]",
+      "answers": {},
+      "melody_sha256": "4f708e8bde9c3fece7824720e59b1f7f5aa14df13d59f8e1560a355743220b9c",
+      "chords_sha256": "41741894da44dba16961a606fa3f316ac8077d93dc89938345fb1c5dafeec485",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "deictic",
+              "role": "speaker"
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "I am not afraid. [2]",
+      "answers": {},
+      "melody_sha256": "10b0bb8afdbc04728c6686abc72c88d9686377605d1898fa3759724b2a016024",
+      "chords_sha256": "3cc4060c3f82cb1cf34c112f1b18369ba9d247fa3869aa1603bc15a467253811",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "deictic",
+              "role": "speaker"
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "negation"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is still afraid. [0]",
+      "answers": {
+        "continuation0": "continued"
+      },
+      "melody_sha256": "fb87a7322b0e07986b9e18086083b2d6bc902232e74ac9423bd7e3298ba42427",
+      "chords_sha256": "16a2e69b27dd63776d01c6dcaf1020c1e87ff71c72aebc5437b555423571e569",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c3f2bafbd6b9f7374885936e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is still afraid. [1]",
+      "answers": {
+        "continuation0": "continued"
+      },
+      "melody_sha256": "1ff8cd18f78f3ab00037e6583829d81f20a965a960303fd0fcb08924b1fc980e",
+      "chords_sha256": "b6d006a01a32f6936909b9dbb52da8738febfb39acd7067342c8c10988d45db8",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c3f2bafbd6b9f7374885936e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is still afraid. [2]",
+      "answers": {
+        "continuation0": "continued"
+      },
+      "melody_sha256": "d239c8d193aaf04b8f9092a6004e1229fc3b1a4ffeb3da9f151714986b73f69f",
+      "chords_sha256": "7b6e132716637f8835982923e53f33733cabd33296d670e06c48cf40a7eea78c",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:ec3a1fad0ed828279e948372",
+            "arguments": [
+              {
+                "role": "bearer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false,
+            "condition": "CMP:c3f2bafbd6b9f7374885936e"
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child is afraid. [0]",
+      "answers": {},
+      "melody_sha256": "b474381acfcd3c96a685fcf41909c5560381a42bca3ed001112361cec4a8afc6",
+      "chords_sha256": "80f0848879f720653bd18f40f2ec27a209159d335883dda8d3a1dbdefeaf1e46",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child is afraid. [1]",
+      "answers": {},
+      "melody_sha256": "b4c7aaa938d518070728d5ce5b2c4760a7a23acb8a56b5b72ef477e5aa0fa5da",
+      "chords_sha256": "76fbbdec7b7bf00ee14e0013d308dae95c1dd1e0a96d3f2f24c2caeb2e44b584",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Every child is afraid. [2]",
+      "answers": {},
+      "melody_sha256": "480d33df0d1b5d5ee2e71589d9f7123558455bd19cf4dd88e629253a97cbf4be",
+      "chords_sha256": "142a0affc69e9e9d40059f61685cee00c919fb0ff7384fe7e1544c65d4d5a9e7",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "all",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "No child is fearful. [0]",
+      "answers": {},
+      "melody_sha256": "5084f972342f74c06dcd0363ea57f4cb743b82fc2fce92bd2d4661501e5f4af2",
+      "chords_sha256": "102852ee4c6c9500e81e3e6aaf647f6856e2260d17050be9e1262c23b57c06bc",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "No child is fearful. [1]",
+      "answers": {},
+      "melody_sha256": "f8ec6674a47add97b3907d3df22757848d98af3b05419dc9bc4e05a585469deb",
+      "chords_sha256": "137c638def318f1bf7fe824c325d37e31bfb813c71a67d0d8e83db3d4b20a631",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "No child is fearful. [2]",
+      "answers": {},
+      "melody_sha256": "3c3fcd0600d1a2a460dc046af01a6a52b5475c9a6a35083ac37b8d1c951f0872",
+      "chords_sha256": "9828d6217adafefe3175d564b67ac661e4003a3994919b4b22fc48649b5f8ea1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "CH",
+                "IH",
+                "L",
+                "D"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": "none",
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be afraid. [0]",
+      "answers": {},
+      "melody_sha256": "02de6c0ffcaa4dc60eb7418a44e9599abbc7cea0b184f5b04ed3319164b034cf",
+      "chords_sha256": "af35360adf5f3e749376328d6c3bc3cbf9b71763c2d4fcfb95f83b6441c177ea",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be afraid. [1]",
+      "answers": {},
+      "melody_sha256": "81b84faa04991d1ea0a7f17d302707a782207a2b704bdc1ac1debe941ecfec6f",
+      "chords_sha256": "a5d5bf4dc8df8d6b063bc03159297b1684a67d838b0d86c3a6ba250eebd22872",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be afraid. [2]",
+      "answers": {},
+      "melody_sha256": "130a8c640aae18e08febbc41f1371ca7121ef193524130bfec29a4969d675cec",
+      "chords_sha256": "bc4b91b45d6220ec24e092fc6fcaa183d8b7d7cce0ab39160ecb8d5edfcd3b37",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be happy. [0]",
+      "answers": {},
+      "melody_sha256": "6d95d2ae54853c21351fa01b901c0690209a4e24f8dbbe103490de7be9867314",
+      "chords_sha256": "953200097e500c3e632fa6a742ed512127759d1afbbac694fe5c50435bb5ed21",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c58b38d03fab27880ac3e1f0",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be happy. [1]",
+      "answers": {},
+      "melody_sha256": "95e69f6c08688046041154c0ecef1f55fd2a28019facd08b0422a0c1fb236dee",
+      "chords_sha256": "e44b5154ce184af433c07b0fc7be1228c9f3074a4ae6efa37ff13717c084cbb0",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c58b38d03fab27880ac3e1f0",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be happy. [2]",
+      "answers": {},
+      "melody_sha256": "4447b7ef6431c076ba99e149ddbd3ce2b8d95763d6033e341124e34d197941d8",
+      "chords_sha256": "2ca6a7c1580fca73d77e02033716d8eb7d9ad32bff388bff38ac17f3300dce2c",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c58b38d03fab27880ac3e1f0",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be sad. [0]",
+      "answers": {},
+      "melody_sha256": "14c8a2df751933f923eb6130a72e738dc84407b10afb7b721906547fff1c9410",
+      "chords_sha256": "8d06452785c54a1fa576307d3f8057ee934729d298d24ee70192bd1beb7cc7d1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:d54499d2989fa97349e8e23d",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be sad. [1]",
+      "answers": {},
+      "melody_sha256": "c59da4dd396ebcf2c19d473a01f63278234e9d5c3fd47b71a9297313a9dfe931",
+      "chords_sha256": "ad851fdec7cfaf55d439e9c2e70f05cf65fd7056904e9e2fec5c24676ed1fedd",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:d54499d2989fa97349e8e23d",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be sad. [2]",
+      "answers": {},
+      "melody_sha256": "80a950a80fb5ef29610e285fb2b9b51c794d83de515f59db82673b7ef05a0155",
+      "chords_sha256": "ca1dea9506a416b4b55a7a05e7868ec4348bf77bb8a3b3de9aa5befffa88c1f1",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:d54499d2989fa97349e8e23d",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be hungry. [0]",
+      "answers": {},
+      "melody_sha256": "4ec21c5253a431dc3b9812a61db705981abe272277dc32d6c0b65941a4f2c3f7",
+      "chords_sha256": "2cf45d6d25077f6270532b2e5cafa8e85bc6e7b665542bb25af89aeac5a00fd7",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:748be1f0ce7ceb2963716292",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be hungry. [1]",
+      "answers": {},
+      "melody_sha256": "dc923bf551b75e11c18e5e436b29015fab059239336aeb86aae4c7266d9a3e39",
+      "chords_sha256": "821383d826aeba3a0343e8dba77465047bc23a3066ef6bbcaee674f9347fa3ae",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:748be1f0ce7ceb2963716292",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be hungry. [2]",
+      "answers": {},
+      "melody_sha256": "5089721e00906094d01927537aac9064356ef02212949406fe1a01aa51090d85",
+      "chords_sha256": "e8dd918bc1ebb5796dca4d9c5fdbdfca361e8e036692e85b4840194e30425a9e",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:748be1f0ce7ceb2963716292",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be thirsty. [0]",
+      "answers": {},
+      "melody_sha256": "8ce942b46310e6ca815d0c25efc53144f5f707e92e69b66415bb88db4b71894a",
+      "chords_sha256": "4a8e1e44a7ff46746a87485a7b95a0ea30e1956940a3b3157c308777d7600fdb",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:60cd46250d183e3105b7250a",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be thirsty. [1]",
+      "answers": {},
+      "melody_sha256": "cd489f2d4fb7875796cab88f43b6c85d1120781aebb6d4feb49c7396f256928c",
+      "chords_sha256": "81d069aebd5542755e1ffce28da097c843a69c988f652677bc529c8f579bcd89",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:60cd46250d183e3105b7250a",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be thirsty. [2]",
+      "answers": {},
+      "melody_sha256": "e12fa6b774bee13252a844c4a31fe47bb679621b0dff4aea13c7f87841736357",
+      "chords_sha256": "972e8ad945714e00de94c9ecdbc6ebb6e29ab7d7ed6e3e8e806b4129930c2e8b",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:60cd46250d183e3105b7250a",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be tired. [0]",
+      "answers": {},
+      "melody_sha256": "7b938b54356bffd2ae3d42ede25714d9ac44af59b01bbb57351f8c0e1ac72bab",
+      "chords_sha256": "2f75c99b27f8f41c0df1031460a802891475a5a22699ea6c43b03a38d4df7728",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3c13b9c619d95f1c40ea5da5",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be tired. [1]",
+      "answers": {},
+      "melody_sha256": "a28cf5ac78d6f151a90eceea94ddd4765a6628fa373a6be49d56f222f4890b23",
+      "chords_sha256": "b1a28c22fd8c8254f816daa71bbb1bd088f86b9d73876cfc376cc69a537e6a10",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3c13b9c619d95f1c40ea5da5",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora needs to be tired. [2]",
+      "answers": {},
+      "melody_sha256": "76d9dba5efda435ff092dc6345125c634a9857319418990a5aac938bac45d474",
+      "chords_sha256": "c1a19574bd792f506c373a8d3664ac66316b9fc1a1f721d9563e1ed548202c4e",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3c13b9c619d95f1c40ea5da5",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "modality_necessary"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Mira scared Nora before leaving the room. [0]",
+      "answers": {
+        "temporalClause1": "past_shared"
+      },
+      "melody_sha256": "c88cc0edfc27feb2039f18afff45f1ecf3e215bf99491cee3477f30ad796ffcf",
+      "chords_sha256": "cc38db9d32411dcf1e11111fe029fc757682b0be53c0d557920c94a9baf242cf",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "R",
+                "UW",
+                "M"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "MOV:100",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "source",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "before",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Mira scared Nora before leaving the room. [1]",
+      "answers": {
+        "temporalClause1": "past_shared"
+      },
+      "melody_sha256": "8d4ec326e3d1ce9647e5a3350462c598cfc732bb97b733d6b1e865d45b67a58f",
+      "chords_sha256": "b14a54d4fc7b06e583343a3ca9404ad39f8b0ba94a9bbb5d7187acf70cc8d8dd",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "R",
+                "UW",
+                "M"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "MOV:100",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "source",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "before",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Mira scared Nora before leaving the room. [2]",
+      "answers": {
+        "temporalClause1": "past_shared"
+      },
+      "melody_sha256": "be493e4c16db95e34ab829deb9adeeb3ad51178f83110af09d68559da5539753",
+      "chords_sha256": "9e02141ced914ee5fa9e88e3fe348a1cc5864edb507f48789cd01af9cdef476b",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "definite_nominal",
+              "phonemes": [
+                "R",
+                "UW",
+                "M"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "MOV:100",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "source",
+                "entity": 2,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [
+          {
+            "kind": "before",
+            "events": [
+              0,
+              1
+            ]
+          }
+        ],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly three workers waited. [0]",
+      "answers": {},
+      "melody_sha256": "fdfb0ed58c049ba8b8c7985048724d09093270eadbfde2b2f8b0f1343176f91c",
+      "chords_sha256": "a54708b29deb06fb40f069c27ebc9a39533d615aa9f0e369972b553f13967865",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": {
+              "kind": "exact",
+              "value": "3"
+            },
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly three workers waited. [1]",
+      "answers": {},
+      "melody_sha256": "cce6cd434d01c0053c7330206bb0442c3168831788b25cac33a17f8ca52d02c0",
+      "chords_sha256": "9943f8027f05570279e1c9bdc5550f17346fc44653c193114a4df34773540446",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": {
+              "kind": "exact",
+              "value": "3"
+            },
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Exactly three workers waited. [2]",
+      "answers": {},
+      "melody_sha256": "c77b00fd856a6c802747ad7421cec7d91b4c1f5e0ad7cee73f419546792e8bc5",
+      "chords_sha256": "60ad7469ffb9a7d2fec0c1be743b6490eddb89c8ad53c62fe7353fb2adf00d7d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "nominal_class",
+              "phonemes": [
+                "W",
+                "AO",
+                "R",
+                "K",
+                "ER",
+                "S"
+              ],
+              "instance_code": null
+            },
+            "plural": true,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:e17374fbc08546afa196b2cd",
+            "arguments": [
+              {
+                "role": "actor",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [
+              "time_before_speech"
+            ],
+            "quantifier": {
+              "kind": "exact",
+              "value": "3"
+            },
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is afraid. They frighten Mira. [0]",
+      "answers": {},
+      "melody_sha256": "8193dc2904ec4209221b0dcf736bb84e2c7a7363f7ef6ce85f3683144497f37c",
+      "chords_sha256": "c01e83c19311be816d0f872e8fda8e56212a4f56545390c546a52bac483cb09d",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 0,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is afraid. They frighten Mira. [1]",
+      "answers": {},
+      "melody_sha256": "793c250ad539d16aa75d87e5ce991e3fdb243dc8a6f714305a7df0588998ccce",
+      "chords_sha256": "bb1f365e077cb891440cda2a799363a44f5132b3d8f36f39980514c4f63517de",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 1,
+        "speech_act": "assertion"
+      }
+    },
+    {
+      "text": "Nora is afraid. They frighten Mira. [2]",
+      "answers": {},
+      "melody_sha256": "8db4eb749ab1d960a655866077fb1a9eaca5ae45979d845c999eb92f9ced7e55",
+      "chords_sha256": "11ec5a5c9d374ad9a6e8ae88e174944c7875371df6f7f639ef1f608bfaf06958",
+      "meaning": {
+        "profile": "EZ-STORY-1",
+        "status": "draft",
+        "entities": [
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "N",
+                "AO",
+                "R",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          },
+          {
+            "identity": {
+              "kind": "phonemic",
+              "reference_mode": "name",
+              "phonemes": [
+                "M",
+                "ER",
+                "AE"
+              ],
+              "instance_code": null
+            },
+            "plural": false,
+            "owner": null
+          }
+        ],
+        "events": [
+          {
+            "predicate": "CMP:c3f2bafbd6b9f7374885936e",
+            "arguments": [
+              {
+                "role": "experiencer",
+                "entity": 0,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          },
+          {
+            "predicate": "CMP:3b516d312d103e8fdf372983",
+            "arguments": [
+              {
+                "role": "cause",
+                "entity": 0,
+                "properties": []
+              },
+              {
+                "role": "experiencer",
+                "entity": 1,
+                "properties": []
+              }
+            ],
+            "scopes": [],
+            "quantifier": null,
+            "negated_quantifier": false
+          }
+        ],
+        "relations": [],
+        "runtime_state": 2,
+        "speech_act": "assertion"
+      }
+    }
+  ]
+}

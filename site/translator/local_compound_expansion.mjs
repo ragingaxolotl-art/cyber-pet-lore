@@ -1,5 +1,5 @@
-import {validateLocalCompounds} from './local_compounds.mjs?v=width-comparison-1';
-import {canonicalDigest} from './engine.mjs?v=width-comparison-1';
+import {validateLocalCompounds} from './local_compounds.mjs?v=anger-conditions-1';
+import {canonicalDigest} from './engine.mjs?v=anger-conditions-1';
 // Preserve nested identity and qualification scopes. Canonical compounds remain
 // atomic references to their validated release plans, never flattened to roots.
 export async function expandLocalCompound(compoundId,registry,authority,{maxNodes=4096,maxDepth=32}={}){

@@ -1,9 +1,9 @@
-import {clauseSyntax} from './dictionary_clauses.mjs?v=fear-conditions-1';
-import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=width-comparison-1';
-import {midiFromScheduledEvents} from './engine.mjs?v=width-comparison-1';
-import {informationMusic} from './information_music.mjs?v=width-comparison-1';
+import {clauseSyntax} from './dictionary_clauses.mjs?v=anger-conditions-1';
+import {scoreRoleReference,readRoleReference} from './dictionary_clause_music.mjs?v=anger-conditions-1';
+import {midiFromScheduledEvents} from './engine.mjs?v=anger-conditions-1';
+import {informationMusic} from './information_music.mjs?v=anger-conditions-1';
 import {encodeName} from './names.mjs';
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=width-comparison-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
 
 // These nouns name categories of fault. A category does not specify its cause or a repair procedure.
 const faultTypes = ['redundancy','duplicate','checksum','data','memory','network','parity','storage','syntax','timing','transmission','backup','sensor','valve','power','clock','disk'];

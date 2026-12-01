@@ -1,5 +1,5 @@
-import {renderLexicalOccurrences} from './bound_compounds.mjs?v=width-comparison-1';
-import {contextualContentReference} from './contextual_content.mjs?v=width-comparison-1';
+import {renderLexicalOccurrences} from './bound_compounds.mjs?v=anger-conditions-1';
+import {contextualContentReference} from './contextual_content.mjs?v=anger-conditions-1';
 import {grammarMarker} from './scheduler.mjs?v=width-comparison-1';
 import {informationFrame} from './information_passage_frames.mjs?v=field-repairs-1';
 

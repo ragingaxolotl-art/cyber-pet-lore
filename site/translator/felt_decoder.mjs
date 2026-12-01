@@ -1,4 +1,4 @@
-import {strictSemanticReader} from './strict_semantic_reader.mjs?v=width-comparison-1';
+import {strictSemanticReader} from './strict_semantic_reader.mjs?v=anger-conditions-1';
 
 // Learned lexical conventions interpreted from performed MIDI, not source IR.
 const profiles={
@@ -11,12 +11,17 @@ const profiles={
   17:{predicate:'felt_fatigue',chain:[17,11],quality:'physical_or_mental_weariness'},
   18:{predicate:'unpleasant_felt_condition',chain:[18,11],quality:'unpleasant'},
   19:{predicate:'sad_felt_mood',chain:[19,18,11],quality:'sorrow_or_low_spirits'},
-  92:{predicate:'felt_fear',chain:[92,11],quality:'fear_oriented_toward_perceived_threat'}
+  92:{predicate:'felt_fear',chain:[92,11],quality:'fear_oriented_toward_perceived_threat'},
+  94:{predicate:'felt_anger',chain:[94,11],quality:'anger_toward_perceived_offense_frustration_or_obstruction'}
 };
+export function isFeltConditionSound(node){
+ const code=Number(node?.marker?.match(/^convention_(\d+)_open$/)?.[1]);
+ return Object.hasOwn(profiles,code);
+}
 export function decodeFeltConditionMidi(bytes,atoms){
  const message='Unsupported or malformed felt-condition music.',fail=()=>{throw new Error(message);};
  const {observed,marker,exactRoot,role,unwrapScopes}=strictSemanticReader(bytes,atoms,message);
- const {current,scopes}=unwrapScopes(node=>/^convention_(11|12|13|14|15|16|17|18|19|92)_open$/.test(node.marker||''));
+ const {current,scopes}=unwrapScopes(isFeltConditionSound);
  if(current.length!==1)fail();
  const meaning=readFeltConditionTree(current[0],{marker,exactRoot,role});
  return {profile:'EZFELT-INVERSE-1',speech_act:observed.speech_act,scopes,...meaning,
