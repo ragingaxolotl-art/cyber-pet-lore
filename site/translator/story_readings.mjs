@@ -2,6 +2,7 @@ import {passiveClause} from './story_passives.mjs?v=explicit-agent-passives-1';
 import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirements-1';
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
 import {requirementVerb,requirementMeaning} from './story_requirements.mjs?v=ordinary-requirements-1';
+import {continuingStateVerb,continuingStateMeaning} from './continuing_states.mjs?v=continuing-states-1';
 import {validStorySlots} from './story_saved_adjectives.mjs?v=ordinary-comparatives-1';
 import {isPassageHead} from './passage_nouns.mjs';
 import {knownValueReading} from './known_value.mjs?v=ordinary-requirements-1';
@@ -196,7 +197,7 @@ function destinationComplement(tokens,parseObject,parseNoun){
   return parsed.object?{...parsed,destination}:null;
 }
 // Keep the predicated state separate from a description inside the noun phrase.
-function stateComplement(tokens, parseObject, propertyAt) {
+function stateComplement(tokens, parseObject, propertyAt,continuingStates=false) {
   for (let i=1; i<tokens.length; i++) {
     const quality = propertyAt(tokens,i);
     if (!quality || i + quality.length !== tokens.length) continue;
@@ -204,7 +205,8 @@ function stateComplement(tokens, parseObject, propertyAt) {
     const word = folded(parsed.verb).split(' ').at(-1);
     const keeps = ['keep','keeps','kept','keeping'].includes(word);
     const stays = ['stay','stays','stayed','staying','remain','remains','remained','remaining'].includes(word);
-    if ((!keeps && !stays) || keeps !== !!parsed.object || parsed.alternatives?.length) continue;
+    const continuing=continuingStates&&continuingStateVerb(parsed.verb);
+    if ((!keeps && !stays && !continuing) || keeps !== !!parsed.object || parsed.alternatives?.length) continue;
     // The earlier lexicalized "remain valid" has its own published sound.
     if (stays && quality.word === 'valid' && !word.endsWith('ing')) continue;
     return {...parsed, condition:quality};
@@ -228,13 +230,21 @@ function propertyAt(tokens,offset,adjectives) {
 function describeChoice(row) {
   return row.word === 'return' ? 'went back to an earlier place' : 'happened again';
 }
-function predicate(verb, subject, object, authority, runtime, preferences,command=false,requirements=false) {
+function predicate(verb, subject, object, authority, runtime, preferences,command=false,requirements=false,continuingStates=false) {
   const anchor = subject.pronoun ? (deictics[subject.pronoun] || (['they','them'].includes(subject.pronoun)?'we':'Ada')) :
     subject.plural&&!subject.singularAgreement?'we':'Ada';
   if(requirements){
     const normalized=requirementVerb(verb,anchor);
-    if(normalized)return predicate(normalized,subject,object,authority,runtime,preferences,command)
+    if(normalized)return predicate(normalized,subject,object,authority,runtime,preferences,command,false,continuingStates)
       .filter(r=>r.scopes.includes('modality_necessary')).map(r=>({...r,requirement:true}));
+  }
+  const continued=continuingStates&&!object?continuingStateVerb(verb):null;
+  if(continued){
+    // Validate the original copula/auxiliary agreement before reusing the
+    // continuation predicate; the actual state is bound by stateComplement.
+    const syntax=clauseSyntax(anchor+' '+continued+' open');
+    if(!syntax?.being)return [];
+    return [{root:id('stay'),word:'stay',roles:['bearer'],scopes:syntax.scopes,specific:true,continuingState:true}];
   }
   const placeholder = anchor+' '+verb+(object?' the gate':'');
   const syntax = clauseSyntax(placeholder);
@@ -283,7 +293,7 @@ function predicate(verb, subject, object, authority, runtime, preferences,comman
     sense:r.sense, specific:false}));
 }
 
-function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false) {
+function prepare(input, authority, preferences, adjectives, timeWords=false, quantifierWords=false,requirementWords=false,continuingStates=false) {
   const qualityAt=(tokens,offset)=>propertyAt(tokens,offset,adjectives);
   const parseNoun=(tokens,offset,options)=>nounPhrase(tokens,offset,options,qualityAt);
   const parseObject=tokens=>splitObject(tokens,parseNoun);
@@ -344,14 +354,14 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
         reason:'Time combined with this quantity needs an explicit scope. This construction is not supported yet; its quantity and time have not been discarded.'};
       const shared=link==='and'&&subject?.guessedName?parseObject(tokens):null;
       if(link==='and' && (!subject || subject.category==='person' && shapes.some(row=>row.slice(0,3).includes(folded(tokens[0]))) ||
-          shared&&predicate(shared.verb,clauses.at(-1).subject,shared.object,authority,runtime,preferences,false,requirementWords).length)){
+          shared&&predicate(shared.verb,clauses.at(-1).subject,shared.object,authority,runtime,preferences,false,requirementWords,continuingStates).length)){
         subject=clauses.at(-1).subject;consumed=0;inherited=true;special=true;
       }
       const polite=folded(tokens[0]||'')==='please'?1:0;
       const commandOffset=polite+(folded(tokens[polite]||'')==='do'&&folded(tokens[polite+1]||'')==='not'?2:0);
       const commandWord=folded(tokens[commandOffset]||'');
       const commandTail=commandVerbs.has(commandWord)?tokens.slice(commandOffset):[];
-      const command=commandTail.length?(destinationComplement(commandTail,parseObject,parseNoun)||stateComplement(commandTail,parseObject,qualityAt)||parseObject(commandTail)):null;
+      const command=commandTail.length?(destinationComplement(commandTail,parseObject,parseNoun)||stateComplement(commandTail,parseObject,qualityAt,continuingStates)||parseObject(commandTail)):null;
       // Use the same complete object parser as statements. An article-only
       // shortcut excluded names and pronouns; matching the entire predicate
       // also avoids turning a person named Copy into an imperative subject.
@@ -374,13 +384,13 @@ function prepare(input, authority, preferences, adjectives, timeWords=false, qua
       if(passive&&preferences.some(p=>p.forms?.some(form=>passive.forms.includes(folded(form)))&&(p.root||p.target)!==predicateId(passive.base,passive.target)))return {unsupported:true,
         reason:'This passive sentence uses a personally selected verb meaning. Its passive construction is not supported yet; keep that meaning and name the actor first.'};
       const placement=passive?null:destinationComplement(tail,parseObject,parseNoun);
-      const state=passive||placement?null:stateComplement(tail,parseObject,qualityAt);
+      const state=passive||placement?null:stateComplement(tail,parseObject,qualityAt,continuingStates);
       let {verb,object,alternatives=[]}=passive?{verb:passive.verb,object:passive.agent}:placement||state||parseObject(tail);
       if(!object && /^notic(?:e|es|ed)$/i.test(verb)){
         object={text:'the omitted target',pronoun:'it',prompt:'What did '+subject.text+' notice?'};
       }
       if(!verb)return null;
-      let readings=predicate(verb,passive?object:subject,passive?subject:object,authority,runtime,preferences,act==='command',requirementWords);
+      let readings=predicate(verb,passive?object:subject,passive?subject:object,authority,runtime,preferences,act==='command',requirementWords,continuingStates);
       if(readings.some(r=>r.requirement)&&parts.length!==1)return {unsupported:true,
         reason:'This requirement needs an explicit scope over the linked clauses. That construction is not supported yet; the relationship has not been moved outside the requirement.'};
       if(passive)readings=readings.map(reading=>({...reading,roles:[...reading.roles].reverse()}));
@@ -416,7 +426,8 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
   // and the earlier state/day scope convention. Temporal names such as “Every
   // saved the file yesterday” also retain priority over the new quantifiers.
   const grammar=prepare(input,authority,preferences,adjectives)||prepare(input,authority,preferences,adjectives,true)||
-    prepare(input,authority,preferences,adjectives,true,true)||prepare(input,authority,preferences,adjectives,true,true,true);
+    prepare(input,authority,preferences,adjectives,true,true)||prepare(input,authority,preferences,adjectives,true,true,true)||
+    prepare(input,authority,preferences,adjectives,true,true,true,true);
   if(!grammar)return null;
   if(grammar.unsupported)return grammar;
   const entities=[],events=[],notes=[],described=[];
@@ -590,6 +601,9 @@ export function storyReading(input, authority, {answers={}, preferences=[], adje
         {value:'present',label:'Present time'},{value:'past',label:'A past event'}]}};
       if(tense==='past')reading={...reading,scopes:[...reading.scopes,'time_before_speech']};
     }
+    const continuation=continuingStateMeaning(reading,index,answers['continuation'+index]);
+    if(continuation)return continuation;
+    if(reading.continuingState)notes.push('“Still” means the same state holds throughout the relevant interval; its start and any outside intervention are left open.');
     const required=requirementMeaning(reading,index,answers['requirement'+index]);
     if(required.question||required.unsupported)return required;
     const timed=timeScopeChoice(c.time,required.scopes,index,answers['timeScope'+index]);
