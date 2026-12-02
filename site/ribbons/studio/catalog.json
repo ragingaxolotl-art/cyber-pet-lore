@@ -7,6 +7,191 @@
   ],
   "parts": [
     {
+      "id": "envelope-royal-orchid",
+      "name": "Royal Orchid envelope",
+      "kind": "medal",
+      "file": "parts/envelopes/royal-orchid.png",
+      "bounds": [
+        174,
+        115,
+        1361,
+        926
+      ],
+      "width": 180,
+      "height": 123,
+      "x": 256,
+      "y": 350,
+      "original_size": [
+        1536,
+        1024
+      ],
+      "sha256": "ce3531b4abf895333e274b3c76370274dc70e3baf3241f8b3072ca18a3f0f2f5",
+      "collection": "Hanging Envelopes",
+      "tags": [
+        "envelope",
+        "letter",
+        "mail",
+        "hanging",
+        "pendant",
+        "royal-orchid"
+      ],
+      "source": {
+        "generator": "OpenAI built-in image generation",
+        "original_path": "/Users/timetravellog/.codex/generated_images/01a1c095-af95-75d0-afe9-92292430085d/exec-f07316e4-a628-43c5-a2a5-24e336f10891.png",
+        "date": "2026-12-02",
+        "reference": "Cyber Pet honorable mention pixel-art style",
+        "description": "Standalone envelope charm with top attachment eyelet; no ribbon baked into artwork."
+      }
+    },
+    {
+      "id": "envelope-roseheart",
+      "name": "Roseheart envelope",
+      "kind": "medal",
+      "file": "parts/envelopes/roseheart.png",
+      "bounds": [
+        263,
+        81,
+        1273,
+        877
+      ],
+      "width": 180,
+      "height": 142,
+      "x": 256,
+      "y": 350,
+      "original_size": [
+        1536,
+        1024
+      ],
+      "sha256": "f6719125bac3d5220925788171b48395afc8f994070a347940f6c1375f02af62",
+      "collection": "Hanging Envelopes",
+      "tags": [
+        "envelope",
+        "letter",
+        "mail",
+        "hanging",
+        "pendant",
+        "roseheart"
+      ],
+      "source": {
+        "generator": "OpenAI built-in image generation",
+        "original_path": "/Users/timetravellog/.codex/generated_images/01a1c095-af95-75d0-afe9-92292430085d/exec-94fa9b37-cea7-4d18-9949-4f6372e3a7e6.png",
+        "date": "2026-12-02",
+        "reference": "Cyber Pet honorable mention pixel-art style",
+        "description": "Standalone envelope charm with top attachment eyelet; no ribbon baked into artwork."
+      }
+    },
+    {
+      "id": "envelope-celestial-post",
+      "name": "Celestial Post envelope",
+      "kind": "medal",
+      "file": "parts/envelopes/celestial-post.png",
+      "bounds": [
+        235,
+        126,
+        1301,
+        872
+      ],
+      "width": 180,
+      "height": 126,
+      "x": 256,
+      "y": 350,
+      "original_size": [
+        1536,
+        1024
+      ],
+      "sha256": "049374dce0b9648e83de4ac4e314fc60c80a479ec897cd241d5f0f9a8d3835a8",
+      "collection": "Hanging Envelopes",
+      "tags": [
+        "envelope",
+        "letter",
+        "mail",
+        "hanging",
+        "pendant",
+        "celestial-post"
+      ],
+      "source": {
+        "generator": "OpenAI built-in image generation",
+        "original_path": "/Users/timetravellog/.codex/generated_images/01a1c095-af95-75d0-afe9-92292430085d/exec-6a80d00d-38df-4a28-bcd4-5b7679fb5afb.png",
+        "date": "2026-12-02",
+        "reference": "Cyber Pet honorable mention pixel-art style",
+        "description": "Standalone envelope charm with top attachment eyelet; no ribbon baked into artwork."
+      }
+    },
+    {
+      "id": "envelope-emerald-botanical",
+      "name": "Emerald Botanical envelope",
+      "kind": "medal",
+      "file": "parts/envelopes/emerald-botanical.png",
+      "bounds": [
+        247,
+        106,
+        1289,
+        868
+      ],
+      "width": 180,
+      "height": 132,
+      "x": 256,
+      "y": 350,
+      "original_size": [
+        1536,
+        1024
+      ],
+      "sha256": "ba0167911f73a089014bae1356b45b367d60d4977428b2400cc87bd751d346e6",
+      "collection": "Hanging Envelopes",
+      "tags": [
+        "envelope",
+        "letter",
+        "mail",
+        "hanging",
+        "pendant",
+        "emerald-botanical"
+      ],
+      "source": {
+        "generator": "OpenAI built-in image generation",
+        "original_path": "/Users/timetravellog/.codex/generated_images/01a1c095-af95-75d0-afe9-92292430085d/exec-c4b47174-a1b1-4339-a957-443f85d01e34.png",
+        "date": "2026-12-02",
+        "reference": "Cyber Pet honorable mention pixel-art style",
+        "description": "Standalone envelope charm with top attachment eyelet; no ribbon baked into artwork."
+      }
+    },
+    {
+      "id": "envelope-pearl-lace",
+      "name": "Pearl Lace envelope",
+      "kind": "medal",
+      "file": "parts/envelopes/pearl-lace.png",
+      "bounds": [
+        160,
+        93,
+        1288,
+        969
+      ],
+      "width": 180,
+      "height": 140,
+      "x": 256,
+      "y": 350,
+      "original_size": [
+        1448,
+        1086
+      ],
+      "sha256": "70bc1479869d5a30d6879dda684308e12c6fb1f30b59189c141d0d28f2e1b7ee",
+      "collection": "Hanging Envelopes",
+      "tags": [
+        "envelope",
+        "letter",
+        "mail",
+        "hanging",
+        "pendant",
+        "pearl-lace"
+      ],
+      "source": {
+        "generator": "OpenAI built-in image generation",
+        "original_path": "/Users/timetravellog/.codex/generated_images/01a1c095-af95-75d0-afe9-92292430085d/exec-2e19c51d-aa1a-4049-a504-d05c0e7cf1c0.png",
+        "date": "2026-12-02",
+        "reference": "Cyber Pet honorable mention pixel-art style",
+        "description": "Standalone envelope charm with top attachment eyelet; no ribbon baked into artwork."
+      }
+    },
+    {
       "id": "moon-silk",
       "name": "Moon silk",
       "kind": "ribbon",
@@ -1039,7 +1224,7 @@
     },
     {
       "id": "archive-clasp-gold-1",
-      "name": "Gold \u00b7 1 gem",
+      "name": "Gold · 1 gem",
       "kind": "clasp",
       "file": "parts/archive-clasp-gold-1.png",
       "bounds": [
@@ -1070,7 +1255,7 @@
     },
     {
       "id": "archive-clasp-gold-2",
-      "name": "Gold \u00b7 2 gems",
+      "name": "Gold · 2 gems",
       "kind": "clasp",
       "file": "parts/archive-clasp-gold-2.png",
       "bounds": [
@@ -1101,7 +1286,7 @@
     },
     {
       "id": "archive-clasp-gold-3",
-      "name": "Gold \u00b7 3 gems",
+      "name": "Gold · 3 gems",
       "kind": "clasp",
       "file": "parts/archive-clasp-gold-3.png",
       "bounds": [
@@ -1132,7 +1317,7 @@
     },
     {
       "id": "archive-clasp-gold-4",
-      "name": "Gold \u00b7 blank",
+      "name": "Gold · blank",
       "kind": "clasp",
       "file": "parts/archive-clasp-gold-4.png",
       "bounds": [
@@ -1162,7 +1347,7 @@
     },
     {
       "id": "archive-clasp-silver-1",
-      "name": "Silver \u00b7 1 gem",
+      "name": "Silver · 1 gem",
       "kind": "clasp",
       "file": "parts/archive-clasp-silver-1.png",
       "bounds": [
@@ -1193,7 +1378,7 @@
     },
     {
       "id": "archive-clasp-silver-2",
-      "name": "Silver \u00b7 2 gems",
+      "name": "Silver · 2 gems",
       "kind": "clasp",
       "file": "parts/archive-clasp-silver-2.png",
       "bounds": [
@@ -1224,7 +1409,7 @@
     },
     {
       "id": "archive-clasp-silver-3",
-      "name": "Silver \u00b7 3 gems",
+      "name": "Silver · 3 gems",
       "kind": "clasp",
       "file": "parts/archive-clasp-silver-3.png",
       "bounds": [
@@ -1255,7 +1440,7 @@
     },
     {
       "id": "archive-clasp-silver-4",
-      "name": "Silver \u00b7 blank",
+      "name": "Silver · blank",
       "kind": "clasp",
       "file": "parts/archive-clasp-silver-4.png",
       "bounds": [
@@ -76779,7 +76964,7 @@
     },
     {
       "id": "flavor-industrial-service-insignia-bar",
-      "name": "Industrial service insignia \u00b7 bar",
+      "name": "Industrial service insignia · bar",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-industrial-service-insignia-bar.png",
       "bounds": [
@@ -76815,7 +77000,7 @@
     },
     {
       "id": "flavor-industrial-service-insignia-frame",
-      "name": "Industrial service insignia \u00b7 frame",
+      "name": "Industrial service insignia · frame",
       "kind": "medal",
       "file": "parts/flavors/flavor-industrial-service-insignia-frame.png",
       "bounds": [
@@ -76851,7 +77036,7 @@
     },
     {
       "id": "flavor-industrial-service-insignia-suspension",
-      "name": "Industrial service insignia \u00b7 suspension",
+      "name": "Industrial service insignia · suspension",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-industrial-service-insignia-suspension.png",
       "bounds": [
@@ -76887,7 +77072,7 @@
     },
     {
       "id": "flavor-industrial-service-insignia-stud",
-      "name": "Industrial service insignia \u00b7 stud",
+      "name": "Industrial service insignia · stud",
       "kind": "medal",
       "file": "parts/flavors/flavor-industrial-service-insignia-stud.png",
       "bounds": [
@@ -76923,7 +77108,7 @@
     },
     {
       "id": "flavor-art-deco-stud-frame",
-      "name": "Art Deco stud \u00b7 frame",
+      "name": "Art Deco stud · frame",
       "kind": "medal",
       "file": "parts/flavors/flavor-art-deco-stud-frame.png",
       "bounds": [
@@ -76959,7 +77144,7 @@
     },
     {
       "id": "flavor-art-deco-stud-gem",
-      "name": "Art Deco stud \u00b7 gem",
+      "name": "Art Deco stud · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-art-deco-stud-gem.png",
       "bounds": [
@@ -76995,7 +77180,7 @@
     },
     {
       "id": "flavor-art-deco-stud-tails",
-      "name": "Art Deco stud \u00b7 tails",
+      "name": "Art Deco stud · tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-art-deco-stud-tails.png",
       "bounds": [
@@ -77031,7 +77216,7 @@
     },
     {
       "id": "flavor-art-nouveau-botanical-long-tails",
-      "name": "Art Nouveau botanical \u00b7 long tails",
+      "name": "Art Nouveau botanical · long tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-art-nouveau-botanical-long-tails.png",
       "bounds": [
@@ -77067,7 +77252,7 @@
     },
     {
       "id": "flavor-art-nouveau-botanical-frame",
-      "name": "Art Nouveau botanical \u00b7 frame",
+      "name": "Art Nouveau botanical · frame",
       "kind": "medal",
       "file": "parts/flavors/flavor-art-nouveau-botanical-frame.png",
       "bounds": [
@@ -77103,7 +77288,7 @@
     },
     {
       "id": "flavor-art-nouveau-botanical-gem",
-      "name": "Art Nouveau botanical \u00b7 gem",
+      "name": "Art Nouveau botanical · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-art-nouveau-botanical-gem.png",
       "bounds": [
@@ -77139,7 +77324,7 @@
     },
     {
       "id": "flavor-art-nouveau-botanical-clasp",
-      "name": "Art Nouveau botanical \u00b7 clasp",
+      "name": "Art Nouveau botanical · clasp",
       "kind": "clasp",
       "file": "parts/flavors/flavor-art-nouveau-botanical-clasp.png",
       "bounds": [
@@ -77175,7 +77360,7 @@
     },
     {
       "id": "flavor-gothic-architectural-long-tails",
-      "name": "Gothic architectural \u00b7 long tails",
+      "name": "Gothic architectural · long tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-gothic-architectural-long-tails.png",
       "bounds": [
@@ -77211,7 +77396,7 @@
     },
     {
       "id": "flavor-gothic-architectural-frame",
-      "name": "Gothic architectural \u00b7 frame",
+      "name": "Gothic architectural · frame",
       "kind": "medal",
       "file": "parts/flavors/flavor-gothic-architectural-frame.png",
       "bounds": [
@@ -77247,7 +77432,7 @@
     },
     {
       "id": "flavor-gothic-architectural-gem",
-      "name": "Gothic architectural \u00b7 gem",
+      "name": "Gothic architectural · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-gothic-architectural-gem.png",
       "bounds": [
@@ -77283,7 +77468,7 @@
     },
     {
       "id": "flavor-gothic-architectural-clasp",
-      "name": "Gothic architectural \u00b7 clasp",
+      "name": "Gothic architectural · clasp",
       "kind": "clasp",
       "file": "parts/flavors/flavor-gothic-architectural-clasp.png",
       "bounds": [
@@ -77319,7 +77504,7 @@
     },
     {
       "id": "flavor-folk-textile-embroidered-long-tails",
-      "name": "Folk textile / embroidered \u00b7 long tails",
+      "name": "Folk textile / embroidered · long tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-folk-textile-embroidered-long-tails.png",
       "bounds": [
@@ -77355,7 +77540,7 @@
     },
     {
       "id": "flavor-folk-textile-embroidered-frame",
-      "name": "Folk textile / embroidered \u00b7 frame",
+      "name": "Folk textile / embroidered · frame",
       "kind": "medal",
       "file": "parts/flavors/flavor-folk-textile-embroidered-frame.png",
       "bounds": [
@@ -77391,7 +77576,7 @@
     },
     {
       "id": "flavor-folk-textile-embroidered-stud",
-      "name": "Folk textile / embroidered \u00b7 stud",
+      "name": "Folk textile / embroidered · stud",
       "kind": "medal",
       "file": "parts/flavors/flavor-folk-textile-embroidered-stud.png",
       "bounds": [
@@ -77427,7 +77612,7 @@
     },
     {
       "id": "flavor-folk-textile-embroidered-clasp",
-      "name": "Folk textile / embroidered \u00b7 clasp",
+      "name": "Folk textile / embroidered · clasp",
       "kind": "clasp",
       "file": "parts/flavors/flavor-folk-textile-embroidered-clasp.png",
       "bounds": [
@@ -77463,7 +77648,7 @@
     },
     {
       "id": "flavor-belle-poque-couture-rosette",
-      "name": "Belle \u00c9poque couture \u00b7 rosette",
+      "name": "Belle Époque couture · rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-belle-poque-couture-rosette.png",
       "bounds": [
@@ -77495,11 +77680,11 @@
       "materials": [
         "fabric"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "flavor-belle-poque-couture-setting",
-      "name": "Belle \u00c9poque couture \u00b7 setting",
+      "name": "Belle Époque couture · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-belle-poque-couture-setting.png",
       "bounds": [
@@ -77531,11 +77716,11 @@
       "materials": [
         "metal"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "flavor-belle-poque-couture-gem",
-      "name": "Belle \u00c9poque couture \u00b7 gem",
+      "name": "Belle Époque couture · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-belle-poque-couture-gem.png",
       "bounds": [
@@ -77567,11 +77752,11 @@
       "materials": [
         "gem"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "flavor-belle-poque-couture-tails",
-      "name": "Belle \u00c9poque couture \u00b7 tails",
+      "name": "Belle Époque couture · tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-belle-poque-couture-tails.png",
       "bounds": [
@@ -77603,11 +77788,11 @@
       "materials": [
         "fabric"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "flavor-belle-poque-couture-accent",
-      "name": "Belle \u00c9poque couture \u00b7 accent",
+      "name": "Belle Époque couture · accent",
       "kind": "accent",
       "file": "parts/flavors/flavor-belle-poque-couture-accent.png",
       "bounds": [
@@ -77639,11 +77824,11 @@
       "materials": [
         "gem"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "flavor-celestial-clockwork-rosette",
-      "name": "Celestial clockwork \u00b7 rosette",
+      "name": "Celestial clockwork · rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-celestial-clockwork-rosette.png",
       "bounds": [
@@ -77679,7 +77864,7 @@
     },
     {
       "id": "flavor-celestial-clockwork-setting",
-      "name": "Celestial clockwork \u00b7 setting",
+      "name": "Celestial clockwork · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-celestial-clockwork-setting.png",
       "bounds": [
@@ -77715,7 +77900,7 @@
     },
     {
       "id": "flavor-celestial-clockwork-gem",
-      "name": "Celestial clockwork \u00b7 gem",
+      "name": "Celestial clockwork · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-celestial-clockwork-gem.png",
       "bounds": [
@@ -77751,7 +77936,7 @@
     },
     {
       "id": "flavor-celestial-clockwork-tails",
-      "name": "Celestial clockwork \u00b7 tails",
+      "name": "Celestial clockwork · tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-celestial-clockwork-tails.png",
       "bounds": [
@@ -77787,7 +77972,7 @@
     },
     {
       "id": "flavor-celestial-clockwork-accent",
-      "name": "Celestial clockwork \u00b7 accent",
+      "name": "Celestial clockwork · accent",
       "kind": "accent",
       "file": "parts/flavors/flavor-celestial-clockwork-accent.png",
       "bounds": [
@@ -77823,7 +78008,7 @@
     },
     {
       "id": "flavor-baroque-court-regalia-rosette",
-      "name": "Baroque court regalia \u00b7 rosette",
+      "name": "Baroque court regalia · rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-baroque-court-regalia-rosette.png",
       "bounds": [
@@ -77859,7 +78044,7 @@
     },
     {
       "id": "flavor-baroque-court-regalia-setting",
-      "name": "Baroque court regalia \u00b7 setting",
+      "name": "Baroque court regalia · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-baroque-court-regalia-setting.png",
       "bounds": [
@@ -77895,7 +78080,7 @@
     },
     {
       "id": "flavor-baroque-court-regalia-gem",
-      "name": "Baroque court regalia \u00b7 gem",
+      "name": "Baroque court regalia · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-baroque-court-regalia-gem.png",
       "bounds": [
@@ -77931,7 +78116,7 @@
     },
     {
       "id": "flavor-baroque-court-regalia-tails",
-      "name": "Baroque court regalia \u00b7 tails",
+      "name": "Baroque court regalia · tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-baroque-court-regalia-tails.png",
       "bounds": [
@@ -77967,7 +78152,7 @@
     },
     {
       "id": "flavor-baroque-court-regalia-accent",
-      "name": "Baroque court regalia \u00b7 accent",
+      "name": "Baroque court regalia · accent",
       "kind": "accent",
       "file": "parts/flavors/flavor-baroque-court-regalia-accent.png",
       "bounds": [
@@ -78003,7 +78188,7 @@
     },
     {
       "id": "flavor-coral-reef-rosette",
-      "name": "Coral reef \u00b7 rosette",
+      "name": "Coral reef · rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-coral-reef-rosette.png",
       "bounds": [
@@ -78039,7 +78224,7 @@
     },
     {
       "id": "flavor-coral-reef-setting",
-      "name": "Coral reef \u00b7 setting",
+      "name": "Coral reef · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-coral-reef-setting.png",
       "bounds": [
@@ -78076,7 +78261,7 @@
     },
     {
       "id": "flavor-coral-reef-gem",
-      "name": "Coral reef \u00b7 gem",
+      "name": "Coral reef · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-coral-reef-gem.png",
       "bounds": [
@@ -78112,7 +78297,7 @@
     },
     {
       "id": "flavor-coral-reef-tails",
-      "name": "Coral reef \u00b7 tails",
+      "name": "Coral reef · tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-coral-reef-tails.png",
       "bounds": [
@@ -78148,7 +78333,7 @@
     },
     {
       "id": "flavor-coral-reef-accent",
-      "name": "Coral reef \u00b7 accent",
+      "name": "Coral reef · accent",
       "kind": "accent",
       "file": "parts/flavors/flavor-coral-reef-accent.png",
       "bounds": [
@@ -78184,7 +78369,7 @@
     },
     {
       "id": "flavor-deep-sea-ocean-rosette",
-      "name": "Deep sea ocean \u00b7 rosette",
+      "name": "Deep sea ocean · rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-deep-sea-ocean-rosette.png",
       "bounds": [
@@ -78220,7 +78405,7 @@
     },
     {
       "id": "flavor-deep-sea-ocean-setting",
-      "name": "Deep sea ocean \u00b7 setting",
+      "name": "Deep sea ocean · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-deep-sea-ocean-setting.png",
       "bounds": [
@@ -78257,7 +78442,7 @@
     },
     {
       "id": "flavor-deep-sea-ocean-gem",
-      "name": "Deep sea ocean \u00b7 gem",
+      "name": "Deep sea ocean · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-deep-sea-ocean-gem.png",
       "bounds": [
@@ -78293,7 +78478,7 @@
     },
     {
       "id": "flavor-deep-sea-ocean-tails",
-      "name": "Deep sea ocean \u00b7 tails",
+      "name": "Deep sea ocean · tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-deep-sea-ocean-tails.png",
       "bounds": [
@@ -78329,7 +78514,7 @@
     },
     {
       "id": "flavor-deep-sea-ocean-accent",
-      "name": "Deep sea ocean \u00b7 accent",
+      "name": "Deep sea ocean · accent",
       "kind": "accent",
       "file": "parts/flavors/flavor-deep-sea-ocean-accent.png",
       "bounds": [
@@ -78366,7 +78551,7 @@
     },
     {
       "id": "flavor-river-rosette",
-      "name": "River \u00b7 rosette",
+      "name": "River · rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-river-rosette.png",
       "bounds": [
@@ -78402,7 +78587,7 @@
     },
     {
       "id": "flavor-river-setting",
-      "name": "River \u00b7 setting",
+      "name": "River · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-river-setting.png",
       "bounds": [
@@ -78438,7 +78623,7 @@
     },
     {
       "id": "flavor-river-gem",
-      "name": "River \u00b7 gem",
+      "name": "River · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-river-gem.png",
       "bounds": [
@@ -78474,7 +78659,7 @@
     },
     {
       "id": "flavor-river-tails",
-      "name": "River \u00b7 tails",
+      "name": "River · tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-river-tails.png",
       "bounds": [
@@ -78510,7 +78695,7 @@
     },
     {
       "id": "flavor-river-accent",
-      "name": "River \u00b7 accent",
+      "name": "River · accent",
       "kind": "accent",
       "file": "parts/flavors/flavor-river-accent.png",
       "bounds": [
@@ -78546,7 +78731,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-outer-rosette",
-      "name": "Aurora glasswork \u00b7 outer rosette",
+      "name": "Aurora glasswork · outer rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-aurora-glasswork-outer-rosette.png",
       "bounds": [
@@ -78582,7 +78767,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-sheer-halo",
-      "name": "Aurora glasswork \u00b7 sheer halo",
+      "name": "Aurora glasswork · sheer halo",
       "kind": "rosette",
       "file": "parts/flavors/flavor-aurora-glasswork-sheer-halo.png",
       "bounds": [
@@ -78620,7 +78805,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-setting",
-      "name": "Aurora glasswork \u00b7 setting",
+      "name": "Aurora glasswork · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-aurora-glasswork-setting.png",
       "bounds": [
@@ -78656,7 +78841,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-gem",
-      "name": "Aurora glasswork \u00b7 gem",
+      "name": "Aurora glasswork · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-aurora-glasswork-gem.png",
       "bounds": [
@@ -78692,7 +78877,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-satin-tails",
-      "name": "Aurora glasswork \u00b7 satin tails",
+      "name": "Aurora glasswork · satin tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-aurora-glasswork-satin-tails.png",
       "bounds": [
@@ -78728,7 +78913,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-sheer-streamers",
-      "name": "Aurora glasswork \u00b7 sheer streamers",
+      "name": "Aurora glasswork · sheer streamers",
       "kind": "accent",
       "file": "parts/flavors/flavor-aurora-glasswork-sheer-streamers.png",
       "bounds": [
@@ -78766,7 +78951,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-side-flourish",
-      "name": "Aurora glasswork \u00b7 side flourish",
+      "name": "Aurora glasswork · side flourish",
       "kind": "accent",
       "file": "parts/flavors/flavor-aurora-glasswork-side-flourish.png",
       "bounds": [
@@ -78802,7 +78987,7 @@
     },
     {
       "id": "flavor-aurora-glasswork-pendant-chain",
-      "name": "Aurora glasswork \u00b7 pendant chain",
+      "name": "Aurora glasswork · pendant chain",
       "kind": "accent",
       "file": "parts/flavors/flavor-aurora-glasswork-pendant-chain.png",
       "bounds": [
@@ -78839,7 +79024,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-outer-rosette",
-      "name": "Gilded dragonfly garden \u00b7 outer rosette",
+      "name": "Gilded dragonfly garden · outer rosette",
       "kind": "rosette",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-outer-rosette.png",
       "bounds": [
@@ -78875,7 +79060,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-sheer-halo",
-      "name": "Gilded dragonfly garden \u00b7 sheer halo",
+      "name": "Gilded dragonfly garden · sheer halo",
       "kind": "rosette",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-sheer-halo.png",
       "bounds": [
@@ -78913,7 +79098,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-setting",
-      "name": "Gilded dragonfly garden \u00b7 setting",
+      "name": "Gilded dragonfly garden · setting",
       "kind": "medal",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-setting.png",
       "bounds": [
@@ -78950,7 +79135,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-gem",
-      "name": "Gilded dragonfly garden \u00b7 gem",
+      "name": "Gilded dragonfly garden · gem",
       "kind": "medal",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-gem.png",
       "bounds": [
@@ -78986,7 +79171,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-satin-tails",
-      "name": "Gilded dragonfly garden \u00b7 satin tails",
+      "name": "Gilded dragonfly garden · satin tails",
       "kind": "ribbon",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-satin-tails.png",
       "bounds": [
@@ -79022,7 +79207,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-sheer-streamers",
-      "name": "Gilded dragonfly garden \u00b7 sheer streamers",
+      "name": "Gilded dragonfly garden · sheer streamers",
       "kind": "accent",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-sheer-streamers.png",
       "bounds": [
@@ -79060,7 +79245,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-side-flourish",
-      "name": "Gilded dragonfly garden \u00b7 side flourish",
+      "name": "Gilded dragonfly garden · side flourish",
       "kind": "accent",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-side-flourish.png",
       "bounds": [
@@ -79097,7 +79282,7 @@
     },
     {
       "id": "flavor-gilded-dragonfly-garden-pendant-chain",
-      "name": "Gilded dragonfly garden \u00b7 pendant chain",
+      "name": "Gilded dragonfly garden · pendant chain",
       "kind": "accent",
       "file": "parts/flavors/flavor-gilded-dragonfly-garden-pendant-chain.png",
       "bounds": [
@@ -79134,7 +79319,7 @@
     },
     {
       "id": "newcraft-industrial-service-insignia-chevron-suspension",
-      "name": "Industrial service insignia \u00b7 chevron suspension",
+      "name": "Industrial service insignia · chevron suspension",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-industrial-service-insignia-chevron-suspension.png",
       "bounds": [
@@ -79170,7 +79355,7 @@
     },
     {
       "id": "newcraft-industrial-service-insignia-stepped-medallion",
-      "name": "Industrial service insignia \u00b7 stepped medallion",
+      "name": "Industrial service insignia · stepped medallion",
       "kind": "medal",
       "file": "parts/newcraft/newcraft-industrial-service-insignia-stepped-medallion.png",
       "bounds": [
@@ -79206,7 +79391,7 @@
     },
     {
       "id": "newcraft-art-deco-stud-fan-stud",
-      "name": "Art Deco stud \u00b7 fan stud",
+      "name": "Art Deco stud · fan stud",
       "kind": "accent",
       "file": "parts/newcraft/newcraft-art-deco-stud-fan-stud.png",
       "bounds": [
@@ -79242,7 +79427,7 @@
     },
     {
       "id": "newcraft-art-deco-stud-diamond-tails",
-      "name": "Art Deco stud \u00b7 diamond tails",
+      "name": "Art Deco stud · diamond tails",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-art-deco-stud-diamond-tails.png",
       "bounds": [
@@ -79278,7 +79463,7 @@
     },
     {
       "id": "newcraft-art-nouveau-botanical-iris-setting",
-      "name": "Art Nouveau botanical \u00b7 iris setting",
+      "name": "Art Nouveau botanical · iris setting",
       "kind": "medal",
       "file": "parts/newcraft/newcraft-art-nouveau-botanical-iris-setting.png",
       "bounds": [
@@ -79314,7 +79499,7 @@
     },
     {
       "id": "newcraft-art-nouveau-botanical-petal-streamer",
-      "name": "Art Nouveau botanical \u00b7 petal streamer",
+      "name": "Art Nouveau botanical · petal streamer",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-art-nouveau-botanical-petal-streamer.png",
       "bounds": [
@@ -79350,7 +79535,7 @@
     },
     {
       "id": "newcraft-gothic-architectural-fortress-setting",
-      "name": "Gothic architectural \u00b7 fortress setting",
+      "name": "Gothic architectural · fortress setting",
       "kind": "medal",
       "file": "parts/newcraft/newcraft-gothic-architectural-fortress-setting.png",
       "bounds": [
@@ -79386,7 +79571,7 @@
     },
     {
       "id": "newcraft-gothic-architectural-lancet-tails",
-      "name": "Gothic architectural \u00b7 lancet tails",
+      "name": "Gothic architectural · lancet tails",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-gothic-architectural-lancet-tails.png",
       "bounds": [
@@ -79422,7 +79607,7 @@
     },
     {
       "id": "newcraft-folk-textile-embroidered-woven-rosette",
-      "name": "Folk textile / embroidered \u00b7 woven rosette",
+      "name": "Folk textile / embroidered · woven rosette",
       "kind": "rosette",
       "file": "parts/newcraft/newcraft-folk-textile-embroidered-woven-rosette.png",
       "bounds": [
@@ -79458,7 +79643,7 @@
     },
     {
       "id": "newcraft-folk-textile-embroidered-fringed-tail",
-      "name": "Folk textile / embroidered \u00b7 fringed tail",
+      "name": "Folk textile / embroidered · fringed tail",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-folk-textile-embroidered-fringed-tail.png",
       "bounds": [
@@ -79494,7 +79679,7 @@
     },
     {
       "id": "newcraft-belle-poque-couture-ruffled-fan",
-      "name": "Belle \u00c9poque couture \u00b7 ruffled fan",
+      "name": "Belle Époque couture · ruffled fan",
       "kind": "rosette",
       "file": "parts/newcraft/newcraft-belle-poque-couture-ruffled-fan.png",
       "bounds": [
@@ -79526,11 +79711,11 @@
       "materials": [
         "fabric"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "newcraft-belle-poque-couture-bow-streamers",
-      "name": "Belle \u00c9poque couture \u00b7 bow streamers",
+      "name": "Belle Époque couture · bow streamers",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-belle-poque-couture-bow-streamers.png",
       "bounds": [
@@ -79562,11 +79747,11 @@
       "materials": [
         "fabric"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "newcraft-celestial-clockwork-orrery-setting",
-      "name": "Celestial clockwork \u00b7 orrery setting",
+      "name": "Celestial clockwork · orrery setting",
       "kind": "medal",
       "file": "parts/newcraft/newcraft-celestial-clockwork-orrery-setting.png",
       "bounds": [
@@ -79603,7 +79788,7 @@
     },
     {
       "id": "newcraft-celestial-clockwork-comet-streamer",
-      "name": "Celestial clockwork \u00b7 comet streamer",
+      "name": "Celestial clockwork · comet streamer",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-celestial-clockwork-comet-streamer.png",
       "bounds": [
@@ -79639,7 +79824,7 @@
     },
     {
       "id": "newcraft-baroque-court-regalia-cartouche-setting",
-      "name": "Baroque court regalia \u00b7 cartouche setting",
+      "name": "Baroque court regalia · cartouche setting",
       "kind": "medal",
       "file": "parts/newcraft/newcraft-baroque-court-regalia-cartouche-setting.png",
       "bounds": [
@@ -79676,7 +79861,7 @@
     },
     {
       "id": "newcraft-baroque-court-regalia-damask-tails",
-      "name": "Baroque court regalia \u00b7 damask tails",
+      "name": "Baroque court regalia · damask tails",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-baroque-court-regalia-damask-tails.png",
       "bounds": [
@@ -79712,7 +79897,7 @@
     },
     {
       "id": "newcraft-coral-reef-coral-crown",
-      "name": "Coral reef \u00b7 coral crown",
+      "name": "Coral reef · coral crown",
       "kind": "accent",
       "file": "parts/newcraft/newcraft-coral-reef-coral-crown.png",
       "bounds": [
@@ -79749,7 +79934,7 @@
     },
     {
       "id": "newcraft-coral-reef-shell-pleat-rosette",
-      "name": "Coral reef \u00b7 shell pleat rosette",
+      "name": "Coral reef · shell pleat rosette",
       "kind": "rosette",
       "file": "parts/newcraft/newcraft-coral-reef-shell-pleat-rosette.png",
       "bounds": [
@@ -79785,7 +79970,7 @@
     },
     {
       "id": "newcraft-deep-sea-ocean-abyssal-setting",
-      "name": "Deep sea ocean \u00b7 abyssal setting",
+      "name": "Deep sea ocean · abyssal setting",
       "kind": "medal",
       "file": "parts/newcraft/newcraft-deep-sea-ocean-abyssal-setting.png",
       "bounds": [
@@ -79822,7 +80007,7 @@
     },
     {
       "id": "newcraft-deep-sea-ocean-fin-streamers",
-      "name": "Deep sea ocean \u00b7 fin streamers",
+      "name": "Deep sea ocean · fin streamers",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-deep-sea-ocean-fin-streamers.png",
       "bounds": [
@@ -79860,7 +80045,7 @@
     },
     {
       "id": "newcraft-river-pebble-stud",
-      "name": "River \u00b7 pebble stud",
+      "name": "River · pebble stud",
       "kind": "medal",
       "file": "parts/newcraft/newcraft-river-pebble-stud.png",
       "bounds": [
@@ -79896,7 +80081,7 @@
     },
     {
       "id": "newcraft-river-meander-tail",
-      "name": "River \u00b7 meander tail",
+      "name": "River · meander tail",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-river-meander-tail.png",
       "bounds": [
@@ -79932,7 +80117,7 @@
     },
     {
       "id": "newcraft-aurora-glasswork-prism-rosette",
-      "name": "Aurora glasswork \u00b7 prism rosette",
+      "name": "Aurora glasswork · prism rosette",
       "kind": "rosette",
       "file": "parts/newcraft/newcraft-aurora-glasswork-prism-rosette.png",
       "bounds": [
@@ -79968,7 +80153,7 @@
     },
     {
       "id": "newcraft-aurora-glasswork-veil-streamer",
-      "name": "Aurora glasswork \u00b7 veil streamer",
+      "name": "Aurora glasswork · veil streamer",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-aurora-glasswork-veil-streamer.png",
       "bounds": [
@@ -80006,7 +80191,7 @@
     },
     {
       "id": "newcraft-gilded-dragonfly-garden-wing-stud",
-      "name": "Gilded dragonfly garden \u00b7 wing stud",
+      "name": "Gilded dragonfly garden · wing stud",
       "kind": "accent",
       "file": "parts/newcraft/newcraft-gilded-dragonfly-garden-wing-stud.png",
       "bounds": [
@@ -80042,7 +80227,7 @@
     },
     {
       "id": "newcraft-gilded-dragonfly-garden-garden-tails",
-      "name": "Gilded dragonfly garden \u00b7 garden tails",
+      "name": "Gilded dragonfly garden · garden tails",
       "kind": "ribbon",
       "file": "parts/newcraft/newcraft-gilded-dragonfly-garden-garden-tails.png",
       "bounds": [
@@ -80078,7 +80263,7 @@
     },
     {
       "id": "typecraft-belle-poque-couture-honeycomb-rosette",
-      "name": "Belle \u00c9poque couture \u00b7 honeycomb rosette",
+      "name": "Belle Époque couture · honeycomb rosette",
       "kind": "rosette",
       "file": "parts/typecraft/typecraft-belle-poque-couture-honeycomb-rosette.png",
       "bounds": [
@@ -80110,11 +80295,11 @@
       "materials": [
         "fabric"
       ],
-      "collection": "Belle \u00c9poque couture"
+      "collection": "Belle Époque couture"
     },
     {
       "id": "typecraft-deep-sea-ocean-anemone-rosette",
-      "name": "Deep sea ocean \u00b7 anemone rosette",
+      "name": "Deep sea ocean · anemone rosette",
       "kind": "rosette",
       "file": "parts/typecraft/typecraft-deep-sea-ocean-anemone-rosette.png",
       "bounds": [
@@ -80150,7 +80335,7 @@
     },
     {
       "id": "typecraft-art-deco-stud-baguette-gem",
-      "name": "Art Deco stud \u00b7 baguette gem",
+      "name": "Art Deco stud · baguette gem",
       "kind": "medal",
       "file": "parts/typecraft/typecraft-art-deco-stud-baguette-gem.png",
       "bounds": [
@@ -80186,7 +80371,7 @@
     },
     {
       "id": "typecraft-aurora-glasswork-kite-gem",
-      "name": "Aurora glasswork \u00b7 kite gem",
+      "name": "Aurora glasswork · kite gem",
       "kind": "medal",
       "file": "parts/typecraft/typecraft-aurora-glasswork-kite-gem.png",
       "bounds": [
@@ -80222,7 +80407,7 @@
     },
     {
       "id": "typecraft-gothic-architectural-hammered-quatrefoil-stud",
-      "name": "Gothic architectural \u00b7 hammered quatrefoil stud",
+      "name": "Gothic architectural · hammered quatrefoil stud",
       "kind": "accent",
       "file": "parts/typecraft/typecraft-gothic-architectural-hammered-quatrefoil-stud.png",
       "bounds": [
@@ -80258,7 +80443,7 @@
     },
     {
       "id": "typecraft-river-ripple-stud",
-      "name": "River \u00b7 ripple stud",
+      "name": "River · ripple stud",
       "kind": "accent",
       "file": "parts/typecraft/typecraft-river-ripple-stud.png",
       "bounds": [
@@ -80294,7 +80479,7 @@
     },
     {
       "id": "typecraft-baroque-court-regalia-sunburst-setting",
-      "name": "Baroque court regalia \u00b7 sunburst setting",
+      "name": "Baroque court regalia · sunburst setting",
       "kind": "medal",
       "file": "parts/typecraft/typecraft-baroque-court-regalia-sunburst-setting.png",
       "bounds": [
@@ -80330,7 +80515,7 @@
     },
     {
       "id": "typecraft-industrial-service-insignia-enamel-shield-setting",
-      "name": "Industrial service insignia \u00b7 enamel shield setting",
+      "name": "Industrial service insignia · enamel shield setting",
       "kind": "medal",
       "file": "parts/typecraft/typecraft-industrial-service-insignia-enamel-shield-setting.png",
       "bounds": [
@@ -80912,8 +81097,8 @@
       ]
     },
     {
-      "name": "Belle \u00c9poque couture",
-      "collection": "Belle \u00c9poque couture",
+      "name": "Belle Époque couture",
+      "collection": "Belle Époque couture",
       "layers": [
         {
           "part": "flavor-belle-poque-couture-tails",
@@ -81615,7 +81800,7 @@
       ]
     },
     {
-      "name": "Industrial service insignia \u00b7 Jewel remix",
+      "name": "Industrial service insignia · Jewel remix",
       "collection": "Industrial service insignia",
       "layers": [
         {
@@ -81678,7 +81863,7 @@
       "inspiration": "Gothic architectural"
     },
     {
-      "name": "Industrial service insignia \u00b7 Textile remix",
+      "name": "Industrial service insignia · Textile remix",
       "collection": "Industrial service insignia",
       "layers": [
         {
@@ -81741,7 +81926,7 @@
       "inspiration": "Celestial clockwork"
     },
     {
-      "name": "Art Deco stud \u00b7 Jewel remix",
+      "name": "Art Deco stud · Jewel remix",
       "collection": "Art Deco stud",
       "layers": [
         {
@@ -81790,7 +81975,7 @@
       "inspiration": "Folk textile / embroidered"
     },
     {
-      "name": "Art Deco stud \u00b7 Textile remix",
+      "name": "Art Deco stud · Textile remix",
       "collection": "Art Deco stud",
       "layers": [
         {
@@ -81839,7 +82024,7 @@
       "inspiration": "Baroque court regalia"
     },
     {
-      "name": "Art Nouveau botanical \u00b7 Jewel remix",
+      "name": "Art Nouveau botanical · Jewel remix",
       "collection": "Art Nouveau botanical",
       "layers": [
         {
@@ -81899,10 +82084,10 @@
           }
         }
       ],
-      "inspiration": "Belle \u00c9poque couture"
+      "inspiration": "Belle Époque couture"
     },
     {
-      "name": "Art Nouveau botanical \u00b7 Textile remix",
+      "name": "Art Nouveau botanical · Textile remix",
       "collection": "Art Nouveau botanical",
       "layers": [
         {
@@ -81965,7 +82150,7 @@
       "inspiration": "Coral reef"
     },
     {
-      "name": "Gothic architectural \u00b7 Jewel remix",
+      "name": "Gothic architectural · Jewel remix",
       "collection": "Gothic architectural",
       "layers": [
         {
@@ -82028,7 +82213,7 @@
       "inspiration": "Celestial clockwork"
     },
     {
-      "name": "Gothic architectural \u00b7 Textile remix",
+      "name": "Gothic architectural · Textile remix",
       "collection": "Gothic architectural",
       "layers": [
         {
@@ -82091,7 +82276,7 @@
       "inspiration": "Deep sea ocean"
     },
     {
-      "name": "Folk textile / embroidered \u00b7 Jewel remix",
+      "name": "Folk textile / embroidered · Jewel remix",
       "collection": "Folk textile / embroidered",
       "layers": [
         {
@@ -82154,7 +82339,7 @@
       "inspiration": "Baroque court regalia"
     },
     {
-      "name": "Folk textile / embroidered \u00b7 Textile remix",
+      "name": "Folk textile / embroidered · Textile remix",
       "collection": "Folk textile / embroidered",
       "layers": [
         {
@@ -82217,8 +82402,8 @@
       "inspiration": "River"
     },
     {
-      "name": "Belle \u00c9poque couture \u00b7 Jewel remix",
-      "collection": "Belle \u00c9poque couture",
+      "name": "Belle Époque couture · Jewel remix",
+      "collection": "Belle Époque couture",
       "layers": [
         {
           "part": "flavor-belle-poque-couture-tails",
@@ -82294,8 +82479,8 @@
       "inspiration": "Coral reef"
     },
     {
-      "name": "Belle \u00c9poque couture \u00b7 Textile remix",
-      "collection": "Belle \u00c9poque couture",
+      "name": "Belle Époque couture · Textile remix",
+      "collection": "Belle Époque couture",
       "layers": [
         {
           "part": "flavor-aurora-glasswork-satin-tails",
@@ -82371,7 +82556,7 @@
       "inspiration": "Aurora glasswork"
     },
     {
-      "name": "Celestial clockwork \u00b7 Jewel remix",
+      "name": "Celestial clockwork · Jewel remix",
       "collection": "Celestial clockwork",
       "layers": [
         {
@@ -82448,7 +82633,7 @@
       "inspiration": "Deep sea ocean"
     },
     {
-      "name": "Celestial clockwork \u00b7 Textile remix",
+      "name": "Celestial clockwork · Textile remix",
       "collection": "Celestial clockwork",
       "layers": [
         {
@@ -82525,7 +82710,7 @@
       "inspiration": "Gilded dragonfly garden"
     },
     {
-      "name": "Baroque court regalia \u00b7 Jewel remix",
+      "name": "Baroque court regalia · Jewel remix",
       "collection": "Baroque court regalia",
       "layers": [
         {
@@ -82602,7 +82787,7 @@
       "inspiration": "River"
     },
     {
-      "name": "Baroque court regalia \u00b7 Textile remix",
+      "name": "Baroque court regalia · Textile remix",
       "collection": "Baroque court regalia",
       "layers": [
         {
@@ -82679,7 +82864,7 @@
       "inspiration": "Industrial service insignia"
     },
     {
-      "name": "Coral reef \u00b7 Jewel remix",
+      "name": "Coral reef · Jewel remix",
       "collection": "Coral reef",
       "layers": [
         {
@@ -82757,7 +82942,7 @@
       "inspiration": "Aurora glasswork"
     },
     {
-      "name": "Coral reef \u00b7 Textile remix",
+      "name": "Coral reef · Textile remix",
       "collection": "Coral reef",
       "layers": [
         {
@@ -82835,7 +83020,7 @@
       "inspiration": "Art Deco stud"
     },
     {
-      "name": "Deep sea ocean \u00b7 Jewel remix",
+      "name": "Deep sea ocean · Jewel remix",
       "collection": "Deep sea ocean",
       "layers": [
         {
@@ -82914,7 +83099,7 @@
       "inspiration": "Gilded dragonfly garden"
     },
     {
-      "name": "Deep sea ocean \u00b7 Textile remix",
+      "name": "Deep sea ocean · Textile remix",
       "collection": "Deep sea ocean",
       "layers": [
         {
@@ -82993,7 +83178,7 @@
       "inspiration": "Art Nouveau botanical"
     },
     {
-      "name": "River \u00b7 Jewel remix",
+      "name": "River · Jewel remix",
       "collection": "River",
       "layers": [
         {
@@ -83070,7 +83255,7 @@
       "inspiration": "Industrial service insignia"
     },
     {
-      "name": "River \u00b7 Textile remix",
+      "name": "River · Textile remix",
       "collection": "River",
       "layers": [
         {
@@ -83147,7 +83332,7 @@
       "inspiration": "Gothic architectural"
     },
     {
-      "name": "Aurora glasswork \u00b7 Jewel remix",
+      "name": "Aurora glasswork · Jewel remix",
       "collection": "Aurora glasswork",
       "layers": [
         {
@@ -83269,7 +83454,7 @@
       "inspiration": "Art Deco stud"
     },
     {
-      "name": "Aurora glasswork \u00b7 Textile remix",
+      "name": "Aurora glasswork · Textile remix",
       "collection": "Aurora glasswork",
       "layers": [
         {
@@ -83391,7 +83576,7 @@
       "inspiration": "Folk textile / embroidered"
     },
     {
-      "name": "Gilded dragonfly garden \u00b7 Jewel remix",
+      "name": "Gilded dragonfly garden · Jewel remix",
       "collection": "Gilded dragonfly garden",
       "layers": [
         {
@@ -83515,7 +83700,7 @@
       "inspiration": "Art Nouveau botanical"
     },
     {
-      "name": "Gilded dragonfly garden \u00b7 Textile remix",
+      "name": "Gilded dragonfly garden · Textile remix",
       "collection": "Gilded dragonfly garden",
       "layers": [
         {
@@ -83636,35 +83821,35 @@
           }
         }
       ],
-      "inspiration": "Belle \u00c9poque couture"
+      "inspiration": "Belle Époque couture"
     }
   ],
-  "updated": "2026-11-03",
+  "updated": "2026-12-02",
   "categories": [
     {
       "id": "ribbon",
       "label": "Ribbons",
-      "count": 62
+      "count": 88
     },
     {
       "id": "medal",
       "label": "Medals",
-      "count": 141
+      "count": 183
     },
     {
       "id": "rosette",
       "label": "Rosettes",
-      "count": 64
+      "count": 80
     },
     {
       "id": "accent",
       "label": "Tails & trims",
-      "count": 103
+      "count": 120
     },
     {
       "id": "clasp",
       "label": "Clasps",
-      "count": 63
+      "count": 66
     }
   ]
 }
