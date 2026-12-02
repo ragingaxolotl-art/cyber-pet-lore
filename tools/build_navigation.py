@@ -51,6 +51,9 @@ def build():
             source=match[1][len('src="'):]
             # The vendored translator publishes its own release tags. Replacing
             # those with the older workspace tag can load stale translator code.
+            # Ribbon Studio also owns its release tag (GIF exports and new parts).
+            if relative.as_posix()=='ribbons/studio/index.html' and source in ('studio.mjs','./studio.mjs') and match[2]:
+                return match[0]
             if relative.parts[0]=='translator' and not source.startswith('../') and match[2]:
                 return match[0]
             return match[1]+('?v=workspace-20261122-mobile"' if source.endswith('app.js') else '?v=workspace-20261122"')

@@ -23,3 +23,10 @@ test('GIF rejects mismatched frames and empty exports',()=>{
  assert.throws(()=>encoder.addFrame(new Uint8Array(3)));assert.throws(()=>encoder.finish());
  assert.throws(()=>createGIF(0,2,[[0,0,0],[255,255,255]]));
 });
+test('published editor keeps its current release tag and envelope search link',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const html=await readFile(new URL('../site/ribbons/studio/index.html',import.meta.url),'utf8');
+ const script=await readFile(new URL('../site/ribbons/studio/studio.mjs',import.meta.url),'utf8');
+ assert.match(html,/src="studio\.mjs\?v=gif-20261202-r2"/);
+ assert.match(script,/new URLSearchParams\(location.search\)\.get\('search'\)/);
+});
