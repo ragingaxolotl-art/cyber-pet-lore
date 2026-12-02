@@ -2,7 +2,7 @@ import {installFeedback,feedback} from './ui-audio.mjs';
 installFeedback();
 import {CUSTOM_PARTS} from './design-schema.mjs?v=flavors-20261106';
 import {prepareCustom,customSurface} from './effects.mjs?v=flavors-20261106';
-import {installExtras} from './studio-extras.mjs?v=flavors-20261106';
+import {installExtras} from './studio-extras.mjs?v=gif-20261202';
 import {syncMirrors} from './design-tools.mjs?v=flavors-20261106';
 import {WIDTH,HEIGHT,LIBRARY,METALS,clone,createLayer,encodeRecipe,decodeRecipe,recolor,bounds,hits,materialMasks,localPoint,withLayerTransform,drawLayer,MATERIALS,PALETTES,matchMaterial,matchPalette,orbitPose,sceneLayers} from './model.mjs?v=flavors-20261106';
 const $=id=>document.getElementById(id),canvas=$('canvas'),ctx=canvas.getContext('2d',{willReadFrequently:true});
